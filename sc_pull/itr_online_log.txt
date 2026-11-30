@@ -102692,3 +102692,72 @@ Call log:
 [2026-11-30 13:39:02]  >> platform publish OK (1 file(s) updated, closed=8460)
 [2026-11-30 13:39:02] PAGES PUSH rc=0
 [2026-11-30 13:39:02] cycle OK closed=8460 open=1912 updated=2026-11-30 13:38:19
+[2026-11-30 13:41:02] reused the sync's always-open browser (port 9222)
+[2026-11-30 13:41:02] LOGGED IN
+[2026-11-30 13:41:12] pulled off=0 n=4000 accum=4000
+[2026-11-30 13:41:24] pulled off=4000 n=4000 accum=8000
+[2026-11-30 13:41:45] pulled off=8000 n=4000 accum=12000
+[2026-11-30 13:41:50] pulled off=12000 n=2082 accum=14082
+[2026-11-30 13:41:50] task index refreshed (6348 asset tags)
+[2026-11-30 13:41:51] updated dashboard_data.json itr_summary.live
+[2026-11-30 13:41:51]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-11-30 13:41:52]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-11-30 13:41 (closed=8460) rc=0 [main 1d124d13] ITR live update 2026-11-30 13:41 (closed=8460)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-11-30 13:41:59]  >> git push OK
+[2026-11-30 13:42:06]  >> published itr_live_state.json (461096 bytes)
+[2026-11-30 13:42:10]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-11-30 13:42:10]  >> platform publish OK (1 file(s) updated, closed=8460)
+[2026-11-30 13:42:10] PAGES PUSH rc=0
+[2026-11-30 13:42:10] cycle OK closed=8460 open=1912 updated=2026-11-30 13:41:50
+[2026-11-30 13:44:10] reused the sync's always-open browser (port 9222)
+[2026-11-30 13:44:10] LOGGED IN
+[2026-11-30 13:44:23] pulled off=0 n=4000 accum=4000
+[2026-11-30 13:44:34] pulled off=4000 n=4000 accum=8000
+[2026-11-30 13:44:44] pulled off=8000 n=4000 accum=12000
+[2026-11-30 13:44:50] pulled off=12000 n=2082 accum=14082
+[2026-11-30 13:44:51] task index refreshed (6348 asset tags)
+[2026-11-30 13:44:53] updated dashboard_data.json itr_summary.live
+[2026-11-30 13:44:54]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-11-30 13:44:54]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-11-30 13:44 (closed=8460) rc=0 [main d9058e2f] ITR live update 2026-11-30 13:44 (closed=8460)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-11-30 13:45:00]  >> git push OK
+[2026-11-30 13:45:18]  >> published itr_live_state.json (461096 bytes)
+[2026-11-30 13:45:22]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-11-30 13:45:22]  >> platform publish OK (1 file(s) updated, closed=8460)
+[2026-11-30 13:45:22] PAGES PUSH rc=0
+[2026-11-30 13:45:22] cycle OK closed=8460 open=1912 updated=2026-11-30 13:44:52
+[2026-11-30 13:47:23] reused the sync's always-open browser (port 9222)
+[2026-11-30 13:47:23] LOGGED IN
+[2026-11-30 13:47:35] pulled off=0 n=4000 accum=4000
+[2026-11-30 13:47:49] pulled off=4000 n=4000 accum=8000
+[2026-11-30 13:47:57] pulled off=8000 n=4000 accum=12000
+[2026-11-30 13:48:02] pulled off=12000 n=2082 accum=14082
+[2026-11-30 13:48:02] task index refreshed (6348 asset tags)
+[2026-11-30 13:48:03] updated dashboard_data.json itr_summary.live
+[2026-11-30 13:48:04]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-11-30 13:48:04]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-11-30 13:48 (closed=8460) rc=0 [main ddf822b0] ITR live update 2026-11-30 13:48 (closed=8460)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-11-30 13:48:10]  >> git push OK
+[2026-11-30 13:48:17]  >> published itr_live_state.json (461096 bytes)
+[2026-11-30 13:48:23]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-11-30 13:48:23]  >> platform publish OK (1 file(s) updated, closed=8460)
+[2026-11-30 13:48:23] PAGES PUSH rc=0
+[2026-11-30 13:48:23] cycle OK closed=8460 open=1912 updated=2026-11-30 13:48:03
+[2026-11-30 13:50:33] reused the sync's always-open browser (port 9222)
+[2026-11-30 13:50:33] LOGGED IN
+[2026-11-30 13:51:52] pulled off=0 n=4000 accum=4000
+[2026-11-30 13:51:53] call err off=4000: Page.evaluate: Execution context was destroyed, most likely because of a navigation.
+[2026-11-30 13:51:53] pull retry 2/3 - reloading Switchboard
+[2026-11-30 13:52:49] session expired -> auto-login
+[2026-11-30 13:52:53] ssologin click: ok
+[2026-11-30 13:53:03] sso handoff -> verify password page
+[2026-11-30 13:53:05] verify submit: submitted
+[2026-11-30 13:54:54] auto-login attempt 1 still not logged in
+[2026-11-30 13:55:00] ssologin click: ok
+[2026-11-30 13:55:10] sso handoff -> verify password page
+[2026-11-30 13:55:12] verify submit: submitted
+[2026-11-30 13:56:58] auto-login attempt 2 still not logged in
+[2026-11-30 13:57:03] ssologin click: ok
+[2026-11-30 13:57:13] sso handoff -> verify password page
+[2026-11-30 13:57:16] verify submit: submitted
+[2026-11-30 13:59:03] auto-login attempt 3 still not logged in
