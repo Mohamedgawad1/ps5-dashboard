@@ -16353,3 +16353,26 @@
 2026-11-30 20:14:52    [guard] REFUSING to write - 1 cell(s) outside the platform columns changed:
 2026-11-30 20:14:52    [guard]   PS5-60-03 col97: '46354' -> ''
 2026-11-30 20:14:52 >> local->DPR
+2026-11-30 20:21:44    [summery-sync] latest = PS-5 COMPLETIONS DPR SUMMARY -30-11-2026.xlsx  (edits: 87989 cells / 0 notes)
+2026-11-30 20:21:44      [summery-sync] OK -> 62377 cells, 0 notes written, 15631 skipped (no matching column)
+2026-11-30 20:21:44 >> explorer rebuild
+2026-11-30 20:23:24      OV itr   : ovTasks_TestsPlanned_1369.xlsx -> 14094+0 rows, 5370 updates
+2026-11-30 20:23:24      Punch rows: 5295 | ITR rows: 14094 | RFC: 273 | Miles: 292
+2026-11-30 20:23:24      Subsystems: 282 | max punch/sub: 197 | max itr/sub: 1118
+2026-11-30 20:23:24      Carry-over: 0 notes, 0 colored rows, 23913 pinned cells
+2026-11-30 20:23:24    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 SUBSYSTEM EXPLORER.xlsx
+2026-11-30 20:23:24    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\subsystem_explorer.html
+2026-11-30 20:23:24 >> dashboard xlsm
+2026-11-30 20:25:57    Source : C:\Users\mylap\Downloads\PS-5 COMPLETIONS DPR SUMMARY -30-11-2026.xlsx
+2026-11-30 20:25:57      ITR rows 12 | Punch disc 10 | Miles 292 | Detail P 5295 | Detail I 14094 | RFC 273
+2026-11-30 20:25:57      Carry-over: dash 1 notes | detail 0 notes | 1 colored rows | 0 platform colors | 24483 pinned cells
+2026-11-30 20:25:57    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 DPR DASHBOARD.xlsm
+2026-11-30 20:25:57 >> platform full sync
+2026-11-30 20:40:09    >>> git commit / pull --rebase / push
+2026-11-30 20:40:09      committed the new build
+2026-11-30 20:40:09      rebased on origin/main
+2026-11-30 20:40:09      pushed to origin/main
+2026-11-30 20:40:09    
+2026-11-30 20:40:09    DONE - platform online + all downloads synced.
+2026-11-30 20:40:09 [mirror] PAGES -> _files
+2026-11-30 20:40:09 [done] build in 2132s
