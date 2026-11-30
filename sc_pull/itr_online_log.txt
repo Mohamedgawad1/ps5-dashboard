@@ -103009,3 +103009,54 @@ Call log:
 [2026-11-30 15:37:50] cycle OK closed=8460 open=1912 updated=2026-11-30 15:36:56
 [2026-11-30 15:39:50] reused the sync's always-open browser (port 9222)
 [2026-11-30 15:39:50] LOGGED IN
+[2026-11-30 15:40:58] pulled off=0 n=4000 accum=4000
+[2026-11-30 15:42:06] pulled off=4000 n=4000 accum=8000
+[2026-11-30 15:43:24] pulled off=8000 n=4000 accum=12000
+[2026-11-30 15:44:08] pulled off=12000 n=2082 accum=14082
+[2026-11-30 15:44:08] task index refreshed (6348 asset tags)
+[2026-11-30 15:44:09] updated dashboard_data.json itr_summary.live
+[2026-11-30 15:44:09]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-11-30 15:44:10]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-11-30 15:44 (closed=8460) rc=0 [main 91764a74] ITR live update 2026-11-30 15:44 (closed=8460)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-11-30 15:44:15]  >> git push OK
+[2026-11-30 15:45:22]  .. itr_live_state.json publish hiccup (IncompleteRead(587407 bytes read, 48856 more expected)) - retrying
+[2026-11-30 15:46:05]  >> published itr_live_state.json (461096 bytes)
+[2026-11-30 15:46:13]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-11-30 15:46:13]  >> platform publish OK (1 file(s) updated, closed=8460)
+[2026-11-30 15:46:13] PAGES PUSH rc=0
+[2026-11-30 15:46:13] cycle OK closed=8460 open=1912 updated=2026-11-30 15:44:09
+[2026-11-30 15:48:22] opened the one pull tab (none was open)
+[2026-11-30 15:48:22] reused the sync's always-open browser (port 9222)
+[2026-11-30 15:48:23] LOGGED IN
+[2026-11-30 15:49:38] pulled off=0 n=4000 accum=4000
+[2026-11-30 15:50:44] pulled off=4000 n=4000 accum=8000
+[2026-11-30 15:51:51] pulled off=8000 n=4000 accum=12000
+[2026-11-30 15:52:34] pulled off=12000 n=2082 accum=14082
+[2026-11-30 15:52:34] task index refreshed (6348 asset tags)
+[2026-11-30 15:52:35] updated dashboard_data.json itr_summary.live
+[2026-11-30 15:52:35]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-11-30 15:52:36]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-11-30 15:52 (closed=8460) rc=0 [main e25eaf70] ITR live update 2026-11-30 15:52 (closed=8460)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-11-30 15:52:42]  >> git push OK
+[2026-11-30 15:52:48]  >> published itr_live_state.json (461096 bytes)
+[2026-11-30 15:52:53]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-11-30 15:52:53]  >> platform publish OK (1 file(s) updated, closed=8460)
+[2026-11-30 15:52:53] PAGES PUSH rc=0
+[2026-11-30 15:52:53] cycle OK closed=8460 open=1912 updated=2026-11-30 15:52:35
+[2026-11-30 15:54:54] reused the sync's always-open browser (port 9222)
+[2026-11-30 15:54:54] LOGGED IN
+[2026-11-30 15:56:09] pulled off=0 n=4000 accum=4000
+[2026-11-30 15:57:30] pulled off=4000 n=4000 accum=8000
+[2026-11-30 15:58:43] pulled off=8000 n=4000 accum=12000
+[2026-11-30 15:59:12] pulled off=12000 n=2082 accum=14082
+[2026-11-30 15:59:12] task index refreshed (6348 asset tags)
+[2026-11-30 15:59:13] updated dashboard_data.json itr_summary.live
+[2026-11-30 15:59:15]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-11-30 15:59:15]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-11-30 15:59 (closed=8460) rc=0 [main 6648c19a] ITR live update 2026-11-30 15:59 (closed=8460)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-11-30 15:59:23]  >> git push OK
+[2026-11-30 15:59:31]  >> published itr_live_state.json (461096 bytes)
+[2026-11-30 15:59:35]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-11-30 15:59:35]  >> platform publish OK (1 file(s) updated, closed=8460)
+[2026-11-30 15:59:35] PAGES PUSH rc=0
+[2026-11-30 15:59:35] cycle OK closed=8460 open=1912 updated=2026-11-30 15:59:13
