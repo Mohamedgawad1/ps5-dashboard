@@ -103402,3 +103402,17 @@ Call log:
 [2026-11-30 17:40:33]  >> platform publish OK (1 file(s) updated, closed=8462)
 [2026-11-30 17:40:33] PAGES PUSH rc=0
 [2026-11-30 17:40:33] cycle OK closed=8462 open=1910 updated=2026-11-30 17:40:07
+[2026-11-30 17:42:34] reused the sync's always-open browser (port 9222)
+[2026-11-30 17:42:34] LOGGED IN
+[2026-11-30 20:04:41] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-11-30 20:04:54] opened the one pull tab (none was open)
+[2026-11-30 20:04:54] reused the sync's always-open browser (port 9222)
+[2026-11-30 20:05:04] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-11-30 20:05:27] reuse failed: BrowserType.connect_over_cdp: Timeout 20000ms exceeded.
+Call log:
+  -  -> deep frozen-tab check
+[2026-11-30 20:05:31] closed frozen tab ABF247EB https://auth.intergraphsmartcloud.com/login/token/redirect?stateToken=
+[2026-11-30 20:05:54] opened the one pull tab (none was open)
+[2026-11-30 20:05:54] reused the sync's always-open browser (port 9222)
+[2026-11-30 20:05:54] LOGGED IN
+[2026-11-30 20:08:09] pulled off=0 n=4000 accum=4000
