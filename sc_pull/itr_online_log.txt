@@ -102043,3 +102043,57 @@ Call log:
 [2026-11-30 10:38:02] cycle OK closed=8460 open=1912 updated=2026-11-30 10:37:39
 [2026-11-30 10:40:03] reused the sync's always-open browser (port 9222)
 [2026-11-30 10:40:03] LOGGED IN
+[2026-11-30 10:40:50] pulled off=0 n=4000 accum=4000
+[2026-11-30 10:41:33] pulled off=4000 n=4000 accum=8000
+[2026-11-30 10:42:45] pulled off=8000 n=4000 accum=12000
+[2026-11-30 10:43:14] pulled off=12000 n=2082 accum=14082
+[2026-11-30 10:43:15] task index refreshed (6348 asset tags)
+[2026-11-30 10:43:15] updated dashboard_data.json itr_summary.live
+[2026-11-30 10:43:16]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-11-30 10:43:16]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-11-30 10:43 (closed=8460) rc=0 [main ea90ae18] ITR live update 2026-11-30 10:43 (closed=8460)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-11-30 10:43:22]  >> git push OK
+[2026-11-30 10:43:32]  >> published itr_live_state.json (461096 bytes)
+[2026-11-30 10:43:37]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-11-30 10:43:37]  >> platform publish OK (1 file(s) updated, closed=8460)
+[2026-11-30 10:43:37] PAGES PUSH rc=0
+[2026-11-30 10:43:37] cycle OK closed=8460 open=1912 updated=2026-11-30 10:43:15
+[2026-11-30 10:45:37] reused the sync's always-open browser (port 9222)
+[2026-11-30 10:45:37] LOGGED IN
+[2026-11-30 10:46:31] pulled off=0 n=4000 accum=4000
+[2026-11-30 10:47:31] pulled off=4000 n=4000 accum=8000
+[2026-11-30 10:48:34] pulled off=8000 n=4000 accum=12000
+[2026-11-30 10:49:05] pulled off=12000 n=2082 accum=14082
+[2026-11-30 10:49:05] task index refreshed (6348 asset tags)
+[2026-11-30 10:49:06] updated dashboard_data.json itr_summary.live
+[2026-11-30 10:49:08]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-11-30 10:49:08]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-11-30 10:49 (closed=8460) rc=0 [main 3ef298ed] ITR live update 2026-11-30 10:49 (closed=8460)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-11-30 10:49:13]  >> git push OK
+[2026-11-30 10:49:27]  .. itr_live_state.json publish hiccup (IncompleteRead(581291 bytes read, 54972 more expected)) - retrying
+[2026-11-30 10:49:46]  >> published itr_live_state.json (461096 bytes)
+[2026-11-30 10:49:49]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-11-30 10:49:49]  >> platform publish OK (1 file(s) updated, closed=8460)
+[2026-11-30 10:49:49] PAGES PUSH rc=0
+[2026-11-30 10:49:49] cycle OK closed=8460 open=1912 updated=2026-11-30 10:49:06
+[2026-11-30 10:51:59] reused the sync's always-open browser (port 9222)
+[2026-11-30 10:51:59] LOGGED IN
+[2026-11-30 10:52:57] pulled off=0 n=4000 accum=4000
+[2026-11-30 10:53:55] pulled off=4000 n=4000 accum=8000
+[2026-11-30 10:54:46] pulled off=8000 n=4000 accum=12000
+[2026-11-30 10:55:12] pulled off=12000 n=2082 accum=14082
+[2026-11-30 10:55:12] task index refreshed (6348 asset tags)
+[2026-11-30 10:55:12] updated dashboard_data.json itr_summary.live
+[2026-11-30 10:55:14]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-11-30 10:55:14]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-11-30 10:55 (closed=8460) rc=0 [main 54fb7228] ITR live update 2026-11-30 10:55 (closed=8460)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-11-30 10:55:20]  >> git push OK
+[2026-11-30 10:55:31]  >> published itr_live_state.json (461096 bytes)
+[2026-11-30 10:55:35]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-11-30 10:55:35]  >> platform publish OK (1 file(s) updated, closed=8460)
+[2026-11-30 10:55:35] PAGES PUSH rc=0
+[2026-11-30 10:55:35] cycle OK closed=8460 open=1912 updated=2026-11-30 10:55:12
+[2026-11-30 10:57:36] reused the sync's always-open browser (port 9222)
+[2026-11-30 10:57:36] LOGGED IN
+[2026-11-30 10:58:40] pulled off=0 n=4000 accum=4000
+[2026-11-30 10:59:44] pulled off=4000 n=4000 accum=8000
