@@ -16348,3 +16348,8 @@
 2026-11-30 20:04:36 cloud_auto_update started (interval 300s)
 2026-11-30 20:04:37 [trigger] state changed -> rebuilding downloads+pages
 2026-11-30 20:04:37 >> cloud->DPR
+2026-11-30 20:14:52    [sync] target : PS-5 COMPLETIONS DPR SUMMARY -30-11-2026.xlsx
+2026-11-30 20:14:52    [map] RFC PROGRESS columns verified: Priority=2, RFC BHMPS=3, RFC EIT=4, Baseline=5, Recovery=8, SIGNED=9, Milestone=10
+2026-11-30 20:14:52    [guard] REFUSING to write - 1 cell(s) outside the platform columns changed:
+2026-11-30 20:14:52    [guard]   PS5-60-03 col97: '46354' -> ''
+2026-11-30 20:14:52 >> local->DPR
