@@ -15711,3 +15711,636 @@
 2026-11-25 09:05:24    DONE - platform online + all downloads synced.
 2026-11-25 09:05:24 [mirror] PAGES -> _files
 2026-11-25 09:05:24 [done] build in 2968s
+2026-11-25 18:29:15 ==================================================
+2026-11-25 18:29:16 cloud_auto_update started (interval 300s)
+2026-11-25 18:29:17 [trigger] state changed -> rebuilding downloads+pages
+2026-11-25 18:29:17 >> cloud->DPR
+2026-11-25 18:41:45    [sync] target : PS-5 COMPLETIONS DPR SUMMARY -23nov-2026.xlsx
+2026-11-25 18:41:45    [map] RFC PROGRESS columns verified: Priority=2, RFC BHMPS=3, RFC EIT=4, Baseline=5, Recovery=8, SIGNED=9, Milestone=10
+2026-11-25 18:41:45    [guard] ok - 270 rows intact, 333 cell(s) written in mapped columns
+2026-11-25 18:41:45    sync 2026-11-25 18:41:39 -> PS-5 COMPLETIONS DPR SUMMARY -23nov-2026.xlsx
+2026-11-25 18:41:45    written=333 notes=0 colors=1
+2026-11-25 18:41:45    derived(auto in Excel, not written): RFC PROGRESS:BALANCE (PS5-05-01)
+2026-11-25 18:41:45 >> local->DPR
+2026-11-25 17:49:23 ==================================================
+2026-11-25 17:49:23 cloud_auto_update started (interval 300s)
+2026-11-25 17:49:25 [trigger] state changed -> rebuilding downloads+pages
+2026-11-25 17:49:25 [skip] another build in progress
+2026-11-26 07:21:11 ==================================================
+2026-11-26 07:21:11 cloud_auto_update started (interval 300s)
+2026-11-26 07:21:12 [trigger] state changed -> rebuilding downloads+pages
+2026-11-26 07:21:12 >> cloud->DPR
+2026-11-26 07:35:55    [sync] target : PS-5 COMPLETIONS DPR SUMMARY -23nov-2026.xlsx
+2026-11-26 07:35:55    [map] RFC PROGRESS columns verified: Priority=2, RFC BHMPS=3, RFC EIT=4, Baseline=5, Recovery=8, SIGNED=9, Milestone=10
+2026-11-26 07:35:55    [guard] ok - 270 rows intact, 333 cell(s) written in mapped columns
+2026-11-26 07:35:55    sync 2026-11-26 07:35:42 -> PS-5 COMPLETIONS DPR SUMMARY -23nov-2026.xlsx
+2026-11-26 07:35:55    written=333 notes=0 colors=1
+2026-11-26 07:35:55    derived(auto in Excel, not written): RFC PROGRESS:BALANCE (PS5-05-01)
+2026-11-26 07:35:55 >> local->DPR
+2026-11-26 07:53:29    [summery-sync] latest = PS-5 COMPLETIONS DPR SUMMARY -23nov-2026.xlsx  (edits: 86784 cells / 0 notes)
+2026-11-26 07:53:29      [summery-sync] OK -> 62021 cells, 0 notes written, 15627 skipped (no matching column)
+2026-11-26 07:53:29 >> explorer rebuild
+2026-11-26 07:56:31      OV itr   : ovTasks_TestsPlanned_1369.xlsx -> 14090+9661 rows, 16619 updates
+2026-11-26 07:56:31      Punch rows: 5255 | ITR rows: 23751 | RFC: 270 | Miles: 292
+2026-11-26 07:56:31      Subsystems: 295 | max punch/sub: 197 | max itr/sub: 1153
+2026-11-26 07:56:31      Carry-over: 0 notes, 0 colored rows, 23747 pinned cells
+2026-11-26 07:56:31    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 SUBSYSTEM EXPLORER.xlsx
+2026-11-26 07:56:31    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\subsystem_explorer.html
+2026-11-26 07:56:31 >> dashboard xlsm
+2026-11-26 08:02:01    Source : C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS-5 COMPLETIONS DPR SUMMARY -23nov-2026.xlsx
+2026-11-26 08:02:01      ITR rows 12 | Punch disc 10 | Miles 292 | Detail P 5255 | Detail I 23751 | RFC 270
+2026-11-26 08:02:01      Carry-over: dash 1 notes | detail 0 notes | 1 colored rows | 0 platform colors | 23747 pinned cells
+2026-11-26 08:02:01    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 DPR DASHBOARD.xlsm
+2026-11-26 08:02:01 >> platform full sync
+2026-11-26 08:13:04    >>> git commit / pull --rebase / push
+2026-11-26 08:13:04      committed the new build
+2026-11-26 08:13:04      rebased on origin/main
+2026-11-26 08:13:04      pushed to origin/main
+2026-11-26 08:13:04    
+2026-11-26 08:13:04    DONE - platform online + all downloads synced.
+2026-11-26 08:13:04 [mirror] PAGES -> _files
+2026-11-26 08:13:04 [done] build in 3112s
+2026-11-26 08:48:06 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-11-26 08:53:06 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-11-26 12:28:46 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-11-26 12:33:46 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-11-26 15:39:20 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-11-27 07:24:12 ==================================================
+2026-11-27 07:24:12 cloud_auto_update started (interval 300s)
+2026-11-27 07:24:14 [trigger] state changed -> rebuilding downloads+pages
+2026-11-27 07:24:14 >> cloud->DPR
+2026-11-27 07:36:38    [sync] target : PS-5 COMPLETIONS DPR SUMMARY -23nov-2026.xlsx
+2026-11-27 07:36:38    [map] RFC PROGRESS columns verified: Priority=2, RFC BHMPS=3, RFC EIT=4, Baseline=5, Recovery=8, SIGNED=9, Milestone=10
+2026-11-27 07:36:38    [guard] ok - 270 rows intact, 333 cell(s) written in mapped columns
+2026-11-27 07:36:38    sync 2026-11-27 07:36:33 -> PS-5 COMPLETIONS DPR SUMMARY -23nov-2026.xlsx
+2026-11-27 07:36:38    written=333 notes=0 colors=1
+2026-11-27 07:36:38    derived(auto in Excel, not written): RFC PROGRESS:BALANCE (PS5-05-01)
+2026-11-27 07:36:38 >> local->DPR
+2026-11-27 07:44:51    [summery-sync] latest = PS-5 COMPLETIONS DPR SUMMARY -23nov-2026.xlsx  (edits: 86784 cells / 0 notes)
+2026-11-27 07:44:51      [summery-sync] OK -> 62021 cells, 0 notes written, 15627 skipped (no matching column)
+2026-11-27 07:44:51 >> explorer rebuild
+2026-11-27 07:46:29      OV itr   : ovTasks_TestsPlanned_1369.xlsx -> 14090+9486 rows, 14624 updates
+2026-11-27 07:46:29      Punch rows: 5255 | ITR rows: 23576 | RFC: 270 | Miles: 292
+2026-11-27 07:46:29      Subsystems: 295 | max punch/sub: 197 | max itr/sub: 1153
+2026-11-27 07:46:29      Carry-over: 0 notes, 0 colored rows, 23747 pinned cells
+2026-11-27 07:46:29    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 SUBSYSTEM EXPLORER.xlsx
+2026-11-27 07:46:29    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\subsystem_explorer.html
+2026-11-27 07:46:29 >> dashboard xlsm
+2026-11-27 07:50:43    Source : C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS-5 COMPLETIONS DPR SUMMARY -23nov-2026.xlsx
+2026-11-27 07:50:43      ITR rows 12 | Punch disc 10 | Miles 292 | Detail P 5255 | Detail I 23576 | RFC 270
+2026-11-27 07:50:43      Carry-over: dash 1 notes | detail 0 notes | 1 colored rows | 0 platform colors | 23747 pinned cells
+2026-11-27 07:50:43    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 DPR DASHBOARD.xlsm
+2026-11-27 07:50:43 >> platform full sync
+2026-11-27 08:03:30    >>> git commit / pull --rebase / push
+2026-11-27 08:03:30      committed the new build
+2026-11-27 08:03:30      rebased on origin/main
+2026-11-27 08:03:30      pushed to origin/main
+2026-11-27 08:03:30    
+2026-11-27 08:03:30    DONE - platform online + all downloads synced.
+2026-11-27 08:03:30 [mirror] PAGES -> _files
+2026-11-27 08:03:30 [done] build in 2356s
+2026-11-27 08:08:30 [trigger] state changed -> rebuilding downloads+pages
+2026-11-27 08:08:30 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 08:08:30 [done] build in 0s (deferred)
+2026-11-27 08:12:30 [trigger] retrying postponed build
+2026-11-27 08:12:30 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 08:12:30 [done] build in 0s (deferred)
+2026-11-27 08:16:30 [trigger] retrying postponed build
+2026-11-27 08:16:31 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 08:16:31 [done] build in 1s (deferred)
+2026-11-27 08:20:31 [trigger] retrying postponed build
+2026-11-27 08:20:32 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 08:20:32 [done] build in 0s (deferred)
+2026-11-27 08:24:32 [trigger] retrying postponed build
+2026-11-27 08:24:32 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 08:24:32 [done] build in 0s (deferred)
+2026-11-27 08:28:33 [trigger] retrying postponed build
+2026-11-27 08:28:33 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 08:28:33 [done] build in 0s (deferred)
+2026-11-27 08:32:33 [trigger] retrying postponed build
+2026-11-27 08:32:33 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 08:32:33 [done] build in 0s (deferred)
+2026-11-27 08:36:34 [trigger] retrying postponed build
+2026-11-27 08:36:34 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 08:36:34 [done] build in 0s (deferred)
+2026-11-27 08:40:35 [trigger] retrying postponed build
+2026-11-27 08:40:35 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 08:40:35 [done] build in 0s (deferred)
+2026-11-27 08:44:35 [trigger] retrying postponed build
+2026-11-27 08:44:35 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 08:44:35 [done] build in 0s (deferred)
+2026-11-27 08:48:36 [trigger] retrying postponed build
+2026-11-27 08:48:36 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 08:48:36 [done] build in 0s (deferred)
+2026-11-27 08:52:36 [trigger] retrying postponed build
+2026-11-27 08:52:36 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 08:52:36 [done] build in 0s (deferred)
+2026-11-27 08:56:37 [trigger] retrying postponed build
+2026-11-27 08:56:37 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 08:56:37 [done] build in 0s (deferred)
+2026-11-27 09:00:37 [trigger] retrying postponed build
+2026-11-27 09:00:37 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 09:00:37 [done] build in 0s (deferred)
+2026-11-27 09:04:38 [trigger] retrying postponed build
+2026-11-27 09:04:38 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 09:04:38 [done] build in 0s (deferred)
+2026-11-27 09:08:38 [trigger] retrying postponed build
+2026-11-27 09:08:38 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 09:08:38 [done] build in 0s (deferred)
+2026-11-27 09:12:38 [trigger] retrying postponed build
+2026-11-27 09:12:38 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 09:12:38 [done] build in 0s (deferred)
+2026-11-27 09:16:39 [trigger] retrying postponed build
+2026-11-27 09:16:39 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 09:16:39 [done] build in 0s (deferred)
+2026-11-27 09:20:39 [trigger] retrying postponed build
+2026-11-27 09:20:39 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 09:20:39 [done] build in 0s (deferred)
+2026-11-27 09:24:40 [trigger] retrying postponed build
+2026-11-27 09:24:40 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 09:24:40 [done] build in 0s (deferred)
+2026-11-27 09:28:40 [trigger] retrying postponed build
+2026-11-27 09:28:40 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 09:28:40 [done] build in 0s (deferred)
+2026-11-27 09:32:41 [trigger] retrying postponed build
+2026-11-27 09:32:41 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 09:32:41 [done] build in 0s (deferred)
+2026-11-27 09:36:41 [trigger] retrying postponed build
+2026-11-27 09:36:41 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 09:36:41 [done] build in 0s (deferred)
+2026-11-27 09:40:41 [trigger] retrying postponed build
+2026-11-27 09:40:41 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 09:40:41 [done] build in 0s (deferred)
+2026-11-27 09:44:42 [trigger] retrying postponed build
+2026-11-27 09:44:42 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 09:44:42 [done] build in 0s (deferred)
+2026-11-27 09:48:42 [trigger] retrying postponed build
+2026-11-27 09:48:42 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 09:48:42 [done] build in 0s (deferred)
+2026-11-27 09:52:43 [trigger] retrying postponed build
+2026-11-27 09:52:43 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 09:52:43 [done] build in 0s (deferred)
+2026-11-27 09:56:43 [trigger] retrying postponed build
+2026-11-27 09:56:43 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 09:56:43 [done] build in 0s (deferred)
+2026-11-27 10:00:44 [trigger] retrying postponed build
+2026-11-27 10:00:44 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 10:00:44 [done] build in 0s (deferred)
+2026-11-27 10:04:44 [trigger] retrying postponed build
+2026-11-27 10:04:44 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 10:04:44 [done] build in 0s (deferred)
+2026-11-27 10:08:44 [trigger] retrying postponed build
+2026-11-27 10:08:44 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 10:08:44 [done] build in 0s (deferred)
+2026-11-27 10:12:45 [trigger] retrying postponed build
+2026-11-27 10:12:45 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 10:12:45 [done] build in 0s (deferred)
+2026-11-27 10:16:45 [trigger] retrying postponed build
+2026-11-27 10:16:46 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 10:16:46 [done] build in 0s (deferred)
+2026-11-27 10:20:46 [trigger] retrying postponed build
+2026-11-27 10:20:46 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 10:20:46 [done] build in 0s (deferred)
+2026-11-27 10:24:47 [trigger] retrying postponed build
+2026-11-27 10:24:47 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 10:24:47 [done] build in 0s (deferred)
+2026-11-27 10:28:47 [trigger] retrying postponed build
+2026-11-27 10:28:47 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 10:28:47 [done] build in 0s (deferred)
+2026-11-27 10:32:47 [trigger] retrying postponed build
+2026-11-27 10:32:47 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 10:32:47 [done] build in 0s (deferred)
+2026-11-27 10:36:49 [trigger] retrying postponed build
+2026-11-27 10:36:49 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 10:36:49 [done] build in 0s (deferred)
+2026-11-27 10:40:49 [trigger] retrying postponed build
+2026-11-27 10:40:49 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 10:40:49 [done] build in 0s (deferred)
+2026-11-27 10:44:50 [trigger] retrying postponed build
+2026-11-27 10:44:50 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 10:44:50 [done] build in 0s (deferred)
+2026-11-27 10:48:51 [trigger] retrying postponed build
+2026-11-27 10:48:51 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 10:48:51 [done] build in 0s (deferred)
+2026-11-27 10:52:51 [trigger] retrying postponed build
+2026-11-27 10:52:51 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 10:52:51 [done] build in 0s (deferred)
+2026-11-27 10:56:52 [trigger] retrying postponed build
+2026-11-27 10:56:52 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 10:56:52 [done] build in 0s (deferred)
+2026-11-27 11:00:53 [trigger] retrying postponed build
+2026-11-27 11:00:53 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 11:00:53 [done] build in 0s (deferred)
+2026-11-27 11:04:54 [trigger] retrying postponed build
+2026-11-27 11:04:54 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 11:04:54 [done] build in 0s (deferred)
+2026-11-27 11:08:54 [trigger] retrying postponed build
+2026-11-27 11:08:54 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 11:08:54 [done] build in 0s (deferred)
+2026-11-27 11:12:54 [trigger] retrying postponed build
+2026-11-27 11:12:54 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 11:12:54 [done] build in 0s (deferred)
+2026-11-27 11:16:55 [trigger] retrying postponed build
+2026-11-27 11:16:55 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 11:16:55 [done] build in 0s (deferred)
+2026-11-27 11:20:55 [trigger] retrying postponed build
+2026-11-27 11:20:55 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 11:20:55 [done] build in 0s (deferred)
+2026-11-27 11:24:56 [trigger] retrying postponed build
+2026-11-27 11:24:56 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 11:24:56 [done] build in 0s (deferred)
+2026-11-27 11:28:56 [trigger] retrying postponed build
+2026-11-27 11:28:56 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 11:28:56 [done] build in 0s (deferred)
+2026-11-27 11:32:58 [trigger] retrying postponed build
+2026-11-27 11:32:58 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 11:32:58 [done] build in 0s (deferred)
+2026-11-27 11:36:58 [trigger] retrying postponed build
+2026-11-27 11:36:58 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 11:36:58 [done] build in 0s (deferred)
+2026-11-27 11:41:00 [trigger] retrying postponed build
+2026-11-27 11:41:00 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 11:41:00 [done] build in 0s (deferred)
+2026-11-27 11:45:00 [trigger] retrying postponed build
+2026-11-27 11:45:00 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 11:45:00 [done] build in 0s (deferred)
+2026-11-27 11:49:01 [trigger] retrying postponed build
+2026-11-27 11:49:01 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 11:49:01 [done] build in 0s (deferred)
+2026-11-27 11:53:03 [trigger] retrying postponed build
+2026-11-27 11:53:03 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 11:53:03 [done] build in 0s (deferred)
+2026-11-27 11:57:04 [trigger] retrying postponed build
+2026-11-27 11:57:04 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 11:57:04 [done] build in 0s (deferred)
+2026-11-27 12:01:05 [trigger] retrying postponed build
+2026-11-27 12:01:05 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 12:01:05 [done] build in 0s (deferred)
+2026-11-27 12:05:05 [trigger] retrying postponed build
+2026-11-27 12:05:05 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 12:05:05 [done] build in 0s (deferred)
+2026-11-27 12:09:07 [trigger] retrying postponed build
+2026-11-27 12:09:07 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 12:09:07 [done] build in 0s (deferred)
+2026-11-27 12:13:08 [trigger] retrying postponed build
+2026-11-27 12:13:09 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 12:13:09 [done] build in 0s (deferred)
+2026-11-27 12:17:09 [trigger] retrying postponed build
+2026-11-27 12:17:09 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 12:17:09 [done] build in 0s (deferred)
+2026-11-27 12:21:09 [trigger] retrying postponed build
+2026-11-27 12:21:09 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 12:21:09 [done] build in 0s (deferred)
+2026-11-27 12:25:10 [trigger] retrying postponed build
+2026-11-27 12:25:10 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 12:25:10 [done] build in 0s (deferred)
+2026-11-27 12:29:11 [trigger] retrying postponed build
+2026-11-27 12:29:11 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 12:29:11 [done] build in 0s (deferred)
+2026-11-27 12:33:11 [trigger] retrying postponed build
+2026-11-27 12:33:11 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 12:33:11 [done] build in 0s (deferred)
+2026-11-27 12:37:12 [trigger] retrying postponed build
+2026-11-27 12:37:12 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 12:37:12 [done] build in 0s (deferred)
+2026-11-27 12:41:13 [trigger] retrying postponed build
+2026-11-27 12:41:13 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 12:41:13 [done] build in 0s (deferred)
+2026-11-27 12:45:14 [trigger] retrying postponed build
+2026-11-27 12:45:14 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 12:45:14 [done] build in 0s (deferred)
+2026-11-27 12:49:15 [trigger] retrying postponed build
+2026-11-27 12:49:15 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 12:49:15 [done] build in 0s (deferred)
+2026-11-27 12:53:15 [trigger] retrying postponed build
+2026-11-27 12:53:15 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 12:53:15 [done] build in 0s (deferred)
+2026-11-27 12:57:15 [trigger] retrying postponed build
+2026-11-27 12:57:15 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 12:57:15 [done] build in 0s (deferred)
+2026-11-27 13:01:16 [trigger] retrying postponed build
+2026-11-27 13:01:16 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 13:01:16 [done] build in 0s (deferred)
+2026-11-27 13:05:17 [trigger] retrying postponed build
+2026-11-27 13:05:17 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 13:05:17 [done] build in 0s (deferred)
+2026-11-27 13:09:17 [trigger] retrying postponed build
+2026-11-27 13:09:17 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 13:09:17 [done] build in 0s (deferred)
+2026-11-27 13:13:17 [trigger] retrying postponed build
+2026-11-27 13:13:17 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 13:13:17 [done] build in 0s (deferred)
+2026-11-27 13:17:18 [trigger] retrying postponed build
+2026-11-27 13:17:18 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 13:17:18 [done] build in 0s (deferred)
+2026-11-27 13:21:18 [trigger] retrying postponed build
+2026-11-27 13:21:18 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 13:21:18 [done] build in 0s (deferred)
+2026-11-27 13:25:19 [trigger] retrying postponed build
+2026-11-27 13:25:19 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 13:25:19 [done] build in 0s (deferred)
+2026-11-27 13:29:19 [trigger] retrying postponed build
+2026-11-27 13:29:19 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 13:29:19 [done] build in 0s (deferred)
+2026-11-27 13:33:19 [trigger] retrying postponed build
+2026-11-27 13:33:19 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 13:33:19 [done] build in 0s (deferred)
+2026-11-27 13:37:20 [trigger] retrying postponed build
+2026-11-27 13:37:20 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 13:37:20 [done] build in 0s (deferred)
+2026-11-27 13:42:44 [warn] cloud fetch failed: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond>
+2026-11-27 13:42:44 [trigger] retrying postponed build
+2026-11-27 13:42:44 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 13:42:44 [done] build in 0s (deferred)
+2026-11-27 13:46:44 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-11-27 13:46:44 [trigger] retrying postponed build
+2026-11-27 13:46:44 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 13:46:44 [done] build in 0s (deferred)
+2026-11-27 13:50:44 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-11-27 13:50:44 [trigger] retrying postponed build
+2026-11-27 13:50:44 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 13:50:44 [done] build in 0s (deferred)
+2026-11-27 13:54:44 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-11-27 13:54:44 [trigger] retrying postponed build
+2026-11-27 13:54:44 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 13:54:44 [done] build in 0s (deferred)
+2026-11-27 13:58:44 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-11-27 13:58:44 [trigger] retrying postponed build
+2026-11-27 13:58:44 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 13:58:44 [done] build in 0s (deferred)
+2026-11-27 14:02:44 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-11-27 14:02:44 [trigger] retrying postponed build
+2026-11-27 14:02:44 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 14:02:44 [done] build in 0s (deferred)
+2026-11-27 14:06:56 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-11-27 14:06:56 [trigger] retrying postponed build
+2026-11-27 14:06:56 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 14:06:56 [done] build in 0s (deferred)
+2026-11-27 14:10:56 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-11-27 14:10:56 [trigger] retrying postponed build
+2026-11-27 14:10:56 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 14:10:56 [done] build in 0s (deferred)
+2026-11-27 14:14:56 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-11-27 14:14:56 [trigger] retrying postponed build
+2026-11-27 14:14:56 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 14:14:56 [done] build in 0s (deferred)
+2026-11-27 14:18:57 [trigger] retrying postponed build
+2026-11-27 14:18:57 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 14:18:57 [done] build in 0s (deferred)
+2026-11-27 14:22:57 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-11-27 14:22:57 [trigger] retrying postponed build
+2026-11-27 14:22:57 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 14:22:57 [done] build in 0s (deferred)
+2026-11-27 14:26:57 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-11-27 14:26:57 [trigger] retrying postponed build
+2026-11-27 14:26:57 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 14:26:57 [done] build in 0s (deferred)
+2026-11-27 14:30:57 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-11-27 14:30:57 [trigger] retrying postponed build
+2026-11-27 14:30:57 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 14:30:57 [done] build in 0s (deferred)
+2026-11-27 14:34:57 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-11-27 14:34:57 [trigger] retrying postponed build
+2026-11-27 14:34:57 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 14:34:57 [done] build in 0s (deferred)
+2026-11-27 14:38:57 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-11-27 14:38:57 [trigger] retrying postponed build
+2026-11-27 14:38:57 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 14:38:57 [done] build in 0s (deferred)
+2026-11-27 14:42:58 [trigger] retrying postponed build
+2026-11-27 14:42:58 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 14:42:58 [done] build in 0s (deferred)
+2026-11-27 14:46:58 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-11-27 14:46:58 [trigger] retrying postponed build
+2026-11-27 14:46:58 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 14:46:58 [done] build in 0s (deferred)
+2026-11-27 14:50:58 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-11-27 14:50:58 [trigger] retrying postponed build
+2026-11-27 14:50:58 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 14:50:58 [done] build in 0s (deferred)
+2026-11-27 14:54:58 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-11-27 14:54:58 [trigger] retrying postponed build
+2026-11-27 14:54:58 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 14:54:58 [done] build in 0s (deferred)
+2026-11-27 14:58:58 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-11-27 14:58:58 [trigger] retrying postponed build
+2026-11-27 14:58:58 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 14:58:58 [done] build in 0s (deferred)
+2026-11-27 15:02:58 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-11-27 15:02:58 [trigger] retrying postponed build
+2026-11-27 15:02:58 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 15:02:58 [done] build in 0s (deferred)
+2026-11-27 15:06:59 [trigger] retrying postponed build
+2026-11-27 15:06:59 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 15:06:59 [done] build in 0s (deferred)
+2026-11-27 15:10:59 [trigger] retrying postponed build
+2026-11-27 15:10:59 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 15:10:59 [done] build in 0s (deferred)
+2026-11-27 15:15:00 [trigger] retrying postponed build
+2026-11-27 15:15:00 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 15:15:00 [done] build in 0s (deferred)
+2026-11-27 15:19:00 [trigger] retrying postponed build
+2026-11-27 15:19:00 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 15:19:00 [done] build in 0s (deferred)
+2026-11-27 15:23:38 [trigger] retrying postponed build
+2026-11-27 15:23:38 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 15:23:38 [done] build in 0s (deferred)
+2026-11-27 15:27:38 [trigger] retrying postponed build
+2026-11-27 15:27:38 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 15:27:38 [done] build in 0s (deferred)
+2026-11-27 15:31:39 [trigger] retrying postponed build
+2026-11-27 15:31:39 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 15:31:39 [done] build in 0s (deferred)
+2026-11-27 15:35:40 [trigger] retrying postponed build
+2026-11-27 15:35:40 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 15:35:40 [done] build in 0s (deferred)
+2026-11-27 15:39:40 [trigger] retrying postponed build
+2026-11-27 15:39:40 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 15:39:40 [done] build in 0s (deferred)
+2026-11-27 15:43:40 [trigger] retrying postponed build
+2026-11-27 15:43:40 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 15:43:41 [done] build in 0s (deferred)
+2026-11-27 15:47:41 [trigger] retrying postponed build
+2026-11-27 15:47:41 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 15:47:41 [done] build in 0s (deferred)
+2026-11-27 15:51:42 [trigger] retrying postponed build
+2026-11-27 15:51:42 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 15:51:42 [done] build in 0s (deferred)
+2026-11-27 15:55:42 [trigger] retrying postponed build
+2026-11-27 15:55:42 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 15:55:42 [done] build in 0s (deferred)
+2026-11-27 15:59:42 [trigger] retrying postponed build
+2026-11-27 15:59:42 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 15:59:42 [done] build in 0s (deferred)
+2026-11-27 16:03:44 [trigger] retrying postponed build
+2026-11-27 16:03:44 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 16:03:44 [done] build in 0s (deferred)
+2026-11-27 16:07:44 [trigger] retrying postponed build
+2026-11-27 16:07:44 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 16:07:44 [done] build in 0s (deferred)
+2026-11-27 16:11:45 [trigger] retrying postponed build
+2026-11-27 16:11:45 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 16:11:45 [done] build in 0s (deferred)
+2026-11-27 16:15:46 [trigger] retrying postponed build
+2026-11-27 16:15:46 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 16:15:46 [done] build in 0s (deferred)
+2026-11-27 16:19:46 [trigger] retrying postponed build
+2026-11-27 16:19:46 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 16:19:46 [done] build in 0s (deferred)
+2026-11-27 16:23:47 [trigger] retrying postponed build
+2026-11-27 16:23:47 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 16:23:47 [done] build in 0s (deferred)
+2026-11-27 16:27:47 [trigger] retrying postponed build
+2026-11-27 16:27:47 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 16:27:47 [done] build in 0s (deferred)
+2026-11-27 16:31:48 [trigger] retrying postponed build
+2026-11-27 16:31:48 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 16:31:48 [done] build in 0s (deferred)
+2026-11-27 16:35:48 [trigger] retrying postponed build
+2026-11-27 16:35:48 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 16:35:48 [done] build in 0s (deferred)
+2026-11-27 16:39:48 [trigger] retrying postponed build
+2026-11-27 16:39:48 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 16:39:48 [done] build in 0s (deferred)
+2026-11-27 16:43:49 [trigger] retrying postponed build
+2026-11-27 16:43:49 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 16:43:49 [done] build in 0s (deferred)
+2026-11-27 16:47:50 [trigger] retrying postponed build
+2026-11-27 16:47:50 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 16:47:50 [done] build in 0s (deferred)
+2026-11-27 16:51:51 [trigger] retrying postponed build
+2026-11-27 16:51:51 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 16:51:51 [done] build in 0s (deferred)
+2026-11-27 16:55:52 [trigger] retrying postponed build
+2026-11-27 16:55:52 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 16:55:52 [done] build in 0s (deferred)
+2026-11-27 16:59:52 [trigger] retrying postponed build
+2026-11-27 16:59:52 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 16:59:52 [done] build in 0s (deferred)
+2026-11-27 17:03:52 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-11-27 17:03:52 [trigger] retrying postponed build
+2026-11-27 17:03:52 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 17:03:52 [done] build in 0s (deferred)
+2026-11-27 17:07:52 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-11-27 17:07:52 [trigger] retrying postponed build
+2026-11-27 17:07:52 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 17:07:52 [done] build in 0s (deferred)
+2026-11-27 17:11:53 [trigger] retrying postponed build
+2026-11-27 17:11:53 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 17:11:53 [done] build in 0s (deferred)
+2026-11-27 17:15:54 [trigger] retrying postponed build
+2026-11-27 17:15:54 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 17:15:54 [done] build in 0s (deferred)
+2026-11-27 17:19:54 [trigger] retrying postponed build
+2026-11-27 17:19:54 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 17:19:54 [done] build in 0s (deferred)
+2026-11-27 17:23:56 [trigger] retrying postponed build
+2026-11-27 17:23:56 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 17:23:56 [done] build in 0s (deferred)
+2026-11-27 17:27:57 [trigger] retrying postponed build
+2026-11-27 17:27:57 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 17:27:57 [done] build in 0s (deferred)
+2026-11-27 17:31:57 [trigger] retrying postponed build
+2026-11-27 17:31:58 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 17:31:58 [done] build in 0s (deferred)
+2026-11-27 17:35:59 [trigger] retrying postponed build
+2026-11-27 17:35:59 [defer] "PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-11-27 17:35:59 [done] build in 0s (deferred)
+2026-11-28 07:13:40 ==================================================
+2026-11-28 07:13:40 cloud_auto_update started (interval 300s)
+2026-11-28 07:13:41 [trigger] state changed -> rebuilding downloads+pages
+2026-11-28 07:13:41 >> cloud->DPR
+2026-11-28 07:23:09    [sync] target : PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx
+2026-11-28 07:23:09    [map] RFC PROGRESS columns verified: Priority=2, RFC BHMPS=3, RFC EIT=4, Baseline=5, Recovery=8, SIGNED=9, Milestone=10
+2026-11-28 07:23:09    [guard] REFUSING to write - 1 cell(s) outside the platform columns changed:
+2026-11-28 07:23:09    [guard]   PS5-60-03 col97: '2026-11-21 00:00:00' -> ''
+2026-11-28 07:23:09 >> local->DPR
+2026-11-28 07:29:55    [summery-sync] latest = PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx  (edits: 87629 cells / 0 notes)
+2026-11-28 07:29:55      [summery-sync] OK -> 62093 cells, 0 notes written, 15627 skipped (no matching column)
+2026-11-28 07:29:55 >> explorer rebuild
+2026-11-28 07:32:49      OV itr   : ovTasks_TestsPlanned_1369.xlsx -> 14094+9655 rows, 16047 updates
+2026-11-28 07:32:49      Punch rows: 5285 | ITR rows: 23749 | RFC: 270 | Miles: 292
+2026-11-28 07:32:49      Subsystems: 295 | max punch/sub: 197 | max itr/sub: 1153
+2026-11-28 07:32:49      Carry-over: 0 notes, 0 colored rows, 23747 pinned cells
+2026-11-28 07:32:49    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 SUBSYSTEM EXPLORER.xlsx
+2026-11-28 07:32:49    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\subsystem_explorer.html
+2026-11-28 07:32:49 >> dashboard xlsm
+2026-11-28 07:38:23    Source : C:\Users\mylap\Downloads\PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx
+2026-11-28 07:38:23      ITR rows 12 | Punch disc 10 | Miles 292 | Detail P 5285 | Detail I 23749 | RFC 270
+2026-11-28 07:38:23      Carry-over: dash 1 notes | detail 0 notes | 1 colored rows | 0 platform colors | 23913 pinned cells
+2026-11-28 07:38:23    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 DPR DASHBOARD.xlsm
+2026-11-28 07:38:23 >> platform full sync
+2026-11-28 07:49:31    >>> git commit / pull --rebase / push
+2026-11-28 07:49:31      committed the new build
+2026-11-28 07:49:31      rebased on origin/main
+2026-11-28 07:49:31      pushed to origin/main
+2026-11-28 07:49:31    
+2026-11-28 07:49:31    DONE - platform online + all downloads synced.
+2026-11-28 07:49:31 [mirror] PAGES -> _files
+2026-11-28 07:49:31 [done] build in 2150s
+2026-11-28 07:54:31 [trigger] state changed -> rebuilding downloads+pages
+2026-11-28 07:54:32 >> cloud->DPR
+2026-11-28 08:04:12    [sync] target : PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx
+2026-11-28 08:04:12    [map] RFC PROGRESS columns verified: Priority=2, RFC BHMPS=3, RFC EIT=4, Baseline=5, Recovery=8, SIGNED=9, Milestone=10
+2026-11-28 08:04:12    [guard] ok - 270 rows intact, 333 cell(s) written in mapped columns
+2026-11-28 08:04:12    sync 2026-11-28 08:04:06 -> PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx
+2026-11-28 08:04:12    written=333 notes=0 colors=1
+2026-11-28 08:04:12    derived(auto in Excel, not written): RFC PROGRESS:BALANCE (PS5-05-01)
+2026-11-28 08:04:12 >> local->DPR
+2026-11-28 08:13:19    [summery-sync] latest = PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx  (edits: 87989 cells / 0 notes)
+2026-11-28 08:13:19      [summery-sync] OK -> 62377 cells, 0 notes written, 15631 skipped (no matching column)
+2026-11-28 08:13:19 >> explorer rebuild
+2026-11-28 08:15:25      OV itr   : ovTasks_TestsPlanned_1369.xlsx -> 14094+9655 rows, 16122 updates
+2026-11-28 08:15:25      Punch rows: 5285 | ITR rows: 23749 | RFC: 270 | Miles: 292
+2026-11-28 08:15:25      Subsystems: 295 | max punch/sub: 197 | max itr/sub: 1153
+2026-11-28 08:15:25      Carry-over: 0 notes, 0 colored rows, 23913 pinned cells
+2026-11-28 08:15:25    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 SUBSYSTEM EXPLORER.xlsx
+2026-11-28 08:15:25    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\subsystem_explorer.html
+2026-11-28 08:15:25 >> dashboard xlsm
+2026-11-28 08:19:24    Source : C:\Users\mylap\Downloads\PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx
+2026-11-28 08:19:24      ITR rows 12 | Punch disc 10 | Miles 292 | Detail P 5285 | Detail I 23749 | RFC 270
+2026-11-28 08:19:24      Carry-over: dash 1 notes | detail 0 notes | 1 colored rows | 0 platform colors | 23913 pinned cells
+2026-11-28 08:19:24    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 DPR DASHBOARD.xlsm
+2026-11-28 08:19:24 >> platform full sync
+2026-11-28 08:26:14    >>> git commit / pull --rebase / push
+2026-11-28 08:26:14      committed the new build
+2026-11-28 08:26:14      rebased on origin/main
+2026-11-28 08:26:14      pushed to origin/main
+2026-11-28 08:26:14    
+2026-11-28 08:26:14    DONE - platform online + all downloads synced.
+2026-11-28 08:26:14 [mirror] PAGES -> _files
+2026-11-28 08:26:14 [done] build in 1903s
+2026-11-30 07:18:40 ==================================================
+2026-11-30 07:18:40 cloud_auto_update started (interval 300s)
+2026-11-30 07:18:41 [trigger] state changed -> rebuilding downloads+pages
+2026-11-30 07:18:41 >> cloud->DPR
+2026-11-30 07:34:37    [sync] target : PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx
+2026-11-30 07:34:37    [map] RFC PROGRESS columns verified: Priority=2, RFC BHMPS=3, RFC EIT=4, Baseline=5, Recovery=8, SIGNED=9, Milestone=10
+2026-11-30 07:34:37    [guard] ok - 270 rows intact, 333 cell(s) written in mapped columns
+2026-11-30 07:34:37    sync 2026-11-30 07:34:31 -> PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx
+2026-11-30 07:34:37    written=333 notes=0 colors=1
+2026-11-30 07:34:37    derived(auto in Excel, not written): RFC PROGRESS:BALANCE (PS5-05-01)
+2026-11-30 07:34:37 >> local->DPR
+2026-11-30 07:45:07    [summery-sync] latest = PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx  (edits: 87989 cells / 0 notes)
+2026-11-30 07:45:07      [summery-sync] OK -> 62377 cells, 0 notes written, 15631 skipped (no matching column)
+2026-11-30 07:45:07 >> explorer rebuild
+2026-11-30 07:47:31      OV itr   : ovTasks_TestsPlanned_1369.xlsx -> 14094+9655 rows, 16122 updates
+2026-11-30 07:47:31      Punch rows: 5285 | ITR rows: 23749 | RFC: 270 | Miles: 292
+2026-11-30 07:47:31      Subsystems: 295 | max punch/sub: 197 | max itr/sub: 1153
+2026-11-30 07:47:31      Carry-over: 0 notes, 0 colored rows, 23913 pinned cells
+2026-11-30 07:47:31    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 SUBSYSTEM EXPLORER.xlsx
+2026-11-30 07:47:31    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\subsystem_explorer.html
+2026-11-30 07:47:31 >> dashboard xlsm
+2026-11-30 07:50:39    Source : C:\Users\mylap\Downloads\PS-5 COMPLETIONS DPR SUMMARY -26nov-2026（punch）.xlsx
+2026-11-30 07:50:39      ITR rows 12 | Punch disc 10 | Miles 292 | Detail P 5285 | Detail I 23749 | RFC 270
+2026-11-30 07:50:39      Carry-over: dash 1 notes | detail 0 notes | 1 colored rows | 0 platform colors | 23913 pinned cells
+2026-11-30 07:50:39    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 DPR DASHBOARD.xlsm
+2026-11-30 07:50:39 >> platform full sync
+2026-11-30 07:56:54    >>> git commit / pull --rebase / push
+2026-11-30 07:56:54      committed the new build
+2026-11-30 07:56:54      rebased on origin/main
+2026-11-30 07:56:54      pushed to origin/main
+2026-11-30 07:56:54    
+2026-11-30 07:56:54    DONE - platform online + all downloads synced.
+2026-11-30 07:56:54 [mirror] PAGES -> _files
+2026-11-30 07:56:54 [done] build in 2294s

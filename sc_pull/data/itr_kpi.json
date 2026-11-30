@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-11-25 14:58:55",
+  "updated": "2026-11-30 08:29:16",
   "total_tasks_ps5": 14082,
   "eit_total": 10372,
   "eit_by_discipline": {
@@ -9,55 +9,20 @@
     "E": 4683,
     "T": 1078
   },
-  "closed": 8289,
-  "open": 2083,
-  "today_closed": 15,
+  "closed": 8460,
+  "open": 1912,
+  "today_closed": 17,
   "closed_by_discipline": {
-    "I": 3863,
-    "E": 4102,
-    "T": 324
+    "I": 3963,
+    "E": 4152,
+    "T": 345
   },
   "open_by_discipline": {
-    "I": 748,
-    "E": 581,
-    "T": 754
+    "I": 648,
+    "E": 531,
+    "T": 733
   },
   "daily": [
-    {
-      "label": "2026-10-27",
-      "E": 0,
-      "I": 5,
-      "T": 0,
-      "Total": 5
-    },
-    {
-      "label": "2026-10-28",
-      "E": 17,
-      "I": 6,
-      "T": 0,
-      "Total": 23
-    },
-    {
-      "label": "2026-10-29",
-      "E": 43,
-      "I": 24,
-      "T": 0,
-      "Total": 67
-    },
-    {
-      "label": "2026-10-30",
-      "E": 51,
-      "I": 0,
-      "T": 0,
-      "Total": 51
-    },
-    {
-      "label": "2026-10-31",
-      "E": 38,
-      "I": 7,
-      "T": 0,
-      "Total": 45
-    },
     {
       "label": "2026-11-01",
       "E": 0,
@@ -222,47 +187,64 @@
     {
       "label": "2026-11-24",
       "E": 12,
-      "I": 14,
+      "I": 22,
       "T": 0,
-      "Total": 26
+      "Total": 34
     },
     {
       "label": "2026-11-25",
-      "E": 4,
-      "I": 11,
+      "E": 10,
+      "I": 30,
       "T": 0,
-      "Total": 15
+      "Total": 40
+    },
+    {
+      "label": "2026-11-26",
+      "E": 13,
+      "I": 12,
+      "T": 0,
+      "Total": 25
+    },
+    {
+      "label": "2026-11-27",
+      "E": 17,
+      "I": 19,
+      "T": 0,
+      "Total": 36
+    },
+    {
+      "label": "2026-11-28",
+      "E": 14,
+      "I": 25,
+      "T": 21,
+      "Total": 60
+    },
+    {
+      "label": "2026-11-29",
+      "E": 0,
+      "I": 0,
+      "T": 0,
+      "Total": 0
+    },
+    {
+      "label": "2026-11-30",
+      "E": 0,
+      "I": 17,
+      "T": 0,
+      "Total": 17
     }
   ],
-  "closed_this_week": 93,
-  "closed_this_month": 1090,
+  "closed_this_week": 17,
+  "closed_this_month": 1261,
   "today_milestone": [
     {
-      "milestone": "Milestone B",
+      "milestone": "Milestone E",
       "disc": "I",
       "discipline": "Instrumentation (I)",
-      "count": 2
-    },
-    {
-      "milestone": "Milestone D",
-      "disc": "I",
-      "discipline": "Instrumentation (I)",
-      "count": 8
-    },
-    {
-      "milestone": "Milestone F",
-      "disc": "I",
-      "discipline": "Instrumentation (I)",
-      "count": 1
-    },
-    {
-      "milestone": "Milestone G",
-      "disc": "E",
-      "discipline": "Electrical (E)",
-      "count": 4
+      "count": 17
     }
   ],
-  "today_milestone_total": 15,
+  "today_milestone_total": 17,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -296,13 +278,13 @@
       "label": "Milestone C",
       "raw": "PS5 - Milestone C",
       "total": 958,
-      "closed": 637,
-      "remaining": 321,
-      "pct": 66.5,
+      "closed": 638,
+      "remaining": 320,
+      "pct": 66.6,
       "status": {
-        "Closed": 637,
+        "Closed": 638,
         "Submitted": 0,
-        "To be completed": 320,
+        "To be completed": 319,
         "Other": 1
       }
     },
@@ -310,13 +292,13 @@
       "label": "Milestone D",
       "raw": "PS5 - Milestone D",
       "total": 3461,
-      "closed": 2921,
-      "remaining": 540,
-      "pct": 84.4,
+      "closed": 3005,
+      "remaining": 456,
+      "pct": 86.8,
       "status": {
-        "Closed": 2921,
+        "Closed": 3005,
         "Submitted": 0,
-        "To be completed": 538,
+        "To be completed": 454,
         "Other": 2
       }
     },
@@ -324,13 +306,13 @@
       "label": "Milestone E",
       "raw": "PS5 - Milestone E",
       "total": 1550,
-      "closed": 1437,
-      "remaining": 113,
-      "pct": 92.7,
+      "closed": 1471,
+      "remaining": 79,
+      "pct": 94.9,
       "status": {
-        "Closed": 1437,
+        "Closed": 1471,
         "Submitted": 0,
-        "To be completed": 111,
+        "To be completed": 77,
         "Other": 2
       }
     },
@@ -338,13 +320,13 @@
       "label": "Milestone F",
       "raw": "PS5 - Milestone F",
       "total": 601,
-      "closed": 551,
-      "remaining": 50,
-      "pct": 91.7,
+      "closed": 553,
+      "remaining": 48,
+      "pct": 92.0,
       "status": {
-        "Closed": 551,
+        "Closed": 553,
         "Submitted": 0,
-        "To be completed": 50,
+        "To be completed": 48,
         "Other": 0
       }
     },
@@ -352,13 +334,13 @@
       "label": "Milestone G",
       "raw": "PS5 - Milestone G",
       "total": 907,
-      "closed": 834,
-      "remaining": 73,
-      "pct": 92.0,
+      "closed": 860,
+      "remaining": 47,
+      "pct": 94.8,
       "status": {
-        "Closed": 834,
+        "Closed": 860,
         "Submitted": 0,
-        "To be completed": 73,
+        "To be completed": 47,
         "Other": 0
       }
     },
@@ -366,28 +348,28 @@
       "label": "Milestone H",
       "raw": "PS5 - Milestone H",
       "total": 3261,
-      "closed": 3099,
-      "remaining": 162,
-      "pct": 95.0,
+      "closed": 3115,
+      "remaining": 146,
+      "pct": 95.5,
       "status": {
-        "Closed": 3099,
-        "Submitted": 11,
-        "To be completed": 141,
-        "Other": 10
+        "Closed": 3115,
+        "Submitted": 0,
+        "To be completed": 135,
+        "Other": 11
       }
     },
     {
       "label": "Milestone I",
       "raw": "PS5 - Milestone I",
       "total": 788,
-      "closed": 203,
-      "remaining": 585,
-      "pct": 25.8,
+      "closed": 205,
+      "remaining": 583,
+      "pct": 26.0,
       "status": {
-        "Closed": 203,
-        "Submitted": 2,
-        "To be completed": 577,
-        "Other": 6
+        "Closed": 205,
+        "Submitted": 1,
+        "To be completed": 578,
+        "Other": 4
       }
     }
   ],
@@ -776,9 +758,9 @@
       "sid": "PS5-03-14",
       "name": "PS5-03-14 - FZ-14 - Power Generation Building - Switchgear Room",
       "total": 76,
-      "closed": 39,
-      "open": 37,
-      "pct": 51.3,
+      "closed": 47,
+      "open": 29,
+      "pct": 61.8,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 6,
@@ -787,7 +769,7 @@
       },
       "closed_by_discipline": {
         "E": 5,
-        "I": 32,
+        "I": 40,
         "T": 2
       }
     },
@@ -795,10 +777,10 @@
       "sid": "PS5-03-15",
       "name": "PS5-03-15 - FZ-15 - Power Generation Building - Generator Room 1",
       "total": 9,
-      "closed": 0,
-      "open": 9,
-      "pct": 0.0,
-      "status": "OPEN",
+      "closed": 6,
+      "open": 3,
+      "pct": 66.7,
+      "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
         "I": 9,
@@ -806,7 +788,7 @@
       },
       "closed_by_discipline": {
         "E": 0,
-        "I": 0,
+        "I": 6,
         "T": 0
       }
     },
@@ -814,10 +796,10 @@
       "sid": "PS5-03-16",
       "name": "PS5-03-16 - FZ-16 - Power Generation Building - Generator Room 2",
       "total": 9,
-      "closed": 0,
-      "open": 9,
-      "pct": 0.0,
-      "status": "OPEN",
+      "closed": 5,
+      "open": 4,
+      "pct": 55.6,
+      "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
         "I": 9,
@@ -825,7 +807,7 @@
       },
       "closed_by_discipline": {
         "E": 0,
-        "I": 0,
+        "I": 5,
         "T": 0
       }
     },
@@ -833,10 +815,10 @@
       "sid": "PS5-03-17",
       "name": "PS5-03-17 - FZ-17 - Power Generation Building - Generator Room 3",
       "total": 9,
-      "closed": 0,
-      "open": 9,
-      "pct": 0.0,
-      "status": "OPEN",
+      "closed": 9,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
         "E": 0,
         "I": 9,
@@ -844,7 +826,7 @@
       },
       "closed_by_discipline": {
         "E": 0,
-        "I": 0,
+        "I": 9,
         "T": 0
       }
     },
@@ -852,10 +834,10 @@
       "sid": "PS5-03-18",
       "name": "PS5-03-18 - FZ-18 - Power Generation Building - Generator Room 4",
       "total": 9,
-      "closed": 0,
-      "open": 9,
-      "pct": 0.0,
-      "status": "OPEN",
+      "closed": 6,
+      "open": 3,
+      "pct": 66.7,
+      "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
         "I": 9,
@@ -863,7 +845,7 @@
       },
       "closed_by_discipline": {
         "E": 0,
-        "I": 0,
+        "I": 6,
         "T": 0
       }
     },
@@ -1118,9 +1100,9 @@
       "sid": "PS5-08-01a",
       "name": "PS5-08-01a - PAGA (Required for SU)",
       "total": 96,
-      "closed": 75,
-      "open": 21,
-      "pct": 78.1,
+      "closed": 94,
+      "open": 2,
+      "pct": 97.9,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
@@ -1130,16 +1112,16 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 75
+        "T": 94
       }
     },
     {
       "sid": "PS5-08-01b",
       "name": "PS5-08-01b - PAGA (Not required for SU)",
       "total": 134,
-      "closed": 11,
-      "open": 123,
-      "pct": 8.2,
+      "closed": 13,
+      "open": 121,
+      "pct": 9.7,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
@@ -1149,7 +1131,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 11
+        "T": 13
       }
     },
     {
@@ -1555,9 +1537,9 @@
       "sid": "PS5-09-03",
       "name": "PS5-09-03 - HVAC for Generator Building",
       "total": 1004,
-      "closed": 548,
-      "open": 456,
-      "pct": 54.6,
+      "closed": 632,
+      "open": 372,
+      "pct": 62.9,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 380,
@@ -1565,8 +1547,8 @@
         "T": 4
       },
       "closed_by_discipline": {
-        "E": 238,
-        "I": 308,
+        "E": 256,
+        "I": 374,
         "T": 2
       }
     },
@@ -2030,9 +2012,9 @@
       "sid": "PS5-53-01",
       "name": "PS5-53-01 - Utility Water / Storage Tank",
       "total": 16,
-      "closed": 14,
-      "open": 2,
-      "pct": 87.5,
+      "closed": 15,
+      "open": 1,
+      "pct": 93.8,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 6,
@@ -2040,7 +2022,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 4,
+        "E": 5,
         "I": 10,
         "T": 0
       }
@@ -3778,9 +3760,9 @@
       "sid": "PS5-62-01",
       "name": "PS5-62-01 - Lighting Control Panel - PS5-62-IE-0001",
       "total": 64,
-      "closed": 42,
-      "open": 22,
-      "pct": 65.6,
+      "closed": 44,
+      "open": 20,
+      "pct": 68.8,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 64,
@@ -3788,7 +3770,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 42,
+        "E": 44,
         "I": 0,
         "T": 0
       }
@@ -3797,9 +3779,9 @@
       "sid": "PS5-62-02",
       "name": "PS5-62-02 - Lighting Control Panel - PS5-62-IE-0002",
       "total": 67,
-      "closed": 43,
-      "open": 24,
-      "pct": 64.2,
+      "closed": 57,
+      "open": 10,
+      "pct": 85.1,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 67,
@@ -3807,7 +3789,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 43,
+        "E": 57,
         "I": 0,
         "T": 0
       }
@@ -3911,6 +3893,25 @@
       "sid": "PS5-62-08",
       "name": "PS5-62-08 - Outdoor Normal Lighting  DB  - PS5-61-IG-0006",
       "total": 24,
+      "closed": 24,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
+      "by_discipline": {
+        "E": 24,
+        "I": 0,
+        "T": 0
+      },
+      "closed_by_discipline": {
+        "E": 24,
+        "I": 0,
+        "T": 0
+      }
+    },
+    {
+      "sid": "PS5-62-09",
+      "name": "PS5-62-09 - Outdoor Normal Lighting DB  - PS5-61-IG-0007",
+      "total": 24,
       "closed": 20,
       "open": 4,
       "pct": 83.3,
@@ -3922,25 +3923,6 @@
       },
       "closed_by_discipline": {
         "E": 20,
-        "I": 0,
-        "T": 0
-      }
-    },
-    {
-      "sid": "PS5-62-09",
-      "name": "PS5-62-09 - Outdoor Normal Lighting DB  - PS5-61-IG-0007",
-      "total": 24,
-      "closed": 14,
-      "open": 10,
-      "pct": 58.3,
-      "status": "IN PROGRESS",
-      "by_discipline": {
-        "E": 24,
-        "I": 0,
-        "T": 0
-      },
-      "closed_by_discipline": {
-        "E": 14,
         "I": 0,
         "T": 0
       }
@@ -4272,9 +4254,9 @@
       "sid": "PS5-71-04",
       "name": "PS5-71-04 - CFO Storage Tank",
       "total": 82,
-      "closed": 70,
-      "open": 12,
-      "pct": 85.4,
+      "closed": 73,
+      "open": 9,
+      "pct": 89.0,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 22,
@@ -4282,7 +4264,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 15,
+        "E": 18,
         "I": 55,
         "T": 0
       }
@@ -4386,9 +4368,9 @@
       "sid": "PS5-71-12",
       "name": "PS5-71-12 - CFO Service Tank",
       "total": 95,
-      "closed": 80,
-      "open": 15,
-      "pct": 84.2,
+      "closed": 81,
+      "open": 14,
+      "pct": 85.3,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 24,
@@ -4396,7 +4378,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 18,
+        "E": 19,
         "I": 62,
         "T": 0
       }
@@ -4443,9 +4425,9 @@
       "sid": "PS5-71-15",
       "name": "PS5-71-15 - Diesel Fuel Storage Tank",
       "total": 36,
-      "closed": 34,
-      "open": 2,
-      "pct": 94.4,
+      "closed": 35,
+      "open": 1,
+      "pct": 97.2,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 8,
@@ -4453,7 +4435,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 6,
+        "E": 7,
         "I": 28,
         "T": 0
       }
@@ -5457,18 +5439,18 @@
     "T-00083-0870": "Open",
     "T-00083-0871": "Open",
     "T-00083-0872": "Open",
-    "T-00083-0873": "Open",
-    "T-00083-0874": "Open",
-    "T-00083-0875": "Open",
-    "T-00083-0876": "Open",
+    "T-00083-0873": "Closed",
+    "T-00083-0874": "Closed",
+    "T-00083-0875": "Closed",
+    "T-00083-0876": "Closed",
     "T-00083-0877": "Open",
     "T-00083-0878": "Open",
-    "T-00083-0879": "Open",
-    "T-00083-0880": "Open",
-    "T-00083-0881": "Open",
-    "T-00083-0882": "Open",
-    "T-00083-0883": "Open",
-    "T-00083-0884": "Open",
+    "T-00083-0879": "Closed",
+    "T-00083-0880": "Closed",
+    "T-00083-0881": "Closed",
+    "T-00083-0882": "Closed",
+    "T-00083-0883": "Closed",
+    "T-00083-0884": "Closed",
     "T-00083-0885": "Open",
     "T-00083-0886": "Open",
     "T-00083-0887": "Open",
@@ -5485,13 +5467,13 @@
     "T-00033-0044": "Closed",
     "T-00033-0045": "Closed",
     "T-00033-0046": "Open",
-    "T-00033-0047": "Open",
+    "T-00033-0047": "Closed",
     "T-00033-0048": "Closed",
     "T-00033-0049": "Closed",
     "T-00242-0044": "Closed",
     "T-00242-0045": "Closed",
     "T-00242-0046": "Open",
-    "T-00242-0047": "Open",
+    "T-00242-0047": "Closed",
     "T-00242-0048": "Closed",
     "T-00242-0049": "Closed",
     "T-00046-0291": "Closed",
@@ -8158,14 +8140,14 @@
     "T-00069-4495": "Open",
     "T-00069-4496": "Open",
     "T-00069-4497": "Open",
-    "T-00069-4498": "Open",
+    "T-00069-4498": "Closed",
     "T-00069-4499": "Open",
     "T-00069-4500": "Open",
-    "T-00069-4501": "Open",
-    "T-00069-4502": "Open",
-    "T-00069-4503": "Open",
-    "T-00069-4504": "Open",
-    "T-00069-4505": "Open",
+    "T-00069-4501": "Closed",
+    "T-00069-4502": "Closed",
+    "T-00069-4503": "Closed",
+    "T-00069-4504": "Closed",
+    "T-00069-4505": "Closed",
     "T-00069-4506": "Open",
     "T-00069-4507": "Open",
     "T-00069-4508": "Open",
@@ -9466,22 +9448,22 @@
     "T-00254-4496": "Closed",
     "T-00254-4497": "Closed",
     "T-00254-4498": "Closed",
-    "T-00254-4499": "Open",
-    "T-00254-4500": "Open",
-    "T-00254-4501": "Open",
-    "T-00254-4502": "Open",
-    "T-00254-4503": "Open",
-    "T-00254-4504": "Open",
-    "T-00254-4505": "Open",
-    "T-00254-4506": "Open",
-    "T-00254-4507": "Open",
-    "T-00254-4508": "Open",
-    "T-00254-4509": "Open",
-    "T-00254-4510": "Open",
-    "T-00254-4511": "Open",
-    "T-00254-4512": "Open",
-    "T-00254-4513": "Open",
-    "T-00254-4514": "Open",
+    "T-00254-4499": "Closed",
+    "T-00254-4500": "Closed",
+    "T-00254-4501": "Closed",
+    "T-00254-4502": "Closed",
+    "T-00254-4503": "Closed",
+    "T-00254-4504": "Closed",
+    "T-00254-4505": "Closed",
+    "T-00254-4506": "Closed",
+    "T-00254-4507": "Closed",
+    "T-00254-4508": "Closed",
+    "T-00254-4509": "Closed",
+    "T-00254-4510": "Closed",
+    "T-00254-4511": "Closed",
+    "T-00254-4512": "Closed",
+    "T-00254-4513": "Closed",
+    "T-00254-4514": "Closed",
     "T-00254-4515": "Open",
     "T-00254-4516": "Open",
     "T-00254-4517": "Open",
@@ -11739,13 +11721,13 @@
     "T-00244-1720": "Closed",
     "T-00244-1721": "Closed",
     "T-00244-1722": "Open",
-    "T-00045-0008": "Open",
+    "T-00045-0008": "Closed",
     "T-00249-0008": "Open",
-    "T-00045-0009": "Open",
+    "T-00045-0009": "Closed",
     "T-00249-0009": "Open",
-    "T-00045-0010": "Open",
+    "T-00045-0010": "Closed",
     "T-00249-0010": "Open",
-    "T-00045-0011": "Open",
+    "T-00045-0011": "Closed",
     "T-00249-0011": "Open",
     "T-00026-0286": "Closed",
     "T-00236-0286": "Closed",
@@ -12297,12 +12279,12 @@
     "T-00023-9699": "Closed",
     "T-00023-9700": "Closed",
     "T-00023-9701": "Closed",
-    "T-00023-9702": "Open",
-    "T-00023-9703": "Open",
-    "T-00023-9704": "Open",
-    "T-00023-9705": "Open",
+    "T-00023-9702": "Closed",
+    "T-00023-9703": "Closed",
+    "T-00023-9704": "Closed",
+    "T-00023-9705": "Closed",
     "T-00023-9706": "Closed",
-    "T-00023-9707": "Open",
+    "T-00023-9707": "Closed",
     "T-00023-9708": "Closed",
     "T-00023-9709": "Closed",
     "T-00023-9710": "Open",
@@ -12492,19 +12474,19 @@
     "T-00069-11634": "Open",
     "T-00069-11635": "Open",
     "T-00069-11636": "Open",
-    "T-00069-11637": "Open",
+    "T-00069-11637": "Closed",
     "T-00069-11638": "Open",
     "T-00069-11639": "Open",
     "T-00069-11640": "Open",
     "T-00069-11641": "Open",
     "T-00069-11642": "Open",
     "T-00069-11643": "Open",
-    "T-00069-11644": "Open",
-    "T-00069-11645": "Open",
+    "T-00069-11644": "Closed",
+    "T-00069-11645": "Closed",
     "T-00069-11646": "Open",
     "T-00069-11647": "Open",
-    "T-00069-11648": "Open",
-    "T-00069-11649": "Open",
+    "T-00069-11648": "Closed",
+    "T-00069-11649": "Closed",
     "T-00069-11650": "Closed",
     "T-00069-11651": "Closed",
     "T-00069-11652": "Closed",
@@ -12519,10 +12501,10 @@
     "T-00069-11661": "Closed",
     "T-00069-11662": "Closed",
     "T-00069-11663": "Closed",
-    "T-00069-11664": "Open",
-    "T-00069-11665": "Open",
-    "T-00069-11666": "Open",
-    "T-00069-11667": "Open",
+    "T-00069-11664": "Closed",
+    "T-00069-11665": "Closed",
+    "T-00069-11666": "Closed",
+    "T-00069-11667": "Closed",
     "T-00069-11668": "Open",
     "T-00069-11669": "Open",
     "T-00069-11670": "Open",
@@ -12566,19 +12548,19 @@
     "T-00069-11708": "Closed",
     "T-00069-11709": "Closed",
     "T-00069-11710": "Open",
-    "T-00069-11711": "Open",
+    "T-00069-11711": "Closed",
     "T-00069-11712": "Open",
     "T-00069-11713": "Open",
     "T-00069-11714": "Open",
     "T-00069-11715": "Open",
     "T-00069-11716": "Open",
     "T-00069-11717": "Open",
-    "T-00069-11718": "Open",
-    "T-00069-11719": "Open",
+    "T-00069-11718": "Closed",
+    "T-00069-11719": "Closed",
     "T-00069-11720": "Open",
     "T-00069-11721": "Open",
     "T-00069-11722": "Open",
-    "T-00069-11723": "Open",
+    "T-00069-11723": "Closed",
     "T-00069-11724": "Open",
     "T-00069-11725": "Open",
     "T-00069-11726": "Open",
@@ -12720,30 +12702,30 @@
     "T-00233-9718": "Closed",
     "T-00233-9719": "Closed",
     "T-00233-9720": "Closed",
-    "T-00233-9721": "Open",
-    "T-00233-9722": "Open",
+    "T-00233-9721": "Closed",
+    "T-00233-9722": "Closed",
     "T-00233-9723": "Closed",
-    "T-00233-9724": "Open",
-    "T-00233-9725": "Open",
-    "T-00233-9726": "Open",
+    "T-00233-9724": "Closed",
+    "T-00233-9725": "Closed",
+    "T-00233-9726": "Closed",
     "T-00233-9727": "Closed",
-    "T-00233-9728": "Open",
+    "T-00233-9728": "Closed",
     "T-00233-9729": "Closed",
     "T-00233-9730": "Closed",
     "T-00233-9731": "Closed",
     "T-00233-9732": "Closed",
     "T-00233-9733": "Closed",
-    "T-00233-9734": "Open",
+    "T-00233-9734": "Closed",
     "T-00233-9735": "Closed",
     "T-00233-9736": "Closed",
     "T-00233-9737": "Closed",
     "T-00233-9738": "Closed",
     "T-00233-9739": "Closed",
-    "T-00233-9740": "Open",
+    "T-00233-9740": "Closed",
     "T-00233-9741": "Closed",
-    "T-00233-9742": "Open",
+    "T-00233-9742": "Closed",
     "T-00233-9743": "Closed",
-    "T-00233-9744": "Open",
+    "T-00233-9744": "Closed",
     "T-00233-9745": "Closed",
     "T-00233-9746": "Closed",
     "T-00233-9747": "Closed",
@@ -12774,7 +12756,7 @@
     "T-00233-9772": "Closed",
     "T-00233-9773": "Closed",
     "T-00233-9774": "Closed",
-    "T-00233-9775": "Open",
+    "T-00233-9775": "Closed",
     "T-00233-9776": "Closed",
     "T-00233-9777": "Closed",
     "T-00233-9778": "Closed",
@@ -12817,7 +12799,7 @@
     "T-00234-3669": "Closed",
     "T-00234-3670": "Open",
     "T-00234-3671": "Closed",
-    "T-00234-3672": "Open",
+    "T-00234-3672": "Closed",
     "T-00234-3673": "Closed",
     "T-00234-3674": "Closed",
     "T-00234-3675": "Closed",
@@ -12832,7 +12814,7 @@
     "T-00234-3684": "Closed",
     "T-00234-3685": "Closed",
     "T-00234-3686": "Closed",
-    "T-00234-3687": "Open",
+    "T-00234-3687": "Closed",
     "T-00254-11586": "Closed",
     "T-00254-11587": "Closed",
     "T-00254-11588": "Closed",
@@ -12863,14 +12845,14 @@
     "T-00254-11613": "Closed",
     "T-00254-11614": "Closed",
     "T-00254-11615": "Closed",
-    "T-00254-11616": "Open",
-    "T-00254-11617": "Open",
-    "T-00254-11618": "Open",
-    "T-00254-11619": "Open",
-    "T-00254-11620": "Open",
-    "T-00254-11621": "Open",
-    "T-00254-11622": "Open",
-    "T-00254-11623": "Open",
+    "T-00254-11616": "Closed",
+    "T-00254-11617": "Closed",
+    "T-00254-11618": "Closed",
+    "T-00254-11619": "Closed",
+    "T-00254-11620": "Closed",
+    "T-00254-11621": "Closed",
+    "T-00254-11622": "Closed",
+    "T-00254-11623": "Closed",
     "T-00254-11624": "Closed",
     "T-00254-11625": "Closed",
     "T-00254-11626": "Closed",
@@ -12884,13 +12866,13 @@
     "T-00254-11634": "Closed",
     "T-00254-11635": "Closed",
     "T-00254-11636": "Closed",
-    "T-00254-11637": "Open",
+    "T-00254-11637": "Closed",
     "T-00254-11638": "Closed",
-    "T-00254-11639": "Open",
+    "T-00254-11639": "Closed",
     "T-00254-11640": "Closed",
-    "T-00254-11641": "Open",
+    "T-00254-11641": "Closed",
     "T-00254-11642": "Closed",
-    "T-00254-11643": "Open",
+    "T-00254-11643": "Closed",
     "T-00254-11644": "Closed",
     "T-00254-11645": "Closed",
     "T-00254-11646": "Closed",
@@ -12927,40 +12909,40 @@
     "T-00254-11677": "Closed",
     "T-00254-11678": "Closed",
     "T-00254-11679": "Closed",
-    "T-00254-11680": "Open",
+    "T-00254-11680": "Closed",
     "T-00254-11681": "Closed",
     "T-00254-11682": "Closed",
-    "T-00254-11683": "Open",
+    "T-00254-11683": "Closed",
     "T-00254-11684": "Closed",
     "T-00254-11685": "Closed",
-    "T-00254-11686": "Open",
+    "T-00254-11686": "Closed",
     "T-00254-11687": "Closed",
-    "T-00254-11688": "Open",
-    "T-00254-11689": "Open",
+    "T-00254-11688": "Closed",
+    "T-00254-11689": "Closed",
     "T-00254-11690": "Closed",
-    "T-00254-11691": "Open",
-    "T-00254-11692": "Open",
+    "T-00254-11691": "Closed",
+    "T-00254-11692": "Closed",
     "T-00254-11693": "Closed",
-    "T-00254-11694": "Open",
-    "T-00254-11695": "Open",
+    "T-00254-11694": "Closed",
+    "T-00254-11695": "Closed",
     "T-00254-11696": "Closed",
-    "T-00254-11697": "Open",
-    "T-00254-11698": "Open",
+    "T-00254-11697": "Closed",
+    "T-00254-11698": "Closed",
     "T-00254-11699": "Open",
     "T-00254-11700": "Closed",
-    "T-00254-11701": "Open",
+    "T-00254-11701": "Closed",
     "T-00254-11702": "Open",
     "T-00254-11703": "Closed",
-    "T-00254-11704": "Open",
+    "T-00254-11704": "Closed",
     "T-00254-11705": "Closed",
     "T-00254-11706": "Open",
-    "T-00254-11707": "Open",
+    "T-00254-11707": "Closed",
     "T-00254-11708": "Open",
-    "T-00254-11709": "Open",
-    "T-00254-11710": "Open",
+    "T-00254-11709": "Closed",
+    "T-00254-11710": "Closed",
     "T-00254-11711": "Closed",
     "T-00254-11712": "Closed",
-    "T-00254-11713": "Open",
+    "T-00254-11713": "Closed",
     "T-00254-11714": "Open",
     "T-00254-11715": "Closed",
     "T-00254-11716": "Open",
@@ -12983,18 +12965,18 @@
     "T-00254-11733": "Closed",
     "T-00254-11734": "Closed",
     "T-00254-11735": "Closed",
-    "T-00254-11736": "Open",
-    "T-00254-11737": "Open",
+    "T-00254-11736": "Closed",
+    "T-00254-11737": "Closed",
     "T-00254-11738": "Closed",
     "T-00254-11739": "Closed",
-    "T-00254-11740": "Open",
-    "T-00254-11741": "Open",
-    "T-00254-11742": "Open",
-    "T-00254-11743": "Open",
-    "T-00254-11744": "Open",
+    "T-00254-11740": "Closed",
+    "T-00254-11741": "Closed",
+    "T-00254-11742": "Closed",
+    "T-00254-11743": "Closed",
+    "T-00254-11744": "Closed",
     "T-00254-11745": "Open",
     "T-00254-11746": "Closed",
-    "T-00254-11747": "Open",
+    "T-00254-11747": "Closed",
     "T-00254-11748": "Closed",
     "T-00254-11749": "Open",
     "T-00254-11750": "Closed",
@@ -13006,10 +12988,10 @@
     "T-00254-11756": "Closed",
     "T-00254-11757": "Closed",
     "T-00254-11758": "Closed",
-    "T-00254-11759": "Open",
-    "T-00254-11760": "Open",
-    "T-00254-11761": "Open",
-    "T-00254-11762": "Open",
+    "T-00254-11759": "Closed",
+    "T-00254-11760": "Closed",
+    "T-00254-11761": "Closed",
+    "T-00254-11762": "Closed",
     "T-00254-11763": "Closed",
     "T-00254-11764": "Closed",
     "T-00254-11765": "Closed",
@@ -13026,18 +13008,18 @@
     "T-00254-11776": "Closed",
     "T-00254-11777": "Closed",
     "T-00254-11778": "Open",
-    "T-00254-11779": "Open",
-    "T-00254-11780": "Open",
-    "T-00254-11781": "Open",
-    "T-00254-11782": "Open",
-    "T-00254-11783": "Open",
-    "T-00254-11784": "Open",
-    "T-00254-11785": "Open",
-    "T-00254-11786": "Open",
-    "T-00254-11787": "Open",
-    "T-00254-11788": "Open",
-    "T-00254-11789": "Open",
-    "T-00254-11790": "Open",
+    "T-00254-11779": "Closed",
+    "T-00254-11780": "Closed",
+    "T-00254-11781": "Closed",
+    "T-00254-11782": "Closed",
+    "T-00254-11783": "Closed",
+    "T-00254-11784": "Closed",
+    "T-00254-11785": "Closed",
+    "T-00254-11786": "Closed",
+    "T-00254-11787": "Closed",
+    "T-00254-11788": "Closed",
+    "T-00254-11789": "Closed",
+    "T-00254-11790": "Closed",
     "T-00254-11791": "Closed",
     "T-00254-11792": "Closed",
     "T-00254-11793": "Closed",
@@ -13259,16 +13241,16 @@
     "T-00031-1311": "Closed",
     "T-00031-1312": "Closed",
     "T-00031-1313": "Closed",
-    "T-00031-1314": "Open",
+    "T-00031-1314": "Closed",
     "T-00031-1315": "Open",
     "T-00031-1316": "Closed",
     "T-00031-1317": "Closed",
-    "T-00031-1318": "Open",
+    "T-00031-1318": "Closed",
     "T-00031-1319": "Closed",
     "T-00031-1320": "Open",
     "T-00031-1321": "Closed",
-    "T-00031-1322": "Open",
-    "T-00031-1323": "Open",
+    "T-00031-1322": "Closed",
+    "T-00031-1323": "Closed",
     "T-00031-1324": "Closed",
     "T-00031-1325": "Open",
     "T-00031-1326": "Open",
@@ -13301,7 +13283,7 @@
     "T-00031-1353": "Closed",
     "T-00031-1354": "Closed",
     "T-00031-1355": "Open",
-    "T-00031-1356": "Open",
+    "T-00031-1356": "Closed",
     "T-00031-1357": "Open",
     "T-00031-1358": "Open",
     "T-00031-1359": "Open",
@@ -13311,15 +13293,15 @@
     "T-00031-1363": "Open",
     "T-00031-1364": "Closed",
     "T-00031-1365": "Closed",
-    "T-00031-1366": "Open",
-    "T-00031-1367": "Open",
-    "T-00031-1368": "Open",
-    "T-00031-1369": "Open",
+    "T-00031-1366": "Closed",
+    "T-00031-1367": "Closed",
+    "T-00031-1368": "Closed",
+    "T-00031-1369": "Closed",
     "T-00031-1370": "Open",
     "T-00031-1371": "Closed",
-    "T-00031-1372": "Open",
-    "T-00031-1373": "Open",
-    "T-00031-1374": "Open",
+    "T-00031-1372": "Closed",
+    "T-00031-1373": "Closed",
+    "T-00031-1374": "Closed",
     "T-00031-1375": "Open",
     "T-00031-1376": "Closed",
     "T-00031-1377": "Open",
@@ -13413,16 +13395,16 @@
     "T-00240-1311": "Closed",
     "T-00240-1312": "Closed",
     "T-00240-1313": "Closed",
-    "T-00240-1314": "Open",
+    "T-00240-1314": "Closed",
     "T-00240-1315": "Open",
     "T-00240-1316": "Closed",
     "T-00240-1317": "Closed",
-    "T-00240-1318": "Open",
+    "T-00240-1318": "Closed",
     "T-00240-1319": "Closed",
     "T-00240-1320": "Open",
     "T-00240-1321": "Closed",
-    "T-00240-1322": "Open",
-    "T-00240-1323": "Open",
+    "T-00240-1322": "Closed",
+    "T-00240-1323": "Closed",
     "T-00240-1324": "Closed",
     "T-00240-1325": "Open",
     "T-00240-1326": "Open",
@@ -13455,7 +13437,7 @@
     "T-00240-1353": "Closed",
     "T-00240-1354": "Closed",
     "T-00240-1355": "Open",
-    "T-00240-1356": "Open",
+    "T-00240-1356": "Closed",
     "T-00240-1357": "Open",
     "T-00240-1358": "Open",
     "T-00240-1359": "Open",
@@ -13465,15 +13447,15 @@
     "T-00240-1363": "Open",
     "T-00240-1364": "Closed",
     "T-00240-1365": "Closed",
-    "T-00240-1366": "Open",
-    "T-00240-1367": "Open",
-    "T-00240-1368": "Open",
-    "T-00240-1369": "Open",
+    "T-00240-1366": "Closed",
+    "T-00240-1367": "Closed",
+    "T-00240-1368": "Closed",
+    "T-00240-1369": "Closed",
     "T-00240-1370": "Open",
     "T-00240-1371": "Closed",
-    "T-00240-1372": "Open",
-    "T-00240-1373": "Open",
-    "T-00240-1374": "Open",
+    "T-00240-1372": "Closed",
+    "T-00240-1373": "Closed",
+    "T-00240-1374": "Closed",
     "T-00240-1375": "Open",
     "T-00240-1376": "Closed",
     "T-00240-1377": "Open",
@@ -14397,9 +14379,9 @@
     "T-00621-2797": "Open",
     "T-00621-2798": "Open",
     "T-00621-2799": "Open",
-    "T-00621-2800": "Open",
+    "T-00621-2800": "Closed",
     "T-00621-2801": "Closed",
-    "T-00621-2802": "Open",
+    "T-00621-2802": "Closed",
     "T-00621-2803": "Closed",
     "T-00621-2804": "Open",
     "T-00621-2805": "Open",
@@ -14425,26 +14407,26 @@
     "T-00621-2825": "Open",
     "T-00621-2826": "Open",
     "T-00621-2827": "Open",
-    "T-00621-2828": "Open",
+    "T-00621-2828": "Closed",
     "T-00621-2829": "Closed",
-    "T-00621-2830": "Open",
+    "T-00621-2830": "Closed",
     "T-00621-2831": "Closed",
     "T-00621-2832": "Closed",
     "T-00621-2833": "Closed",
     "T-00621-2834": "Closed",
     "T-00621-2835": "Closed",
     "T-00621-2836": "Closed",
-    "T-00621-2837": "Open",
+    "T-00621-2837": "Closed",
     "T-00621-2838": "Closed",
     "T-00621-2839": "Closed",
-    "T-00621-2840": "Open",
+    "T-00621-2840": "Closed",
     "T-00621-2841": "Closed",
     "T-00621-2842": "Closed",
     "T-00621-2843": "Closed",
-    "T-00621-2844": "Open",
+    "T-00621-2844": "Closed",
     "T-00621-2845": "Closed",
     "T-00621-2846": "Closed",
-    "T-00621-2847": "Open",
+    "T-00621-2847": "Closed",
     "T-00621-2848": "Closed",
     "T-00621-2849": "Closed",
     "T-00621-2850": "Closed",
@@ -14457,8 +14439,8 @@
     "T-00621-2857": "Closed",
     "T-00621-2858": "Closed",
     "T-00621-2859": "Closed",
-    "T-00621-2860": "Open",
-    "T-00621-2861": "Open",
+    "T-00621-2860": "Closed",
+    "T-00621-2861": "Closed",
     "T-00621-2862": "Closed",
     "T-00621-2863": "Closed",
     "T-00621-2864": "Open",
@@ -14499,14 +14481,14 @@
     "T-00621-2899": "Closed",
     "T-00621-2900": "Closed",
     "T-00621-2901": "Closed",
-    "T-00621-2902": "Open",
-    "T-00621-2903": "Open",
-    "T-00621-2904": "Open",
-    "T-00621-2905": "Open",
-    "T-00621-2906": "Open",
-    "T-00621-2907": "Open",
+    "T-00621-2902": "Closed",
+    "T-00621-2903": "Closed",
+    "T-00621-2904": "Closed",
+    "T-00621-2905": "Closed",
+    "T-00621-2906": "Closed",
+    "T-00621-2907": "Closed",
     "T-00621-2908": "Closed",
-    "T-00621-2909": "Open",
+    "T-00621-2909": "Closed",
     "T-00621-2910": "Open",
     "T-00621-2911": "Closed",
     "T-00621-2912": "Closed",
@@ -14613,10 +14595,10 @@
     "T-00621-3013": "Open",
     "T-00621-3014": "Open",
     "T-00621-3015": "Open",
-    "T-00621-3016": "Open",
-    "T-00621-3017": "Open",
-    "T-00621-3018": "Open",
-    "T-00621-3019": "Open",
+    "T-00621-3016": "Closed",
+    "T-00621-3017": "Closed",
+    "T-00621-3018": "Closed",
+    "T-00621-3019": "Closed",
     "T-00621-3020": "Open",
     "T-00621-3021": "Open",
     "T-00621-3022": "Open",
@@ -15293,7 +15275,7 @@
     "T-00023-10966": "Open",
     "T-00023-10967": "Open",
     "T-00069-12946": "Open",
-    "T-00069-12947": "Open",
+    "T-00069-12947": "Closed",
     "T-00069-12948": "Closed",
     "T-00069-12949": "Closed",
     "T-00069-12950": "Closed",
@@ -15361,7 +15343,7 @@
     "T-00233-10969": "Open",
     "T-00233-10970": "Open",
     "T-00254-12958": "Open",
-    "T-00254-12959": "Open",
+    "T-00254-12959": "Closed",
     "T-00254-12960": "Closed",
     "T-00254-12961": "Closed",
     "T-00254-12962": "Closed",
@@ -15605,8 +15587,8 @@
     "T-00284-0303": "Closed",
     "T-00284-0304": "Closed",
     "T-00284-0305": "Closed",
-    "T-00031-1407": "Open",
-    "T-00240-1407": "Open",
+    "T-00031-1407": "Closed",
+    "T-00240-1407": "Closed",
     "T-00284-0306": "Closed",
     "T-00284-0307": "Open",
     "T-00284-0308": "Closed",
@@ -15614,1084 +15596,1084 @@
   },
   "recent_closed": [
     {
-      "tag": "",
-      "task": "T-00240-1313",
-      "system": "PS5-62-08 - Outdoor Normal Lighting  DB  - PS5-61-IG-0006",
+      "tag": "PS5-03-RDOS-1803-CJ01",
+      "task": "T-00069-4505",
+      "system": "PS5-03-18 - FZ-18 - Power Generation Building - Generator Room 4",
       "loop": "",
-      "disc": "E - Electrical",
+      "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/25/2026 8:15:03 "
+      "approved": "11/30/2026 5:10:48 "
     },
     {
-      "tag": "",
-      "task": "T-00240-1312",
-      "system": "PS5-62-08 - Outdoor Normal Lighting  DB  - PS5-61-IG-0006",
+      "tag": "PS5-03-RDOS-1802-CJ01",
+      "task": "T-00069-4504",
+      "system": "PS5-03-18 - FZ-18 - Power Generation Building - Generator Room 4",
       "loop": "",
-      "disc": "E - Electrical",
+      "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/25/2026 8:13:55 "
+      "approved": "11/30/2026 5:09:58 "
     },
     {
-      "tag": "",
-      "task": "T-00031-1312",
-      "system": "PS5-62-08 - Outdoor Normal Lighting  DB  - PS5-61-IG-0006",
+      "tag": "PS5-03-RDOS-1801-CJ01",
+      "task": "T-00069-4503",
+      "system": "PS5-03-18 - FZ-18 - Power Generation Building - Generator Room 4",
       "loop": "",
-      "disc": "E - Electrical",
+      "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/25/2026 8:11:58 "
+      "approved": "11/30/2026 5:09:12 "
     },
     {
-      "tag": "",
-      "task": "T-00031-1313",
-      "system": "PS5-62-08 - Outdoor Normal Lighting  DB  - PS5-61-IG-0006",
+      "tag": "PS5-03-RDOS-1702-CJ01",
+      "task": "T-00069-4502",
+      "system": "PS5-03-17 - FZ-17 - Power Generation Building - Generator Room 3",
       "loop": "",
-      "disc": "E - Electrical",
+      "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/25/2026 8:11:43 "
+      "approved": "11/30/2026 5:08:23 "
     },
     {
-      "tag": "PS5-09-LB-8211B-CC01",
-      "task": "T-00069-11709",
+      "tag": "PS5-03-RDOS-1701-CJ01",
+      "task": "T-00069-4501",
+      "system": "PS5-03-17 - FZ-17 - Power Generation Building - Generator Room 3",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/30/2026 5:07:37 "
+    },
+    {
+      "tag": "PS5-03-RDOS-1601-CJ01",
+      "task": "T-00069-4498",
+      "system": "PS5-03-16 - FZ-16 - Power Generation Building - Generator Room 2",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/30/2026 5:06:53 "
+    },
+    {
+      "tag": "PS5-03-RDOS-1703-CJ01",
+      "task": "T-00069-12947",
+      "system": "PS5-03-17 - FZ-17 - Power Generation Building - Generator Room 3",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/30/2026 5:05:57 "
+    },
+    {
+      "tag": "PS5-03-RDOS-1503",
+      "task": "T-00083-0875",
+      "system": "PS5-03-15 - FZ-15 - Power Generation Building - Generator Room 1",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/30/2026 5:04:04 "
+    },
+    {
+      "tag": "PS5-03-RDOS-1502",
+      "task": "T-00083-0874",
+      "system": "PS5-03-15 - FZ-15 - Power Generation Building - Generator Room 1",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/30/2026 5:02:30 "
+    },
+    {
+      "tag": "PS5-03-RDOS-1501",
+      "task": "T-00083-0873",
+      "system": "PS5-03-15 - FZ-15 - Power Generation Building - Generator Room 1",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/30/2026 5:01:35 "
+    },
+    {
+      "tag": "PS5-03-RDOS-1803",
+      "task": "T-00083-0884",
+      "system": "PS5-03-18 - FZ-18 - Power Generation Building - Generator Room 4",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/30/2026 5:00:35 "
+    },
+    {
+      "tag": "PS5-03-RDOS-1802",
+      "task": "T-00083-0883",
+      "system": "PS5-03-18 - FZ-18 - Power Generation Building - Generator Room 4",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/30/2026 4:59:39 "
+    },
+    {
+      "tag": "PS5-03-RDOS-1801",
+      "task": "T-00083-0882",
+      "system": "PS5-03-18 - FZ-18 - Power Generation Building - Generator Room 4",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/30/2026 4:58:32 "
+    },
+    {
+      "tag": "PS5-03-RDOS-1703",
+      "task": "T-00083-0881",
+      "system": "PS5-03-17 - FZ-17 - Power Generation Building - Generator Room 3",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/30/2026 4:57:30 "
+    },
+    {
+      "tag": "PS5-03-RDOS-1702",
+      "task": "T-00083-0880",
+      "system": "PS5-03-17 - FZ-17 - Power Generation Building - Generator Room 3",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/30/2026 4:41:40 "
+    },
+    {
+      "tag": "PS5-03-RDOS-1701",
+      "task": "T-00083-0879",
+      "system": "PS5-03-17 - FZ-17 - Power Generation Building - Generator Room 3",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/30/2026 4:37:17 "
+    },
+    {
+      "tag": "PS5-03-RDOS-1601",
+      "task": "T-00083-0876",
+      "system": "PS5-03-16 - FZ-16 - Power Generation Building - Generator Room 2",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/30/2026 4:29:41 "
+    },
+    {
+      "tag": "PS5-09-TCV-8402-CU02",
+      "task": "T-00254-11762",
       "system": "PS5-09-03 - HVAC for Generator Building",
       "loop": "",
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/25/2026 7:41:34 "
+      "approved": "11/28/2026 1:50:27 "
     },
     {
-      "tag": "PS5-09-LB-8211A-CC01",
-      "task": "T-00069-11708",
+      "tag": "PS5-09-TCV-8402-CU01",
+      "task": "T-00254-11761",
       "system": "PS5-09-03 - HVAC for Generator Building",
       "loop": "",
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/25/2026 7:40:32 "
+      "approved": "11/28/2026 1:49:28 "
     },
     {
-      "tag": "PS5-09-LB-8111B-CC01",
-      "task": "T-00069-11707",
+      "tag": "PS5-09-TCV-8401-CU02",
+      "task": "T-00254-11760",
       "system": "PS5-09-03 - HVAC for Generator Building",
       "loop": "",
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/25/2026 7:39:40 "
+      "approved": "11/28/2026 1:48:39 "
     },
     {
-      "tag": "PS5-09-LB-8111A-CC01",
-      "task": "T-00069-11706",
+      "tag": "PS5-09-TCV-8401-CU01",
+      "task": "T-00254-11759",
       "system": "PS5-09-03 - HVAC for Generator Building",
       "loop": "",
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/25/2026 7:38:54 "
+      "approved": "11/28/2026 1:47:39 "
     },
     {
-      "tag": "PS5-09-BI-8411B-CU01",
-      "task": "T-00069-11651",
+      "tag": "PS5-09-XV-8414-CU02",
+      "task": "T-00254-11790",
       "system": "PS5-09-03 - HVAC for Generator Building",
       "loop": "",
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/25/2026 7:38:05 "
+      "approved": "11/28/2026 1:46:38 "
     },
     {
-      "tag": "PS5-09-BI-8411A-CU01",
-      "task": "T-00069-11650",
+      "tag": "PS5-09-XV-8414-CU01",
+      "task": "T-00254-11789",
       "system": "PS5-09-03 - HVAC for Generator Building",
       "loop": "",
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/25/2026 7:37:18 "
+      "approved": "11/28/2026 1:19:33 "
     },
     {
-      "tag": "PS5-09-BI-8111B-CU01",
-      "task": "T-00069-11633",
+      "tag": "PS5-09-XV-8413-CU02",
+      "task": "T-00254-11788",
       "system": "PS5-09-03 - HVAC for Generator Building",
       "loop": "",
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/25/2026 7:36:29 "
+      "approved": "11/28/2026 1:17:11 "
     },
     {
-      "tag": "PS5-09-BI-8111A-CU01",
-      "task": "T-00069-11632",
+      "tag": "PS5-09-XV-8413-CU01",
+      "task": "T-00254-11787",
       "system": "PS5-09-03 - HVAC for Generator Building",
       "loop": "",
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/25/2026 7:35:27 "
+      "approved": "11/28/2026 1:15:55 "
     },
     {
-      "tag": "PS5-71-PDG-0049B",
-      "task": "T-00284-0309",
-      "system": "PS5-71-21 - Diesel Transfer Pump A/B",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/25/2026 7:33:27 "
-    },
-    {
-      "tag": "PS5-71-PDG-0049A",
-      "task": "T-00284-0308",
-      "system": "PS5-71-21 - Diesel Transfer Pump A/B",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/25/2026 7:32:37 "
-    },
-    {
-      "tag": "PS5-71-PDG-0043A",
-      "task": "T-00284-0306",
-      "system": "PS5-71-16 - Diesel Fuel Supply Pump A/B",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/25/2026 7:31:55 "
-    },
-    {
-      "tag": "PS5-09-IES-8202C-CD01",
-      "task": "T-00024-3643",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/24/2026 1:50:06 "
-    },
-    {
-      "tag": "PS5-09-IES-8202B-CD01",
-      "task": "T-00024-3642",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/24/2026 1:49:03 "
-    },
-    {
-      "tag": "PS5-09-IES-8401A-CD01",
-      "task": "T-00024-3671",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/24/2026 1:48:06 "
-    },
-    {
-      "tag": "PS5-09-IES-8404A-CD01",
-      "task": "T-00024-3675",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/24/2026 1:47:13 "
-    },
-    {
-      "tag": "PS5-09-AHU-8411A-CL01",
-      "task": "T-00023-9698",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/24/2026 1:46:02 "
-    },
-    {
-      "tag": "PS5-09-AHU-8411B-CL02",
-      "task": "T-00023-9701",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/24/2026 1:43:50 "
-    },
-    {
-      "tag": "PS5-09-AS-8321D-B-CU02",
-      "task": "T-00254-11615",
+      "tag": "PS5-09-XV-8404-CU02",
+      "task": "T-00254-11786",
       "system": "PS5-09-03 - HVAC for Generator Building",
       "loop": "",
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/24/2026 12:51:24"
+      "approved": "11/28/2026 1:14:55 "
     },
     {
-      "tag": "PS5-09-AS-8321D-B-CU01",
-      "task": "T-00254-11614",
+      "tag": "PS5-09-XV-8404-CU01",
+      "task": "T-00254-11785",
       "system": "PS5-09-03 - HVAC for Generator Building",
       "loop": "",
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/24/2026 12:50:12"
+      "approved": "11/28/2026 1:14:00 "
     },
     {
-      "tag": "PS5-09-AS-8321C-A-CU02",
-      "task": "T-00254-11613",
+      "tag": "PS5-09-XV-8403-CU02",
+      "task": "T-00254-11784",
       "system": "PS5-09-03 - HVAC for Generator Building",
       "loop": "",
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/24/2026 12:48:35"
+      "approved": "11/28/2026 1:12:54 "
     },
     {
-      "tag": "PS5-09-AS-8321C-A-CU01",
-      "task": "T-00254-11612",
+      "tag": "PS5-09-XV-8403-CU01",
+      "task": "T-00254-11783",
       "system": "PS5-09-03 - HVAC for Generator Building",
       "loop": "",
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/24/2026 12:46:54"
+      "approved": "11/28/2026 1:11:28 "
     },
     {
-      "tag": "PS5-09-AS-8321B-B-CU02",
-      "task": "T-00254-11611",
+      "tag": "PS5-09-XV-8402-CU02",
+      "task": "T-00254-11782",
       "system": "PS5-09-03 - HVAC for Generator Building",
       "loop": "",
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/24/2026 12:45:28"
+      "approved": "11/28/2026 1:10:28 "
     },
     {
-      "tag": "PS5-09-AS-8321B-B-CU01",
-      "task": "T-00254-11610",
+      "tag": "PS5-09-XV-8402-CU01",
+      "task": "T-00254-11781",
       "system": "PS5-09-03 - HVAC for Generator Building",
       "loop": "",
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/24/2026 12:44:27"
+      "approved": "11/28/2026 1:09:26 "
     },
     {
-      "tag": "PS5-09-AS-8321A-A-CU02",
-      "task": "T-00254-11609",
+      "tag": "PS5-09-XV-8401-CU02",
+      "task": "T-00254-11780",
       "system": "PS5-09-03 - HVAC for Generator Building",
       "loop": "",
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/24/2026 12:43:27"
+      "approved": "11/28/2026 1:07:47 "
     },
     {
-      "tag": "PS5-09-AS-8321A-A-CU01",
-      "task": "T-00254-11608",
+      "tag": "PS5-09-XV-8401-CU01",
+      "task": "T-00254-11779",
       "system": "PS5-09-03 - HVAC for Generator Building",
       "loop": "",
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/24/2026 12:42:05"
-    },
-    {
-      "tag": "PS5-09-AS-8311D-B-CU02",
-      "task": "T-00254-11607",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/24/2026 12:40:58"
-    },
-    {
-      "tag": "PS5-09-AH-8403-CU01",
-      "task": "T-00254-11590",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/24/2026 12:40:00"
-    },
-    {
-      "tag": "PS5-09-AH-8402-CU02",
-      "task": "T-00254-11589",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/24/2026 12:38:58"
-    },
-    {
-      "tag": "PS5-09-AH-8401-CU01",
-      "task": "T-00254-11586",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/24/2026 12:37:38"
-    },
-    {
-      "tag": "PS5-71-LIT-4102",
-      "task": "T-00067-2082",
-      "system": "PS5-71-04 - CFO Storage Tank",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/24/2026 12:33:54"
-    },
-    {
-      "tag": "PS5-71-LIT-4101",
-      "task": "T-00067-2080",
-      "system": "PS5-71-04 - CFO Storage Tank",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/24/2026 12:19:16"
+      "approved": "11/28/2026 1:06:17 "
     },
     {
       "tag": "",
-      "task": "T-00240-1307",
-      "system": "PS5-62-08 - Outdoor Normal Lighting  DB  - PS5-61-IG-0006",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/24/2026 8:55:36 "
-    },
-    {
-      "tag": "",
-      "task": "T-00240-1306",
-      "system": "PS5-62-08 - Outdoor Normal Lighting  DB  - PS5-61-IG-0006",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/24/2026 8:54:52 "
-    },
-    {
-      "tag": "",
-      "task": "T-00240-1353",
+      "task": "T-00240-1356",
       "system": "PS5-62-01 - Lighting Control Panel - PS5-62-IE-0001",
       "loop": "",
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/24/2026 8:54:20 "
+      "approved": "11/28/2026 12:55:37"
     },
     {
       "tag": "",
-      "task": "T-00031-1306",
-      "system": "PS5-62-08 - Outdoor Normal Lighting  DB  - PS5-61-IG-0006",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/24/2026 8:44:45 "
-    },
-    {
-      "tag": "",
-      "task": "T-00031-1353",
+      "task": "T-00031-1356",
       "system": "PS5-62-01 - Lighting Control Panel - PS5-62-IE-0001",
       "loop": "",
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/24/2026 8:43:14 "
+      "approved": "11/28/2026 12:51:07"
     },
     {
       "tag": "",
-      "task": "T-00031-1307",
-      "system": "PS5-62-08 - Outdoor Normal Lighting  DB  - PS5-61-IG-0006",
+      "task": "T-00240-1374",
+      "system": "PS5-62-02 - Lighting Control Panel - PS5-62-IE-0002",
       "loop": "",
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/24/2026 8:42:54 "
+      "approved": "11/28/2026 12:20:05"
     },
     {
-      "tag": "PS5-09-FD-0019-CU02",
-      "task": "T-00254-11682",
+      "tag": "",
+      "task": "T-00240-1373",
+      "system": "PS5-62-02 - Lighting Control Panel - PS5-62-IE-0002",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/28/2026 12:18:37"
+    },
+    {
+      "tag": "",
+      "task": "T-00240-1372",
+      "system": "PS5-62-02 - Lighting Control Panel - PS5-62-IE-0002",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/28/2026 12:16:37"
+    },
+    {
+      "tag": "PS5-08-01OC-0002-CN02",
+      "task": "T-00621-3019",
+      "system": "PS5-08-01a - PAGA (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/28/2026 12:14:41"
+    },
+    {
+      "tag": "",
+      "task": "T-00240-1369",
+      "system": "PS5-62-02 - Lighting Control Panel - PS5-62-IE-0002",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/28/2026 12:14:32"
+    },
+    {
+      "tag": "PS5-08-01OC-0002-CN01",
+      "task": "T-00621-3018",
+      "system": "PS5-08-01a - PAGA (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/28/2026 12:13:31"
+    },
+    {
+      "tag": "PS5-08-01OC-0002-CJ02",
+      "task": "T-00621-3017",
+      "system": "PS5-08-01a - PAGA (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/28/2026 12:12:12"
+    },
+    {
+      "tag": "PS5-08-01OC-0002-CJ01",
+      "task": "T-00621-3016",
+      "system": "PS5-08-01a - PAGA (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/28/2026 12:10:33"
+    },
+    {
+      "tag": "",
+      "task": "T-00031-1374",
+      "system": "PS5-62-02 - Lighting Control Panel - PS5-62-IE-0002",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/28/2026 12:09:27"
+    },
+    {
+      "tag": "PS5-08-01LS-0530-CR02",
+      "task": "T-00621-2909",
+      "system": "PS5-08-01a - PAGA (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/28/2026 12:09:12"
+    },
+    {
+      "tag": "PS5-08-01LS-0529-CR01",
+      "task": "T-00621-2907",
+      "system": "PS5-08-01a - PAGA (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/28/2026 12:07:38"
+    },
+    {
+      "tag": "",
+      "task": "T-00031-1373",
+      "system": "PS5-62-02 - Lighting Control Panel - PS5-62-IE-0002",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/28/2026 12:06:58"
+    },
+    {
+      "tag": "PS5-08-01LS-0528-CR01",
+      "task": "T-00621-2906",
+      "system": "PS5-08-01a - PAGA (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/28/2026 12:03:55"
+    },
+    {
+      "tag": "",
+      "task": "T-00031-1372",
+      "system": "PS5-62-02 - Lighting Control Panel - PS5-62-IE-0002",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/28/2026 12:03:26"
+    },
+    {
+      "tag": "",
+      "task": "T-00031-1369",
+      "system": "PS5-62-02 - Lighting Control Panel - PS5-62-IE-0002",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/28/2026 12:00:25"
+    },
+    {
+      "tag": "PS5-08-01LS-0527-CR01",
+      "task": "T-00621-2905",
+      "system": "PS5-08-01a - PAGA (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/28/2026 11:58:07"
+    },
+    {
+      "tag": "PS5-08-01LS-0526-CR01",
+      "task": "T-00621-2904",
+      "system": "PS5-08-01a - PAGA (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/28/2026 11:49:31"
+    },
+    {
+      "tag": "PS5-08-01LS-0525-CR01",
+      "task": "T-00621-2903",
+      "system": "PS5-08-01a - PAGA (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/28/2026 11:48:01"
+    },
+    {
+      "tag": "PS5-08-01LS-0524-CR01",
+      "task": "T-00621-2902",
+      "system": "PS5-08-01a - PAGA (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/28/2026 11:46:45"
+    },
+    {
+      "tag": "PS5-08-01LS-0305-CR01",
+      "task": "T-00621-2861",
+      "system": "PS5-08-01b - PAGA (Not required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/28/2026 11:45:32"
+    },
+    {
+      "tag": "PS5-08-01LS-0304-CR01",
+      "task": "T-00621-2860",
+      "system": "PS5-08-01b - PAGA (Not required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/28/2026 11:44:04"
+    },
+    {
+      "tag": "PS5-08-01LS-0203-CR01",
+      "task": "T-00621-2847",
+      "system": "PS5-08-01a - PAGA (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/28/2026 11:42:59"
+    },
+    {
+      "tag": "PS5-08-01LS-0110-CR02",
+      "task": "T-00621-2844",
+      "system": "PS5-08-01a - PAGA (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/28/2026 11:41:50"
+    },
+    {
+      "tag": "PS5-08-01LS-0107-CR01",
+      "task": "T-00621-2840",
+      "system": "PS5-08-01a - PAGA (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/28/2026 11:40:42"
+    },
+    {
+      "tag": "PS5-08-01LS-0104-CR01",
+      "task": "T-00621-2837",
+      "system": "PS5-08-01a - PAGA (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/28/2026 11:39:25"
+    },
+    {
+      "tag": "PS5-08-01BT-1902-CR01",
+      "task": "T-00621-2830",
+      "system": "PS5-08-01a - PAGA (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/28/2026 11:38:09"
+    },
+    {
+      "tag": "PS5-08-01BT-1901-CR01",
+      "task": "T-00621-2828",
+      "system": "PS5-08-01a - PAGA (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/28/2026 11:36:14"
+    },
+    {
+      "tag": "PS5-08-01BT-0004-CR01",
+      "task": "T-00621-2802",
+      "system": "PS5-08-01a - PAGA (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/28/2026 11:35:04"
+    },
+    {
+      "tag": "PS5-08-01BT-0003-CR01",
+      "task": "T-00621-2800",
+      "system": "PS5-08-01a - PAGA (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/28/2026 11:33:03"
+    },
+    {
+      "tag": "",
+      "task": "T-00240-1323",
+      "system": "PS5-62-09 - Outdoor Normal Lighting DB  - PS5-61-IG-0007",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/28/2026 11:20:17"
+    },
+    {
+      "tag": "",
+      "task": "T-00031-1323",
+      "system": "PS5-62-09 - Outdoor Normal Lighting DB  - PS5-61-IG-0007",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/28/2026 11:16:08"
+    },
+    {
+      "tag": "PS5-71-HE-2300",
+      "task": "T-00242-0047",
+      "system": "PS5-71-04 - CFO Storage Tank",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/28/2026 8:37:50 "
+    },
+    {
+      "tag": "PS5-71-HE-2300",
+      "task": "T-00033-0047",
+      "system": "PS5-71-04 - CFO Storage Tank",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/28/2026 8:32:04 "
+    },
+    {
+      "tag": "PS5-09-LB-8341A-B-CC01",
+      "task": "T-00069-11723",
       "system": "PS5-09-03 - HVAC for Generator Building",
       "loop": "",
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 5:15:07 "
+      "approved": "11/28/2026 4:50:11 "
     },
     {
-      "tag": "PS5-09-AH-8403-CU02",
-      "task": "T-00254-11591",
+      "tag": "PS5-09-LB-8311A-B-CC01",
+      "task": "T-00069-11711",
       "system": "PS5-09-03 - HVAC for Generator Building",
       "loop": "",
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 5:13:43 "
+      "approved": "11/28/2026 4:49:04 "
     },
     {
-      "tag": "PS5-09-AH-8401-CU02",
-      "task": "T-00254-11587",
+      "tag": "PS5-09-BI-8341A-B-CU01",
+      "task": "T-00069-11649",
       "system": "PS5-09-03 - HVAC for Generator Building",
       "loop": "",
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 5:11:20 "
+      "approved": "11/28/2026 4:48:12 "
     },
     {
-      "tag": "PS5-09-FD-0019-CU01",
-      "task": "T-00254-11681",
+      "tag": "PS5-09-BI-8341A-A-CU01",
+      "task": "T-00069-11648",
       "system": "PS5-09-03 - HVAC for Generator Building",
       "loop": "",
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 5:10:03 "
+      "approved": "11/28/2026 4:47:27 "
     },
     {
-      "tag": "PS5-09-AS-8412B-CU02",
-      "task": "T-00254-11635",
+      "tag": "PS5-09-BI-8311A-B-CU01",
+      "task": "T-00069-11637",
       "system": "PS5-09-03 - HVAC for Generator Building",
       "loop": "",
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 5:09:56 "
-    },
-    {
-      "tag": "PS5-09-AS-8412A-CU02",
-      "task": "T-00254-11633",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 5:03:09 "
+      "approved": "11/28/2026 4:46:16 "
     },
     {
       "tag": "PS5-09-LB-8331A-B-CC01",
-      "task": "T-00254-11731",
+      "task": "T-00069-11719",
       "system": "PS5-09-03 - HVAC for Generator Building",
       "loop": "",
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 2:21:24 "
+      "approved": "11/28/2026 4:45:07 "
     },
     {
       "tag": "PS5-09-LB-8331A-A-CC01",
-      "task": "T-00254-11730",
+      "task": "T-00069-11718",
       "system": "PS5-09-03 - HVAC for Generator Building",
       "loop": "",
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 2:20:07 "
+      "approved": "11/28/2026 4:44:18 "
     },
     {
-      "tag": "PS5-09-AS-8311B-B-CU02",
-      "task": "T-00254-11603",
+      "tag": "PS5-09-BI-8331A-B-CU01",
+      "task": "T-00069-11645",
       "system": "PS5-09-03 - HVAC for Generator Building",
       "loop": "",
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 2:19:04 "
+      "approved": "11/28/2026 4:43:16 "
     },
     {
-      "tag": "PS5-09-AS-8311C-A-CU02",
-      "task": "T-00254-11605",
+      "tag": "PS5-09-BI-8331A-A-CU01",
+      "task": "T-00069-11644",
       "system": "PS5-09-03 - HVAC for Generator Building",
       "loop": "",
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 2:18:08 "
+      "approved": "11/28/2026 4:42:26 "
     },
     {
-      "tag": "PS5-09-AS-8311A-A-CU02",
-      "task": "T-00254-11601",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 2:17:07 "
-    },
-    {
-      "tag": "PS5-09-AS-8311D-B-CU01",
-      "task": "T-00254-11606",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 2:16:08 "
-    },
-    {
-      "tag": "PS5-09-AS-8311B-B-CU01",
-      "task": "T-00254-11602",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 2:15:04 "
-    },
-    {
-      "tag": "PS5-09-AS-8311C-A-CU01",
-      "task": "T-00254-11604",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 2:14:06 "
-    },
-    {
-      "tag": "PS5-09-AS-8311A-A-CU01",
-      "task": "T-00254-11600",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 2:13:05 "
-    },
-    {
-      "tag": "PS5-09-LB-8451B-CA01",
-      "task": "T-00275-4203",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 2:09:37 "
-    },
-    {
-      "tag": "PS5-09-LB-8451A-CA01",
-      "task": "T-00275-4202",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 2:08:56 "
-    },
-    {
-      "tag": "PS5-09-FD-0033-CU02",
-      "task": "T-00254-11715",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 2:06:20 "
-    },
-    {
-      "tag": "PS5-09-FD-0032-CU02",
-      "task": "T-00254-11712",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 2:05:16 "
-    },
-    {
-      "tag": "PS5-09-FD-0029-CU02",
-      "task": "T-00254-11703",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 2:04:16 "
-    },
-    {
-      "tag": "PS5-09-FD-0028-CU02",
-      "task": "T-00254-11700",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 2:03:08 "
-    },
-    {
-      "tag": "PS5-09-FD-0027-CU01",
-      "task": "T-00254-11696",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 2:02:02 "
-    },
-    {
-      "tag": "PS5-09-FD-0026-CU01",
-      "task": "T-00254-11693",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 2:00:59 "
-    },
-    {
-      "tag": "PS5-09-FD-0025-CU01",
-      "task": "T-00254-11690",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 1:59:40 "
-    },
-    {
-      "tag": "PS5-09-FD-0024-CU01",
-      "task": "T-00254-11687",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 1:58:35 "
-    },
-    {
-      "tag": "PS5-09-FD-0021-CU02",
-      "task": "T-00254-11685",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 1:57:04 "
-    },
-    {
-      "tag": "PS5-09-FD-0021-CU01",
-      "task": "T-00254-11684",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 1:55:53 "
-    },
-    {
-      "tag": "",
-      "task": "T-00035-1714",
-      "system": "PS5-79-12 - Electrical Heat Tracing Transformer/Distribution Board 12 (PS5-79-IG-0012)",
+      "tag": "PS5-71-TR-4400",
+      "task": "T-00045-0011",
+      "system": "PS5-71-15 - Diesel Fuel Storage Tank",
       "loop": "",
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 12:00:46"
+      "approved": "11/27/2026 5:51:54 "
     },
     {
-      "tag": "",
-      "task": "T-00035-1549",
-      "system": "PS5-79-07 - Electrical Heat Tracing Transformer/Distribution Board 7 (PS5-79-IG-0007)",
+      "tag": "PS5-71-TR-4200",
+      "task": "T-00045-0010",
+      "system": "PS5-71-12 - CFO Service Tank",
       "loop": "",
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 12:00:16"
+      "approved": "11/27/2026 5:48:05 "
     },
     {
-      "tag": "",
-      "task": "T-00035-1495",
-      "system": "PS5-79-05 - Electrical Heat Tracing Transformer/Distribution Board 5 (PS5-79-IG-0005)",
+      "tag": "PS5-71-TR-4100",
+      "task": "T-00045-0009",
+      "system": "PS5-71-04 - CFO Storage Tank",
       "loop": "",
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 11:59:40"
+      "approved": "11/27/2026 5:43:47 "
     },
     {
-      "tag": "",
-      "task": "T-00035-1493",
-      "system": "PS5-79-05 - Electrical Heat Tracing Transformer/Distribution Board 5 (PS5-79-IG-0005)",
+      "tag": "PS5-53-TR-4100",
+      "task": "T-00045-0008",
+      "system": "PS5-53-01 - Utility Water / Storage Tank",
       "loop": "",
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 11:59:12"
+      "approved": "11/27/2026 5:36:52 "
     },
     {
       "tag": "",
-      "task": "T-00035-1489",
-      "system": "PS5-79-05 - Electrical Heat Tracing Transformer/Distribution Board 5 (PS5-79-IG-0005)",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 11:57:56"
-    },
-    {
-      "tag": "",
-      "task": "T-00031-1365",
+      "task": "T-00240-1368",
       "system": "PS5-62-02 - Lighting Control Panel - PS5-62-IE-0002",
       "loop": "",
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 9:17:25 "
+      "approved": "11/27/2026 5:29:33 "
     },
     {
       "tag": "",
-      "task": "T-00031-1364",
+      "task": "T-00240-1367",
       "system": "PS5-62-02 - Lighting Control Panel - PS5-62-IE-0002",
       "loop": "",
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 9:16:18 "
+      "approved": "11/27/2026 5:25:46 "
     },
     {
       "tag": "",
-      "task": "T-00240-1364",
+      "task": "T-00240-1366",
       "system": "PS5-62-02 - Lighting Control Panel - PS5-62-IE-0002",
       "loop": "",
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 9:07:58 "
+      "approved": "11/27/2026 5:22:26 "
     },
     {
       "tag": "",
-      "task": "T-00240-1365",
+      "task": "T-00031-1368",
       "system": "PS5-62-02 - Lighting Control Panel - PS5-62-IE-0002",
       "loop": "",
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 9:05:23 "
-    },
-    {
-      "tag": "PS5-09-QX-8451B-CL02",
-      "task": "T-00233-9716",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 8:49:52 "
-    },
-    {
-      "tag": "PS5-09-QX-8451B-CL01",
-      "task": "T-00233-9715",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 8:47:28 "
-    },
-    {
-      "tag": "PS5-09-QX-8451A-CL01",
-      "task": "T-00233-9713",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 8:46:32 "
-    },
-    {
-      "tag": "PS5-09-AHU-8111B-CL01",
-      "task": "T-00023-9681",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 8:41:07 "
-    },
-    {
-      "tag": "PS5-09-IES-8101B-CD01",
-      "task": "T-00024-3635",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 8:39:31 "
-    },
-    {
-      "tag": "PS5-09-AHU-8111A-CL01",
-      "task": "T-00023-9680",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 8:38:37 "
-    },
-    {
-      "tag": "PS5-09-IES-8101A-CD01",
-      "task": "T-00024-3634",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 8:37:44 "
-    },
-    {
-      "tag": "PS5-09-IES-8317-CD01",
-      "task": "T-00024-3663",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 8:36:48 "
-    },
-    {
-      "tag": "PS5-09-IES-8316-CD01",
-      "task": "T-00024-3662",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 8:35:59 "
-    },
-    {
-      "tag": "PS5-09-IES-8202A-CD01",
-      "task": "T-00024-3641",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 8:35:12 "
-    },
-    {
-      "tag": "PS5-09-IES-8102B-CD01",
-      "task": "T-00024-3637",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 8:34:07 "
-    },
-    {
-      "tag": "PS5-09-IES-8102A-CD01",
-      "task": "T-00024-3636",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 8:33:15 "
+      "approved": "11/27/2026 5:16:50 "
     },
     {
       "tag": "",
-      "task": "T-00031-1283",
-      "system": "PS5-62-06 - CRO Generator Building Emergency Lighting DB  - PS5-05-IG-0025",
+      "task": "T-00031-1367",
+      "system": "PS5-62-02 - Lighting Control Panel - PS5-62-IE-0002",
       "loop": "",
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 8:23:44 "
+      "approved": "11/27/2026 5:13:46 "
     },
     {
       "tag": "",
-      "task": "T-00031-1330",
-      "system": "PS5-62-10 - CRO Generator Building Normal L&SP DB  - PS5-61-IG-0015",
+      "task": "T-00031-1366",
+      "system": "PS5-62-02 - Lighting Control Panel - PS5-62-IE-0002",
       "loop": "",
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 8:23:23 "
+      "approved": "11/27/2026 5:11:06 "
+    },
+    {
+      "tag": "PS5-09-FCU-8442G-CU02",
+      "task": "T-00069-11665",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/27/2026 2:34:44 "
+    },
+    {
+      "tag": "PS5-09-FCU-8442G-CU01",
+      "task": "T-00069-11664",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/27/2026 2:33:59 "
+    },
+    {
+      "tag": "PS5-09-FCU-8442H-CU01",
+      "task": "T-00069-11666",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/27/2026 2:33:11 "
+    },
+    {
+      "tag": "PS5-09-FCU-8442H-CU02",
+      "task": "T-00069-11667",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/27/2026 2:32:23 "
+    },
+    {
+      "tag": "PS5-09-FD-0027-CJ01",
+      "task": "T-00254-11695",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/27/2026 2:28:40 "
+    },
+    {
+      "tag": "PS5-09-FD-0026-CJ01",
+      "task": "T-00254-11692",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/27/2026 2:27:33 "
+    },
+    {
+      "tag": "PS5-09-FD-0025-CU02",
+      "task": "T-00254-11691",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/27/2026 2:26:33 "
+    },
+    {
+      "tag": "PS5-09-FD-0025-CJ01",
+      "task": "T-00254-11689",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/27/2026 2:25:37 "
+    },
+    {
+      "tag": "PS5-09-FD-0024-CU02",
+      "task": "T-00254-11688",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/27/2026 2:24:44 "
+    },
+    {
+      "tag": "PS5-09-FD-0024-CJ01",
+      "task": "T-00254-11686",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/27/2026 2:23:55 "
+    },
+    {
+      "tag": "PS5-03-RDOS-1702-CJ01",
+      "task": "T-00254-4514",
+      "system": "PS5-03-17 - FZ-17 - Power Generation Building - Generator Room 3",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/27/2026 2:23:34 "
+    },
+    {
+      "tag": "PS5-03-RDOS-1701-CJ01",
+      "task": "T-00254-4513",
+      "system": "PS5-03-17 - FZ-17 - Power Generation Building - Generator Room 3",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/27/2026 2:20:53 "
+    },
+    {
+      "tag": "PS5-03-RDOS-1603-CJ01",
+      "task": "T-00254-4512",
+      "system": "PS5-03-16 - FZ-16 - Power Generation Building - Generator Room 2",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/27/2026 2:19:58 "
+    },
+    {
+      "tag": "PS5-03-RDOS-1602-CJ01",
+      "task": "T-00254-4511",
+      "system": "PS5-03-16 - FZ-16 - Power Generation Building - Generator Room 2",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/27/2026 2:19:00 "
+    },
+    {
+      "tag": "PS5-03-RDOS-1601-CJ01",
+      "task": "T-00254-4510",
+      "system": "PS5-03-16 - FZ-16 - Power Generation Building - Generator Room 2",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/27/2026 2:17:30 "
+    },
+    {
+      "tag": "PS5-03-RDOS-1503-CJ01",
+      "task": "T-00254-4509",
+      "system": "PS5-03-15 - FZ-15 - Power Generation Building - Generator Room 1",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/27/2026 2:16:33 "
+    },
+    {
+      "tag": "PS5-03-RDOS-1502-CJ01",
+      "task": "T-00254-4508",
+      "system": "PS5-03-15 - FZ-15 - Power Generation Building - Generator Room 1",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/27/2026 2:15:34 "
+    },
+    {
+      "tag": "PS5-03-RDOS-1501-CJ01",
+      "task": "T-00254-4507",
+      "system": "PS5-03-15 - FZ-15 - Power Generation Building - Generator Room 1",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/27/2026 2:14:35 "
+    },
+    {
+      "tag": "PS5-03-RDOS-1703-CJ01",
+      "task": "T-00254-12959",
+      "system": "PS5-03-17 - FZ-17 - Power Generation Building - Generator Room 3",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/27/2026 2:13:33 "
     },
     {
       "tag": "",
-      "task": "T-00240-1283",
-      "system": "PS5-62-06 - CRO Generator Building Emergency Lighting DB  - PS5-05-IG-0025",
+      "task": "T-00240-1407",
+      "system": "PS5-62-08 - Outdoor Normal Lighting  DB  - PS5-61-IG-0006",
       "loop": "",
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 8:12:10 "
+      "approved": "11/27/2026 11:43:04"
+    },
+    {
+      "tag": "PS5-09-FCU-8442F-CL01",
+      "task": "T-00023-9707",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/27/2026 7:15:10 "
+    },
+    {
+      "tag": "PS5-09-FCU-8442D-CL01",
+      "task": "T-00023-9705",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/27/2026 7:13:55 "
+    },
+    {
+      "tag": "PS5-09-FCU-8442C-CL01",
+      "task": "T-00023-9704",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/27/2026 7:13:04 "
+    },
+    {
+      "tag": "PS5-09-FCU-8442B-CL01",
+      "task": "T-00023-9703",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/27/2026 7:12:08 "
+    },
+    {
+      "tag": "PS5-09-FCU-8442A-CL01",
+      "task": "T-00023-9702",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/27/2026 7:11:14 "
     },
     {
       "tag": "",
-      "task": "T-00240-1330",
-      "system": "PS5-62-10 - CRO Generator Building Normal L&SP DB  - PS5-61-IG-0015",
+      "task": "T-00031-1407",
+      "system": "PS5-62-08 - Outdoor Normal Lighting  DB  - PS5-61-IG-0006",
       "loop": "",
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/23/2026 8:07:13 "
+      "approved": "11/27/2026 7:07:55 "
     },
     {
-      "tag": "PS5-09-TIT-8408-CU01",
-      "task": "T-00254-11776",
-      "system": "PS5-09-03 - HVAC for Generator Building",
+      "tag": "PS5-03-RDOS-1406-CJ01",
+      "task": "T-00254-4504",
+      "system": "PS5-03-14 - FZ-14 - Power Generation Building - Switchgear Room",
       "loop": "",
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/22/2026 7:43:39 "
+      "approved": "11/26/2026 2:12:15 "
     },
     {
-      "tag": "PS5-09-TIT-8407-CU01",
-      "task": "T-00254-11775",
-      "system": "PS5-09-03 - HVAC for Generator Building",
+      "tag": "PS5-03-RDOS-1401-CJ01",
+      "task": "T-00254-4499",
+      "system": "PS5-03-14 - FZ-14 - Power Generation Building - Switchgear Room",
       "loop": "",
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/22/2026 7:42:11 "
+      "approved": "11/26/2026 2:11:07 "
     },
     {
-      "tag": "PS5-09-TIT-8406-CU01",
-      "task": "T-00254-11774",
-      "system": "PS5-09-03 - HVAC for Generator Building",
+      "tag": "PS5-03-RDOS-1402-CJ01",
+      "task": "T-00254-4500",
+      "system": "PS5-03-14 - FZ-14 - Power Generation Building - Switchgear Room",
       "loop": "",
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/22/2026 7:40:44 "
+      "approved": "11/26/2026 2:07:37 "
     },
     {
-      "tag": "PS5-09-TIT-8405-CU01",
-      "task": "T-00254-11773",
-      "system": "PS5-09-03 - HVAC for Generator Building",
+      "tag": "PS5-03-RDOS-1403-CJ01",
+      "task": "T-00254-4501",
+      "system": "PS5-03-14 - FZ-14 - Power Generation Building - Switchgear Room",
       "loop": "",
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/22/2026 7:39:07 "
+      "approved": "11/26/2026 2:02:46 "
     },
     {
-      "tag": "PS5-09-TIT-8403-CU01",
-      "task": "T-00254-11771",
-      "system": "PS5-09-03 - HVAC for Generator Building",
+      "tag": "PS5-03-RDOS-1404-CJ01",
+      "task": "T-00254-4502",
+      "system": "PS5-03-14 - FZ-14 - Power Generation Building - Switchgear Room",
       "loop": "",
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/22/2026 7:37:24 "
+      "approved": "11/26/2026 2:01:02 "
     },
     {
-      "tag": "PS5-09-TIT-8401-CU01",
-      "task": "T-00254-11769",
-      "system": "PS5-09-03 - HVAC for Generator Building",
+      "tag": "PS5-03-RDOS-1405-CJ01",
+      "task": "T-00254-4503",
+      "system": "PS5-03-14 - FZ-14 - Power Generation Building - Switchgear Room",
       "loop": "",
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/22/2026 7:35:56 "
+      "approved": "11/26/2026 1:59:39 "
     },
     {
-      "tag": "PS5-09-PIT-8404-CU01",
-      "task": "T-00254-11758",
-      "system": "PS5-09-03 - HVAC for Generator Building",
+      "tag": "PS5-03-RDOS-1407-CJ01",
+      "task": "T-00254-4505",
+      "system": "PS5-03-14 - FZ-14 - Power Generation Building - Switchgear Room",
       "loop": "",
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
-      "approved": "11/22/2026 7:34:18 "
-    },
-    {
-      "tag": "PS5-09-PIT-8402-CU01",
-      "task": "T-00254-11756",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/22/2026 7:32:24 "
-    },
-    {
-      "tag": "PS5-09-PIT-8401-CU01",
-      "task": "T-00254-11755",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/22/2026 7:30:54 "
-    },
-    {
-      "tag": "PS5-09-PDIT-8409-CU01",
-      "task": "T-00254-11753",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/22/2026 7:27:55 "
-    },
-    {
-      "tag": "PS5-09-LB-8442B-CC01",
-      "task": "T-00254-11739",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/22/2026 7:26:15 "
-    },
-    {
-      "tag": "PS5-09-LB-8442A-CC01",
-      "task": "T-00254-11738",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/22/2026 7:24:36 "
-    },
-    {
-      "tag": "PS5-09-AS-8411B-CU02",
-      "task": "T-00254-11631",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/22/2026 7:17:56 "
-    },
-    {
-      "tag": "PS5-09-AS-8411A-CU02",
-      "task": "T-00254-11629",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/22/2026 7:17:24 "
-    },
-    {
-      "tag": "PS5-09-AS-8341B-B-CU02",
-      "task": "T-00254-11627",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/22/2026 7:16:51 "
-    },
-    {
-      "tag": "PS5-09-AS-8341B-B-CU01",
-      "task": "T-00254-11626",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/22/2026 7:15:53 "
-    },
-    {
-      "tag": "PS5-09-AS-8341A-A-CU02",
-      "task": "T-00254-11625",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/22/2026 7:15:21 "
-    },
-    {
-      "tag": "PS5-09-AS-8341A-A-CU01",
-      "task": "T-00254-11624",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/22/2026 7:14:31 "
-    },
-    {
-      "tag": "PS5-09-AS-8211B-CU02",
-      "task": "T-00254-11599",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/22/2026 7:13:44 "
-    },
-    {
-      "tag": "PS5-09-AS-8111B-CU02",
-      "task": "T-00254-11595",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/22/2026 7:12:54 "
-    },
-    {
-      "tag": "PS5-09-AS-8111B-CU01",
-      "task": "T-00254-11594",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/22/2026 7:12:02 "
-    },
-    {
-      "tag": "PS5-09-AS-8111A-CU02",
-      "task": "T-00254-11593",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/22/2026 7:04:19 "
-    },
-    {
-      "tag": "PS5-09-AS-8111A-CU01",
-      "task": "T-00254-11592",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/22/2026 7:01:00 "
-    },
-    {
-      "tag": "PS5-09-AH-8402-CU01",
-      "task": "T-00254-11588",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/22/2026 7:00:13 "
-    },
-    {
-      "tag": "PS5-09-UZ-84600-CU01",
-      "task": "T-00254-11777",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/22/2026 6:44:38 "
-    },
-    {
-      "tag": "PS5-09-PIT-8403-CU01",
-      "task": "T-00254-11757",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/22/2026 6:43:26 "
-    },
-    {
-      "tag": "PS5-09-PDIT-8411-CU01",
-      "task": "T-00254-11754",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/22/2026 6:42:17 "
+      "approved": "11/26/2026 1:58:21 "
     }
   ]
 }
