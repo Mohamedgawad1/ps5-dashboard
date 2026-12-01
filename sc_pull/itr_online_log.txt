@@ -103821,3 +103821,21 @@ Call log:
 [2026-12-01 08:33:19]  >> platform publish OK (1 file(s) updated, closed=8482)
 [2026-12-01 08:33:19] PAGES PUSH rc=0
 [2026-12-01 08:33:19] cycle OK closed=8482 open=1890 updated=2026-12-01 08:32:57
+[2026-12-01 08:45:57] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-01 08:46:11] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-01 08:46:16] closed pull tab (will reopen) 42599E06 https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-01 08:46:16] pre-cycle cleanup: 1 wedged tab(s) closed
+[2026-12-01 08:46:35] opened the one pull tab (none was open)
+[2026-12-01 08:46:35] reused the sync's always-open browser (port 9222)
+[2026-12-01 08:46:53] goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-01 08:47:40] session expired -> auto-login
+[2026-12-01 08:47:43] ssologin click: no-btn
+[2026-12-01 08:48:23] post-login goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-01 08:49:24] auto-login attempt 1 still not logged in
+[2026-12-01 08:49:27] ssologin click: no-btn
+[2026-12-01 08:50:08] post-login goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-01 08:51:08] auto-login attempt 2 still not logged in
+[2026-12-01 08:51:15] pull attempt 1 crashed: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+[2026-12-01 08:51:15] pull retry 2/3 - reloading Switchboard
+[2026-12-01 08:51:19] LOGGED IN
+[2026-12-01 08:51:29] pulled off=0 n=4000 accum=4000
