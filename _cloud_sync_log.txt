@@ -16380,3 +16380,18 @@
 2026-12-01 07:10:24 cloud_auto_update started (interval 300s)
 2026-12-01 07:10:25 [trigger] state changed -> rebuilding downloads+pages
 2026-12-01 07:10:26 >> cloud->DPR
+2026-12-01 07:25:50    [sync] target : PS-5 COMPLETIONS DPR SUMMARY -30-11-2026.xlsx
+2026-12-01 07:25:50    [map] RFC PROGRESS columns verified: Priority=2, RFC BHMPS=3, RFC EIT=4, Baseline=5, Recovery=8, SIGNED=9, Milestone=10
+2026-12-01 07:25:50    [guard] ok - 273 rows intact, 333 cell(s) written in mapped columns
+2026-12-01 07:25:50    sync 2026-12-01 07:25:42 -> PS-5 COMPLETIONS DPR SUMMARY -30-11-2026.xlsx
+2026-12-01 07:25:50    written=333 notes=0 colors=1
+2026-12-01 07:25:50    derived(auto in Excel, not written): RFC PROGRESS:BALANCE (PS5-05-01)
+2026-12-01 07:25:50 >> local->DPR
+2026-12-01 07:42:21      [wait] "PS-5 COMPLETIONS DPR SUMMARY -30-11-2026.xlsx" is open in another program - close it (11/15)
+2026-12-01 07:42:21      [wait] "PS-5 COMPLETIONS DPR SUMMARY -30-11-2026.xlsx" is open in another program - close it (12/15)
+2026-12-01 07:42:21      [wait] "PS-5 COMPLETIONS DPR SUMMARY -30-11-2026.xlsx" is open in another program - close it (13/15)
+2026-12-01 07:42:21      [wait] "PS-5 COMPLETIONS DPR SUMMARY -30-11-2026.xlsx" is open in another program - close it (14/15)
+2026-12-01 07:42:21      [skip] "PS-5 COMPLETIONS DPR SUMMARY -30-11-2026.xlsx" is open in Excel - left untouched, will retry next cycle
+2026-12-01 07:42:21      [summery-sync] deferred - workbook is open in Excel, edits kept for the next cycle
+2026-12-01 07:42:21    [defer] workbook is open in Excel - retry next cycle
+2026-12-01 07:42:21 [done] build in 1915s (deferred)
