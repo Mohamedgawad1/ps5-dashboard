@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-11-30 20:29:00",
+  "updated": "2026-12-01 07:14:27",
   "total_tasks_ps5": 14082,
   "eit_total": 10372,
   "eit_by_discipline": {
@@ -9,27 +9,20 @@
     "E": 4683,
     "T": 1078
   },
-  "closed": 8475,
-  "open": 1897,
-  "today_closed": 32,
+  "closed": 8479,
+  "open": 1893,
+  "today_closed": 0,
   "closed_by_discipline": {
-    "I": 3974,
+    "I": 3978,
     "E": 4156,
     "T": 345
   },
   "open_by_discipline": {
-    "I": 637,
+    "I": 633,
     "E": 527,
     "T": 733
   },
   "daily": [
-    {
-      "label": "2026-11-01",
-      "E": 0,
-      "I": 0,
-      "T": 0,
-      "Total": 0
-    },
     {
       "label": "2026-11-02",
       "E": 21,
@@ -229,34 +222,22 @@
     {
       "label": "2026-11-30",
       "E": 4,
-      "I": 28,
+      "I": 32,
       "T": 0,
-      "Total": 32
-    }
-  ],
-  "closed_this_week": 32,
-  "closed_this_month": 1276,
-  "today_milestone": [
-    {
-      "milestone": "Milestone D",
-      "disc": "I",
-      "discipline": "Instrumentation (I)",
-      "count": 1
+      "Total": 36
     },
     {
-      "milestone": "Milestone E",
-      "disc": "I",
-      "discipline": "Instrumentation (I)",
-      "count": 27
-    },
-    {
-      "milestone": "Milestone G",
-      "disc": "E",
-      "discipline": "Electrical (E)",
-      "count": 4
+      "label": "2026-12-01",
+      "E": 0,
+      "I": 0,
+      "T": 0,
+      "Total": 0
     }
   ],
-  "today_milestone_total": 32,
+  "closed_this_week": 36,
+  "closed_this_month": 0,
+  "today_milestone": [],
+  "today_milestone_total": 0,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -304,14 +285,14 @@
       "label": "Milestone D",
       "raw": "PS5 - Milestone D",
       "total": 3461,
-      "closed": 3006,
-      "remaining": 455,
-      "pct": 86.9,
+      "closed": 3010,
+      "remaining": 451,
+      "pct": 87.0,
       "status": {
-        "Closed": 3006,
+        "Closed": 3010,
         "Submitted": 0,
-        "To be completed": 451,
-        "Other": 4
+        "To be completed": 448,
+        "Other": 3
       }
     },
     {
@@ -1549,9 +1530,9 @@
       "sid": "PS5-09-03",
       "name": "PS5-09-03 - HVAC for Generator Building",
       "total": 1004,
-      "closed": 633,
-      "open": 371,
-      "pct": 63.0,
+      "closed": 637,
+      "open": 367,
+      "pct": 63.4,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 380,
@@ -1560,7 +1541,7 @@
       },
       "closed_by_discipline": {
         "E": 256,
-        "I": 375,
+        "I": 379,
         "T": 2
       }
     },
@@ -12957,8 +12938,8 @@
     "T-00254-11713": "Closed",
     "T-00254-11714": "Open",
     "T-00254-11715": "Closed",
-    "T-00254-11716": "Open",
-    "T-00254-11717": "Open",
+    "T-00254-11716": "Closed",
+    "T-00254-11717": "Closed",
     "T-00254-11718": "Closed",
     "T-00254-11719": "Closed",
     "T-00254-11720": "Closed",
@@ -12990,7 +12971,7 @@
     "T-00254-11746": "Closed",
     "T-00254-11747": "Closed",
     "T-00254-11748": "Closed",
-    "T-00254-11749": "Open",
+    "T-00254-11749": "Closed",
     "T-00254-11750": "Closed",
     "T-00254-11751": "Closed",
     "T-00254-11752": "Closed",
@@ -13019,7 +13000,7 @@
     "T-00254-11775": "Closed",
     "T-00254-11776": "Closed",
     "T-00254-11777": "Closed",
-    "T-00254-11778": "Open",
+    "T-00254-11778": "Closed",
     "T-00254-11779": "Closed",
     "T-00254-11780": "Closed",
     "T-00254-11781": "Closed",
@@ -15608,6 +15589,42 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-09-LB-8451B-CU02",
+      "task": "T-00254-11749",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/30/2026 5:29:45 "
+    },
+    {
+      "tag": "PS5-09-HE-8401B-CU01",
+      "task": "T-00254-11717",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/30/2026 5:27:48 "
+    },
+    {
+      "tag": "PS5-09-HE-8401A-CU01",
+      "task": "T-00254-11716",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/30/2026 5:26:11 "
+    },
+    {
+      "tag": "PS5-09-UZ-84600-CU02",
+      "task": "T-00254-11778",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "11/30/2026 5:22:42 "
+    },
+    {
       "tag": "PS5-03-RDOS-1407-CJ01",
       "task": "T-00069-4493",
       "system": "PS5-03-14 - FZ-14 - Power Generation Building - Switchgear Room",
@@ -16650,42 +16667,6 @@
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
       "approved": "11/27/2026 2:19:00 "
-    },
-    {
-      "tag": "PS5-03-RDOS-1601-CJ01",
-      "task": "T-00254-4510",
-      "system": "PS5-03-16 - FZ-16 - Power Generation Building - Generator Room 2",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/27/2026 2:17:30 "
-    },
-    {
-      "tag": "PS5-03-RDOS-1503-CJ01",
-      "task": "T-00254-4509",
-      "system": "PS5-03-15 - FZ-15 - Power Generation Building - Generator Room 1",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/27/2026 2:16:33 "
-    },
-    {
-      "tag": "PS5-03-RDOS-1502-CJ01",
-      "task": "T-00254-4508",
-      "system": "PS5-03-15 - FZ-15 - Power Generation Building - Generator Room 1",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/27/2026 2:15:34 "
-    },
-    {
-      "tag": "PS5-03-RDOS-1501-CJ01",
-      "task": "T-00254-4507",
-      "system": "PS5-03-15 - FZ-15 - Power Generation Building - Generator Room 1",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/27/2026 2:14:35 "
     }
   ]
 }
