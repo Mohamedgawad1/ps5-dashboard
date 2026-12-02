@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-02 11:15:22",
+  "updated": "2026-12-02 11:38:32",
   "total_tasks_ps5": 14094,
   "eit_total": 10372,
   "eit_by_discipline": {
@@ -9,18 +9,18 @@
     "E": 4683,
     "T": 1078
   },
-  "closed": 8520,
-  "open": 1852,
-  "today_closed": 12,
+  "closed": 8537,
+  "open": 1835,
+  "today_closed": 29,
   "closed_by_discipline": {
     "I": 4003,
     "E": 4166,
-    "T": 351
+    "T": 368
   },
   "open_by_discipline": {
     "I": 608,
     "E": 517,
-    "T": 727
+    "T": 710
   },
   "daily": [
     {
@@ -230,18 +230,24 @@
       "label": "2026-12-02",
       "E": 6,
       "I": 0,
-      "T": 6,
-      "Total": 12
+      "T": 23,
+      "Total": 29
     }
   ],
-  "closed_this_week": 74,
-  "closed_this_month": 38,
+  "closed_this_week": 91,
+  "closed_this_month": 55,
   "today_milestone": [
     {
       "milestone": "Milestone C",
       "disc": "T",
       "discipline": "Telecom (T)",
-      "count": 6
+      "count": 9
+    },
+    {
+      "milestone": "Milestone F",
+      "disc": "T",
+      "discipline": "Telecom (T)",
+      "count": 4
     },
     {
       "milestone": "Milestone I",
@@ -250,7 +256,7 @@
       "count": 6
     }
   ],
-  "today_milestone_total": 12,
+  "today_milestone_total": 19,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -284,14 +290,14 @@
       "label": "Milestone C",
       "raw": "PS5 - Milestone C",
       "total": 958,
-      "closed": 644,
-      "remaining": 314,
-      "pct": 67.2,
+      "closed": 647,
+      "remaining": 311,
+      "pct": 67.5,
       "status": {
-        "Closed": 644,
+        "Closed": 647,
         "Submitted": 0,
-        "To be completed": 312,
-        "Other": 2
+        "To be completed": 310,
+        "Other": 1
       }
     },
     {
@@ -326,13 +332,13 @@
       "label": "Milestone F",
       "raw": "PS5 - Milestone F",
       "total": 601,
-      "closed": 555,
-      "remaining": 46,
-      "pct": 92.3,
+      "closed": 559,
+      "remaining": 42,
+      "pct": 93.0,
       "status": {
-        "Closed": 555,
+        "Closed": 559,
         "Submitted": 0,
-        "To be completed": 46,
+        "To be completed": 42,
         "Other": 0
       }
     },
@@ -1106,10 +1112,10 @@
       "sid": "PS5-08-01a",
       "name": "PS5-08-01a - PAGA (Required for SU)",
       "total": 96,
-      "closed": 94,
-      "open": 2,
-      "pct": 97.9,
-      "status": "IN PROGRESS",
+      "closed": 96,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
         "E": 0,
         "I": 0,
@@ -1118,7 +1124,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 94
+        "T": 96
       }
     },
     {
@@ -1144,9 +1150,9 @@
       "sid": "PS5-08-03",
       "name": "PS5-08-03 - Telephone",
       "total": 18,
-      "closed": 4,
-      "open": 14,
-      "pct": 22.2,
+      "closed": 8,
+      "open": 10,
+      "pct": 44.4,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
@@ -1156,7 +1162,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 4
+        "T": 8
       }
     },
     {
@@ -1239,9 +1245,9 @@
       "sid": "PS5-08-15",
       "name": "PS5-08-15 - Security Data Network (SII SP3 SEC)",
       "total": 9,
-      "closed": 3,
-      "open": 6,
-      "pct": 33.3,
+      "closed": 6,
+      "open": 3,
+      "pct": 66.7,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
@@ -1251,7 +1257,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 3
+        "T": 6
       }
     },
     {
@@ -1334,9 +1340,9 @@
       "sid": "PS5-08-52a",
       "name": "PS5-08-52a - Process & Security CCTV (Required for SU)",
       "total": 51,
-      "closed": 12,
-      "open": 39,
-      "pct": 23.5,
+      "closed": 20,
+      "open": 31,
+      "pct": 39.2,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 1,
@@ -1346,7 +1352,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 12
+        "T": 20
       }
     },
     {
@@ -14361,9 +14367,9 @@
     "T-00618-0231": "Closed",
     "T-00618-0232": "Closed",
     "T-00618-0233": "Closed",
-    "T-00618-0234": "Open",
-    "T-00618-0235": "Open",
-    "T-00618-0236": "Open",
+    "T-00618-0234": "Closed",
+    "T-00618-0235": "Closed",
+    "T-00618-0236": "Closed",
     "T-00618-0237": "Open",
     "T-00618-0238": "Open",
     "T-00618-0239": "Open",
@@ -14467,7 +14473,7 @@
     "T-00621-2879": "Closed",
     "T-00621-2880": "Open",
     "T-00621-2881": "Open",
-    "T-00621-2882": "Open",
+    "T-00621-2882": "Closed",
     "T-00621-2883": "Closed",
     "T-00621-2884": "Closed",
     "T-00621-2885": "Closed",
@@ -14495,7 +14501,7 @@
     "T-00621-2907": "Closed",
     "T-00621-2908": "Closed",
     "T-00621-2909": "Closed",
-    "T-00621-2910": "Open",
+    "T-00621-2910": "Closed",
     "T-00621-2911": "Closed",
     "T-00621-2912": "Closed",
     "T-00621-2913": "Closed",
@@ -14610,16 +14616,16 @@
     "T-00621-3022": "Open",
     "T-00621-3023": "Open",
     "T-00621-3024": "Closed",
-    "T-00621-3025": "Open",
-    "T-00621-3026": "Open",
+    "T-00621-3025": "Closed",
+    "T-00621-3026": "Closed",
     "T-00621-3027": "Open",
     "T-00621-3028": "Open",
     "T-00621-3029": "Open",
-    "T-00621-3030": "Open",
+    "T-00621-3030": "Closed",
     "T-00621-3031": "Open",
     "T-00621-3032": "Open",
     "T-00621-3033": "Open",
-    "T-00621-3034": "Open",
+    "T-00621-3034": "Closed",
     "T-00621-3035": "Open",
     "T-00621-3036": "Closed",
     "T-00621-3037": "Open",
@@ -14725,14 +14731,14 @@
     "T-00621-3137": "Open",
     "T-00621-3138": "Open",
     "T-00621-3139": "Open",
-    "T-00621-3140": "Open",
-    "T-00621-3141": "Open",
-    "T-00621-3142": "Open",
-    "T-00621-3143": "Open",
-    "T-00621-3144": "Open",
-    "T-00621-3145": "Open",
-    "T-00621-3146": "Open",
-    "T-00621-3147": "Open",
+    "T-00621-3140": "Closed",
+    "T-00621-3141": "Closed",
+    "T-00621-3142": "Closed",
+    "T-00621-3143": "Closed",
+    "T-00621-3144": "Closed",
+    "T-00621-3145": "Closed",
+    "T-00621-3146": "Closed",
+    "T-00621-3147": "Closed",
     "T-00621-3148": "Open",
     "T-00621-3149": "Open",
     "T-00621-3150": "Open",
@@ -15601,6 +15607,159 @@
     "T-00284-0309": "Closed"
   },
   "recent_closed": [
+    {
+      "tag": "PS5-08-52TK-0138-CC01",
+      "task": "T-00621-3147",
+      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/2/2026 8:38:15 A"
+    },
+    {
+      "tag": "PS5-08-52TK-0137-CC01",
+      "task": "T-00621-3146",
+      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/2/2026 8:37:07 A"
+    },
+    {
+      "tag": "PS5-08-52TK-0136-CC01",
+      "task": "T-00621-3145",
+      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/2/2026 8:35:54 A"
+    },
+    {
+      "tag": "PS5-08-52TK-0135-CC01",
+      "task": "T-00621-3144",
+      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/2/2026 8:34:40 A"
+    },
+    {
+      "tag": "PS5-08-52TK-0134-CC01",
+      "task": "T-00621-3143",
+      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/2/2026 8:33:34 A"
+    },
+    {
+      "tag": "PS5-08-52TK-0133-CC01",
+      "task": "T-00621-3142",
+      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/2/2026 8:32:31 A"
+    },
+    {
+      "tag": "PS5-08-52TK-0132-CC01",
+      "task": "T-00621-3141",
+      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/2/2026 8:30:28 A"
+    },
+    {
+      "tag": "PS5-08-52TK-0131-CC01",
+      "task": "T-00621-3140",
+      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/2/2026 8:29:22 A"
+    },
+    {
+      "tag": "PS5-08-03TP-0002-CJ01",
+      "task": "T-00621-3026",
+      "system": "PS5-08-03 - Telephone",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/2/2026 8:27:57 A"
+    },
+    {
+      "tag": "PS5-08-03TP-0001-CJ02",
+      "task": "T-00621-3025",
+      "system": "PS5-08-03 - Telephone",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/2/2026 8:26:27 A"
+    },
+    {
+      "tag": "PS5-08-01LS-0601-CR01",
+      "task": "T-00621-2910",
+      "system": "PS5-08-01a - PAGA (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/2/2026 8:24:52 A"
+    },
+    {
+      "tag": "PS5-08-01LS-0501-CR01",
+      "task": "T-00621-2882",
+      "system": "PS5-08-01a - PAGA (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/2/2026 8:23:18 A"
+    },
+    {
+      "tag": "PS5-08-03TP-0102-CJ01",
+      "task": "T-00621-3034",
+      "system": "PS5-08-03 - Telephone",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/2/2026 8:20:23 A"
+    },
+    {
+      "tag": "PS5-08-03TP-0004-CJ01",
+      "task": "T-00621-3030",
+      "system": "PS5-08-03 - Telephone",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/2/2026 8:19:07 A"
+    },
+    {
+      "tag": "PS5-08-15CP-0006-CX01",
+      "task": "T-00618-0236",
+      "system": "PS5-08-15 - Security Data Network (SII SP3 SEC)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/2/2026 8:17:41 A"
+    },
+    {
+      "tag": "PS5-08-15CP-0005-CX02",
+      "task": "T-00618-0235",
+      "system": "PS5-08-15 - Security Data Network (SII SP3 SEC)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/2/2026 8:16:51 A"
+    },
+    {
+      "tag": "PS5-08-15CP-0005-CX01",
+      "task": "T-00618-0234",
+      "system": "PS5-08-15 - Security Data Network (SII SP3 SEC)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/2/2026 8:15:51 A"
+    },
     {
       "tag": "PS5-08-15CP-0004-CX01",
       "task": "T-00618-0233",
@@ -16527,159 +16686,6 @@
       "disc": "T - Telecom",
       "cat": "PCOM - Precommissioning",
       "approved": "11/28/2026 12:10:33"
-    },
-    {
-      "tag": "",
-      "task": "T-00031-1374",
-      "system": "PS5-62-02 - Lighting Control Panel - PS5-62-IE-0002",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/28/2026 12:09:27"
-    },
-    {
-      "tag": "PS5-08-01LS-0530-CR02",
-      "task": "T-00621-2909",
-      "system": "PS5-08-01a - PAGA (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/28/2026 12:09:12"
-    },
-    {
-      "tag": "PS5-08-01LS-0529-CR01",
-      "task": "T-00621-2907",
-      "system": "PS5-08-01a - PAGA (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/28/2026 12:07:38"
-    },
-    {
-      "tag": "",
-      "task": "T-00031-1373",
-      "system": "PS5-62-02 - Lighting Control Panel - PS5-62-IE-0002",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/28/2026 12:06:58"
-    },
-    {
-      "tag": "PS5-08-01LS-0528-CR01",
-      "task": "T-00621-2906",
-      "system": "PS5-08-01a - PAGA (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/28/2026 12:03:55"
-    },
-    {
-      "tag": "",
-      "task": "T-00031-1372",
-      "system": "PS5-62-02 - Lighting Control Panel - PS5-62-IE-0002",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/28/2026 12:03:26"
-    },
-    {
-      "tag": "",
-      "task": "T-00031-1369",
-      "system": "PS5-62-02 - Lighting Control Panel - PS5-62-IE-0002",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/28/2026 12:00:25"
-    },
-    {
-      "tag": "PS5-08-01LS-0527-CR01",
-      "task": "T-00621-2905",
-      "system": "PS5-08-01a - PAGA (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/28/2026 11:58:07"
-    },
-    {
-      "tag": "PS5-08-01LS-0526-CR01",
-      "task": "T-00621-2904",
-      "system": "PS5-08-01a - PAGA (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/28/2026 11:49:31"
-    },
-    {
-      "tag": "PS5-08-01LS-0525-CR01",
-      "task": "T-00621-2903",
-      "system": "PS5-08-01a - PAGA (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/28/2026 11:48:01"
-    },
-    {
-      "tag": "PS5-08-01LS-0524-CR01",
-      "task": "T-00621-2902",
-      "system": "PS5-08-01a - PAGA (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/28/2026 11:46:45"
-    },
-    {
-      "tag": "PS5-08-01LS-0305-CR01",
-      "task": "T-00621-2861",
-      "system": "PS5-08-01b - PAGA (Not required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/28/2026 11:45:32"
-    },
-    {
-      "tag": "PS5-08-01LS-0304-CR01",
-      "task": "T-00621-2860",
-      "system": "PS5-08-01b - PAGA (Not required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/28/2026 11:44:04"
-    },
-    {
-      "tag": "PS5-08-01LS-0203-CR01",
-      "task": "T-00621-2847",
-      "system": "PS5-08-01a - PAGA (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/28/2026 11:42:59"
-    },
-    {
-      "tag": "PS5-08-01LS-0110-CR02",
-      "task": "T-00621-2844",
-      "system": "PS5-08-01a - PAGA (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/28/2026 11:41:50"
-    },
-    {
-      "tag": "PS5-08-01LS-0107-CR01",
-      "task": "T-00621-2840",
-      "system": "PS5-08-01a - PAGA (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/28/2026 11:40:42"
-    },
-    {
-      "tag": "PS5-08-01LS-0104-CR01",
-      "task": "T-00621-2837",
-      "system": "PS5-08-01a - PAGA (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/28/2026 11:39:25"
     }
   ]
 }
