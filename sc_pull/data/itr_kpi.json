@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-02 09:17:39",
+  "updated": "2026-12-02 09:39:26",
   "total_tasks_ps5": 14094,
   "eit_total": 10372,
   "eit_by_discipline": {
@@ -9,17 +9,17 @@
     "E": 4683,
     "T": 1078
   },
-  "closed": 8508,
-  "open": 1864,
-  "today_closed": 0,
+  "closed": 8514,
+  "open": 1858,
+  "today_closed": 6,
   "closed_by_discipline": {
     "I": 4003,
-    "E": 4160,
+    "E": 4166,
     "T": 345
   },
   "open_by_discipline": {
     "I": 608,
-    "E": 523,
+    "E": 517,
     "T": 733
   },
   "daily": [
@@ -228,16 +228,23 @@
     },
     {
       "label": "2026-12-02",
-      "E": 0,
+      "E": 6,
       "I": 0,
       "T": 0,
-      "Total": 0
+      "Total": 6
     }
   ],
-  "closed_this_week": 62,
-  "closed_this_month": 26,
-  "today_milestone": [],
-  "today_milestone_total": 0,
+  "closed_this_week": 68,
+  "closed_this_month": 32,
+  "today_milestone": [
+    {
+      "milestone": "Milestone I",
+      "disc": "E",
+      "discipline": "Electrical (E)",
+      "count": 6
+    }
+  ],
+  "today_milestone_total": 6,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -355,14 +362,14 @@
       "label": "Milestone I",
       "raw": "PS5 - Milestone I",
       "total": 788,
-      "closed": 205,
-      "remaining": 583,
-      "pct": 26.0,
+      "closed": 211,
+      "remaining": 577,
+      "pct": 26.8,
       "status": {
-        "Closed": 205,
+        "Closed": 211,
         "Submitted": 1,
         "To be completed": 572,
-        "Other": 10
+        "Other": 4
       }
     }
   ],
@@ -3563,17 +3570,17 @@
       "sid": "PS5-61-04",
       "name": "PS5-61-04 - 0.4kV Switchboard Office & Facilities Building (PS5-61-IK-0005)",
       "total": 23,
-      "closed": 0,
-      "open": 23,
-      "pct": 0.0,
-      "status": "OPEN",
+      "closed": 6,
+      "open": 17,
+      "pct": 26.1,
+      "status": "IN PROGRESS",
       "by_discipline": {
         "E": 23,
         "I": 0,
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 0,
+        "E": 6,
         "I": 0,
         "T": 0
       }
@@ -6729,12 +6736,12 @@
     "T-00232-1094": "Closed",
     "T-00232-1095": "Closed",
     "T-00232-1096": "Closed",
-    "T-00232-1097": "Open",
-    "T-00232-1098": "Open",
-    "T-00232-1099": "Open",
-    "T-00232-1100": "Open",
-    "T-00232-1101": "Open",
-    "T-00232-1102": "Open",
+    "T-00232-1097": "Closed",
+    "T-00232-1098": "Closed",
+    "T-00232-1099": "Closed",
+    "T-00232-1100": "Closed",
+    "T-00232-1101": "Closed",
+    "T-00232-1102": "Closed",
     "T-00232-1103": "Closed",
     "T-00232-1104": "Closed",
     "T-00232-1105": "Closed",
@@ -15589,6 +15596,60 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-61-IV-0005B-CH03",
+      "task": "T-00232-1102",
+      "system": "PS5-61-04 - 0.4kV Switchboard Office & Facilities Building (PS5-61-IK-0005)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/2/2026 6:38:08 A"
+    },
+    {
+      "tag": "PS5-61-IV-0005B-CH02",
+      "task": "T-00232-1101",
+      "system": "PS5-61-04 - 0.4kV Switchboard Office & Facilities Building (PS5-61-IK-0005)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/2/2026 6:37:50 A"
+    },
+    {
+      "tag": "PS5-61-IV-0005B-CH01",
+      "task": "T-00232-1100",
+      "system": "PS5-61-04 - 0.4kV Switchboard Office & Facilities Building (PS5-61-IK-0005)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/2/2026 6:36:38 A"
+    },
+    {
+      "tag": "PS5-61-IV-0005A-CH03",
+      "task": "T-00232-1099",
+      "system": "PS5-61-04 - 0.4kV Switchboard Office & Facilities Building (PS5-61-IK-0005)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/2/2026 6:36:04 A"
+    },
+    {
+      "tag": "PS5-61-IV-0005A-CH02",
+      "task": "T-00232-1098",
+      "system": "PS5-61-04 - 0.4kV Switchboard Office & Facilities Building (PS5-61-IK-0005)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/2/2026 6:35:47 A"
+    },
+    {
+      "tag": "PS5-61-IV-0005A-CH01",
+      "task": "T-00232-1097",
+      "system": "PS5-61-04 - 0.4kV Switchboard Office & Facilities Building (PS5-61-IK-0005)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/2/2026 6:35:21 A"
+    },
+    {
       "tag": "PS5-03-RMAC-0827-CJ01",
       "task": "T-00069-4537",
       "system": "PS5-03-08 - FZ-08 - Utilities - Power Generation Area - External",
@@ -16613,60 +16674,6 @@
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
       "approved": "11/28/2026 11:16:08"
-    },
-    {
-      "tag": "PS5-71-HE-2300",
-      "task": "T-00242-0047",
-      "system": "PS5-71-04 - CFO Storage Tank",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/28/2026 8:37:50 "
-    },
-    {
-      "tag": "PS5-71-HE-2300",
-      "task": "T-00033-0047",
-      "system": "PS5-71-04 - CFO Storage Tank",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/28/2026 8:32:04 "
-    },
-    {
-      "tag": "PS5-09-LB-8341A-B-CC01",
-      "task": "T-00069-11723",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/28/2026 4:50:11 "
-    },
-    {
-      "tag": "PS5-09-LB-8311A-B-CC01",
-      "task": "T-00069-11711",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/28/2026 4:49:04 "
-    },
-    {
-      "tag": "PS5-09-BI-8341A-B-CU01",
-      "task": "T-00069-11649",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/28/2026 4:48:12 "
-    },
-    {
-      "tag": "PS5-09-BI-8341A-A-CU01",
-      "task": "T-00069-11648",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/28/2026 4:47:27 "
     }
   ]
 }
