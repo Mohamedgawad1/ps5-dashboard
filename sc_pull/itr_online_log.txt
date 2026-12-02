@@ -105050,3 +105050,33 @@ Call log:
 [2026-12-02 09:39:55]  >> platform publish OK (1 file(s) updated, closed=8514)
 [2026-12-02 09:39:55] PAGES PUSH rc=0
 [2026-12-02 09:39:55] cycle OK closed=8514 open=1858 updated=2026-12-02 09:39:26
+[2026-12-02 09:41:56] reused the sync's always-open browser (port 9222)
+[2026-12-02 09:41:56] LOGGED IN
+[2026-12-02 09:42:09] pulled off=0 n=4000 accum=4000
+[2026-12-02 09:42:18] pulled off=4000 n=4000 accum=8000
+[2026-12-02 09:42:26] pulled off=8000 n=4000 accum=12000
+[2026-12-02 09:56:55] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-02 09:56:57] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-02 09:57:02] closed pull tab (will reopen) 8A6390C0 https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-02 09:57:02] pre-cycle cleanup: 1 wedged tab(s) closed
+[2026-12-02 09:57:07] opened the one pull tab (none was open)
+[2026-12-02 09:57:07] reused the sync's always-open browser (port 9222)
+[2026-12-02 09:57:07] LOGGED IN
+[2026-12-02 09:57:16] pulled off=0 n=4000 accum=4000
+[2026-12-02 09:57:24] pulled off=4000 n=4000 accum=8000
+[2026-12-02 09:57:31] pulled off=8000 n=4000 accum=12000
+[2026-12-02 09:57:36] pulled off=12000 n=2094 accum=14094
+[2026-12-02 09:57:36] task index refreshed (6354 asset tags)
+[2026-12-02 09:57:36] milestone_map: 290 subsystems
+[2026-12-02 09:57:37] updated dashboard_data.json itr_summary.live
+[2026-12-02 09:57:37]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-02 09:57:38]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-02 09:57 (closed=8514) rc=0 [main 1c5075d1] ITR live update 2026-12-02 09:57 (closed=8514)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-02 09:57:43]  >> git push OK
+[2026-12-02 09:57:53]  >> published itr_live_state.json (461762 bytes)
+[2026-12-02 09:57:56]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-02 09:57:56]  >> platform publish OK (1 file(s) updated, closed=8514)
+[2026-12-02 09:57:56] PAGES PUSH rc=0
+[2026-12-02 09:57:56] cycle OK closed=8514 open=1858 updated=2026-12-02 09:57:36
+[2026-12-02 09:59:57] reused the sync's always-open browser (port 9222)
+[2026-12-02 09:59:57] LOGGED IN
