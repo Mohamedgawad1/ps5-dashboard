@@ -106019,3 +106019,27 @@ Call log:
 [2026-12-04 17:01:53]  >> platform publish OK (1 file(s) updated, closed=8629)
 [2026-12-04 17:01:53] PAGES PUSH rc=0
 [2026-12-04 17:01:53] cycle OK closed=8629 open=1743 updated=2026-12-04 17:00:09
+[2026-12-04 17:03:58] closed frozen tab 0182F84B https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-04 17:03:58] pre-cycle cleanup: 1 wedged tab(s) closed
+[2026-12-04 17:03:59] reused the sync's always-open browser (port 9222)
+[2026-12-04 17:03:59] LOGGED IN
+[2026-12-04 17:05:52] pulled off=0 n=4000 accum=4000
+[2026-12-04 17:07:27] pulled off=4000 n=4000 accum=8000
+[2026-12-04 17:09:12] pulled off=8000 n=4000 accum=12000
+[2026-12-04 17:10:09] pulled off=12000 n=2094 accum=14094
+[2026-12-04 17:10:10] task index refreshed (6354 asset tags)
+[2026-12-04 17:10:10] updated dashboard_data.json itr_summary.live
+[2026-12-04 17:10:11]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-04 17:10:28]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-04 17:10 (closed=8629) rc=0 [main b22a41a] ITR live update 2026-12-04 17:10 (closed=8629)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-04 17:10:37]  >> git push OK
+[2026-12-04 17:11:33]  >> published itr_live_state.json (461657 bytes)
+[2026-12-04 17:11:47]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-04 17:11:47]  >> platform publish OK (1 file(s) updated, closed=8629)
+[2026-12-04 17:11:47] PAGES PUSH rc=0
+[2026-12-04 17:11:47] cycle OK closed=8629 open=1743 updated=2026-12-04 17:10:10
+[2026-12-04 17:13:47] reused the sync's always-open browser (port 9222)
+[2026-12-04 17:13:47] LOGGED IN
+[2026-12-04 17:17:02] pulled off=0 n=4000 accum=4000
+[2026-12-04 17:18:50] pulled off=4000 n=4000 accum=8000
+[2026-12-04 17:20:44] pulled off=8000 n=4000 accum=12000
