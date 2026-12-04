@@ -105917,3 +105917,69 @@ Call log:
 [2026-12-04 15:58:31] pulled off=0 n=4000 accum=4000
 [2026-12-04 15:59:09] pulled off=4000 n=4000 accum=8000
 [2026-12-04 16:00:55] pulled off=8000 n=4000 accum=12000
+[2026-12-04 16:02:15] pulled off=12000 n=2094 accum=14094
+[2026-12-04 16:02:16] task index refreshed (6354 asset tags)
+[2026-12-04 16:02:17] updated dashboard_data.json itr_summary.live
+[2026-12-04 16:02:19]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-04 16:02:19]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-04 16:02 (closed=8629) rc=0 [main 48248029] ITR live update 2026-12-04 16:02 (closed=8629)
+ 1 file changed, 77 insertions(+), 77 deletions(-)
+[2026-12-04 16:02:26]  >> git push OK
+[2026-12-04 16:03:00]  .. itr_live_state.json publish hiccup (IncompleteRead(583752 bytes read, 53665 more expected)) - retrying
+[2026-12-04 16:03:36]  .. itr_live_state.json publish hiccup (IncompleteRead(385821 bytes read, 251596 more expected)) - retrying
+[2026-12-04 16:03:55]  >> published itr_live_state.json (461657 bytes)
+[2026-12-04 16:04:01]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-04 16:04:01]  >> platform publish OK (1 file(s) updated, closed=8629)
+[2026-12-04 16:04:01] PAGES PUSH rc=0
+[2026-12-04 16:04:01] cycle OK closed=8629 open=1743 updated=2026-12-04 16:02:17
+[2026-12-04 16:06:05] reused the sync's always-open browser (port 9222)
+[2026-12-04 16:06:05] LOGGED IN
+[2026-12-04 16:07:04] pulled off=0 n=4000 accum=4000
+[2026-12-04 16:07:48] pulled off=4000 n=4000 accum=8000
+[2026-12-04 16:08:47] pulled off=8000 n=4000 accum=12000
+[2026-12-04 16:09:11] pulled off=12000 n=2094 accum=14094
+[2026-12-04 16:09:11] task index refreshed (6354 asset tags)
+[2026-12-04 16:09:14] updated dashboard_data.json itr_summary.live
+[2026-12-04 16:09:15]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-04 16:09:15]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-04 16:09 (closed=8629) rc=0 [main b8838f51] ITR live update 2026-12-04 16:09 (closed=8629)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-04 16:09:22]  >> git push OK
+[2026-12-04 16:10:10]  .. itr_live_state.json publish hiccup (<urlopen error [WinError 10054] An existing connection was forcibly closed by th) - retrying
+[2026-12-04 16:11:25]  .. itr_live_state.json publish hiccup (The read operation timed out) - retrying
+[2026-12-04 16:11:31]  .. itr_live_state.json publish hiccup (<urlopen error [Errno 11001] getaddrinfo failed>) - retrying
+[2026-12-04 16:11:40]  !! publish itr_live_state.json failed: <urlopen error [Errno 11001] getaddrinfo failed>
+[2026-12-04 16:11:40] PAGES PUSH rc=1
+[2026-12-04 16:11:40] cycle OK closed=8629 open=1743 updated=2026-12-04 16:09:13
+[2026-12-04 16:14:41] reused the sync's always-open browser (port 9222)
+[2026-12-04 16:15:27] session expired -> auto-login
+[2026-12-04 16:15:30] ssologin click: no-btn
+[2026-12-04 16:16:11] post-login goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-04 16:17:11] auto-login attempt 1 still not logged in
+[2026-12-04 16:17:14] ssologin click: no-btn
+[2026-12-04 16:17:55] post-login goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-04 16:31:16] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-04 16:31:17] no browser on 9222 - skipping this cycle (open SmartCloud and it resumes)
+[2026-12-04 16:31:17] no pull tab this cycle - retrying in 120s
+[2026-12-04 16:32:18] no browser on 9222 - skipping this cycle (open SmartCloud and it resumes)
+[2026-12-04 16:32:18] no pull tab this cycle - retrying in 120s
+[2026-12-04 16:34:20] opened the one pull tab (none was open)
+[2026-12-04 16:34:20] reused the sync's always-open browser (port 9222)
+[2026-12-04 16:34:29] LOGGED IN
+[2026-12-04 16:35:00] pulled off=0 n=4000 accum=4000
+[2026-12-04 16:36:54] pulled off=4000 n=4000 accum=8000
+[2026-12-04 16:38:46] pulled off=8000 n=4000 accum=12000
+[2026-12-04 16:39:52] pulled off=12000 n=2094 accum=14094
+[2026-12-04 16:39:52] task index refreshed (6354 asset tags)
+[2026-12-04 16:39:52] milestone_map: 290 subsystems
+[2026-12-04 16:39:54] updated dashboard_data.json itr_summary.live
+[2026-12-04 16:40:02]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-04 16:40:04]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-04 16:40 (closed=8629) rc=0 [main 2a1968be] ITR live update 2026-12-04 16:40 (closed=8629)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-04 16:40:28]  >> git push OK
+[2026-12-04 16:41:04]  .. itr_live_state.json publish hiccup (IncompleteRead(516566 bytes read, 120471 more expected)) - retrying
+[2026-12-04 16:41:57]  >> published itr_live_state.json (461657 bytes)
+[2026-12-04 16:42:04]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-04 16:42:05]  >> platform publish OK (1 file(s) updated, closed=8629)
+[2026-12-04 16:42:05] PAGES PUSH rc=0
+[2026-12-04 16:42:05] cycle OK closed=8629 open=1743 updated=2026-12-04 16:39:54
+[2026-12-04 16:44:12] reused the sync's always-open browser (port 9222)
+[2026-12-04 16:44:13] LOGGED IN
