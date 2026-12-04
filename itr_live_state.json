@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-04 15:36:18",
+  "updated": "2026-12-04 15:44:34",
   "total_tasks_ps5": 14094,
   "eit_total": 10372,
   "eit_by_discipline": {
@@ -9,18 +9,18 @@
     "E": 4683,
     "T": 1078
   },
-  "closed": 8621,
-  "open": 1751,
-  "today_closed": 26,
+  "closed": 8623,
+  "open": 1749,
+  "today_closed": 28,
   "closed_by_discipline": {
     "I": 4025,
     "E": 4187,
-    "T": 409
+    "T": 411
   },
   "open_by_discipline": {
     "I": 586,
     "E": 496,
-    "T": 669
+    "T": 667
   },
   "daily": [
     {
@@ -230,12 +230,12 @@
       "label": "2026-12-04",
       "E": 0,
       "I": 0,
-      "T": 26,
-      "Total": 26
+      "T": 28,
+      "Total": 28
     }
   ],
-  "closed_this_week": 175,
-  "closed_this_month": 139,
+  "closed_this_week": 177,
+  "closed_this_month": 141,
   "today_milestone": [
     {
       "milestone": "Milestone C",
@@ -247,10 +247,10 @@
       "milestone": "Milestone F",
       "disc": "T",
       "discipline": "Telecom (T)",
-      "count": 6
+      "count": 8
     }
   ],
-  "today_milestone_total": 14,
+  "today_milestone_total": 16,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -326,13 +326,13 @@
       "label": "Milestone F",
       "raw": "PS5 - Milestone F",
       "total": 601,
-      "closed": 565,
-      "remaining": 36,
-      "pct": 94.0,
+      "closed": 567,
+      "remaining": 34,
+      "pct": 94.3,
       "status": {
-        "Closed": 565,
+        "Closed": 567,
         "Submitted": 0,
-        "To be completed": 35,
+        "To be completed": 33,
         "Other": 1
       }
     },
@@ -1144,9 +1144,9 @@
       "sid": "PS5-08-03",
       "name": "PS5-08-03 - Telephone",
       "total": 18,
-      "closed": 14,
-      "open": 4,
-      "pct": 77.8,
+      "closed": 15,
+      "open": 3,
+      "pct": 83.3,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
@@ -1156,7 +1156,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 14
+        "T": 15
       }
     },
     {
@@ -1372,10 +1372,10 @@
       "sid": "PS5-08-61",
       "name": "PS5-08-61 - Meteocean",
       "total": 10,
-      "closed": 0,
-      "open": 10,
-      "pct": 0.0,
-      "status": "OPEN",
+      "closed": 1,
+      "open": 9,
+      "pct": 10.0,
+      "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
         "I": 0,
@@ -1384,7 +1384,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 0
+        "T": 1
       }
     },
     {
@@ -14620,7 +14620,7 @@
     "T-00621-3032": "Closed",
     "T-00621-3033": "Closed",
     "T-00621-3034": "Closed",
-    "T-00621-3035": "Open",
+    "T-00621-3035": "Closed",
     "T-00621-3036": "Closed",
     "T-00621-3037": "Closed",
     "T-00621-3038": "Closed",
@@ -14736,7 +14736,7 @@
     "T-00621-3148": "Closed",
     "T-00621-3149": "Closed",
     "T-00621-3150": "Open",
-    "T-00621-3151": "Open",
+    "T-00621-3151": "Closed",
     "T-00621-3152": "Open",
     "T-00621-3153": "Open",
     "T-00621-3154": "Open",
@@ -15601,6 +15601,24 @@
     "T-00284-0309": "Closed"
   },
   "recent_closed": [
+    {
+      "tag": "PS5-08-61BT-0001-CC01",
+      "task": "T-00621-3151",
+      "system": "PS5-08-61 - Meteocean",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/4/2026 12:39:02 "
+    },
+    {
+      "tag": "PS5-08-03TP-0102-CJ02",
+      "task": "T-00621-3035",
+      "system": "PS5-08-03 - Telephone",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/4/2026 12:35:56 "
+    },
     {
       "tag": "PS5-08-03TP-0101-CJ01",
       "task": "T-00621-3032",
@@ -16662,24 +16680,6 @@
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
       "approved": "12/1/2026 8:22:12 P"
-    },
-    {
-      "tag": "PS5-03-RDOS-1501-CJ01",
-      "task": "T-00069-4495",
-      "system": "PS5-03-15 - FZ-15 - Power Generation Building - Generator Room 1",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/1/2026 8:20:12 P"
-    },
-    {
-      "tag": "PS5-03-RDOS-1406-CJ01",
-      "task": "T-00069-4492",
-      "system": "PS5-03-14 - FZ-14 - Power Generation Building - Switchgear Room",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/1/2026 8:18:57 P"
     }
   ]
 }
