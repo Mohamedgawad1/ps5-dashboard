@@ -107718,3 +107718,30 @@ Call log:
 [2026-12-05 15:19:02]  >> platform publish OK (1 file(s) updated, closed=8667)
 [2026-12-05 15:19:02] PAGES PUSH rc=0
 [2026-12-05 15:19:02] cycle OK closed=8667 open=1712 updated=2026-12-05 15:18:39
+[2026-12-05 15:21:02] reused the sync's always-open browser (port 9222)
+[2026-12-05 15:21:02] LOGGED IN
+[2026-12-05 15:22:57] pulled off=0 n=4000 accum=4000
+[2026-12-05 15:25:06] pulled off=4000 n=4000 accum=8000
+[2026-12-05 15:25:06] call err off=8000: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+[2026-12-05 15:25:06] pull retry 2/3 - reloading Switchboard
+[2026-12-05 15:25:19] LOGGED IN
+[2026-12-05 15:27:21] pulled off=0 n=4000 accum=4000
+[2026-12-05 15:30:04] pulled off=4000 n=4000 accum=8000
+[2026-12-05 15:33:01] pulled off=8000 n=4000 accum=12000
+[2026-12-05 15:34:07] pulled off=12000 n=2101 accum=14101
+[2026-12-05 15:34:07] task index refreshed (6361 asset tags)
+[2026-12-05 15:34:08] updated dashboard_data.json itr_summary.live
+[2026-12-05 15:34:09]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-05 15:34:09]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-05 15:34 (closed=8667) rc=0 [main 1d9a0547] ITR live update 2026-12-05 15:34 (closed=8667)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-05 15:34:16]  >> git push OK
+[2026-12-05 15:35:20]  .. itr_live_state.json publish hiccup (IncompleteRead(579530 bytes read, 58333 more expected)) - retrying
+[2026-12-05 15:35:34]  >> published itr_live_state.json (462258 bytes)
+[2026-12-05 15:35:38]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-05 15:35:38]  >> platform publish OK (1 file(s) updated, closed=8667)
+[2026-12-05 15:35:38] PAGES PUSH rc=0
+[2026-12-05 15:35:38] cycle OK closed=8667 open=1712 updated=2026-12-05 15:34:08
+[2026-12-05 15:37:38] reused the sync's always-open browser (port 9222)
+[2026-12-05 15:37:38] LOGGED IN
+[2026-12-05 15:39:12] pulled off=0 n=4000 accum=4000
+[2026-12-05 15:40:54] pulled off=4000 n=4000 accum=8000
