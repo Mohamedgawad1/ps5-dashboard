@@ -16640,3 +16640,25 @@
 2026-12-05 07:24:13 cloud_auto_update started (interval 300s)
 2026-12-05 07:24:15 [trigger] state changed -> rebuilding downloads+pages
 2026-12-05 07:24:15 >> cloud->DPR
+2026-12-05 07:45:49    [sync] target : PS-5 COMPLETIONS DPR SUMMARY -03-dec-2026meeting.xlsx
+2026-12-05 07:45:49    [map] RFC PROGRESS columns verified: Priority=2, RFC BHMPS=3, RFC EIT=4, Baseline=5, Recovery=8, SIGNED=9, Milestone=10
+2026-12-05 07:45:49    [guard] ok - 273 rows intact, 333 cell(s) written in mapped columns
+2026-12-05 07:45:49    sync 2026-12-05 07:45:38 -> PS-5 COMPLETIONS DPR SUMMARY -03-dec-2026meeting.xlsx
+2026-12-05 07:45:49    written=333 notes=0 colors=1
+2026-12-05 07:45:49    derived(auto in Excel, not written): RFC PROGRESS:BALANCE (PS5-05-01)
+2026-12-05 07:45:49 >> local->DPR
+2026-12-05 07:52:53    [summery-sync] latest = PS-5 COMPLETIONS DPR SUMMARY -04-dec-2026.xlsx  (edits: 91212 cells / 0 notes)
+2026-12-05 07:52:53      [summery-sync] OK -> 65332 cells, 0 notes written, 15794 skipped (no matching column)
+2026-12-05 07:52:53 >> explorer rebuild
+2026-12-05 07:56:09      OV itr   : ovTasks_TestsPlanned_1369.xlsx -> 14094+9661 rows, 16527 updates
+2026-12-05 07:56:09      Punch rows: 5326 | ITR rows: 23755 | RFC: 273 | Miles: 292
+2026-12-05 07:56:09      Subsystems: 295 | max punch/sub: 197 | max itr/sub: 1153
+2026-12-05 07:56:09      Carry-over: 0 notes, 0 colored rows, 24538 pinned cells
+2026-12-05 07:56:09    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 SUBSYSTEM EXPLORER.xlsx
+2026-12-05 07:56:09    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\subsystem_explorer.html
+2026-12-05 07:56:09 >> dashboard xlsm
+2026-12-05 07:59:22    Source : C:\Users\mylap\Downloads\PS-5 COMPLETIONS DPR SUMMARY -04-dec-2026.xlsx
+2026-12-05 07:59:22      ITR rows 12 | Punch disc 10 | Miles 292 | Detail P 5326 | Detail I 23755 | RFC 273
+2026-12-05 07:59:22      Carry-over: dash 1 notes | detail 0 notes | 1 colored rows | 0 platform colors | 24549 pinned cells
+2026-12-05 07:59:22    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 DPR DASHBOARD.xlsm
+2026-12-05 07:59:22 >> platform full sync
