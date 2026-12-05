@@ -107855,3 +107855,27 @@ Call log:
 [2026-12-05 16:36:49] reused the sync's always-open browser (port 9222)
 [2026-12-05 16:36:49] LOGGED IN
 [2026-12-05 16:39:03] pulled off=0 n=4000 accum=4000
+[2026-12-05 16:41:45] pulled off=4000 n=4000 accum=8000
+[2026-12-05 16:44:11] pulled off=8000 n=4000 accum=12000
+[2026-12-05 16:45:54] pulled off=12000 n=2101 accum=14101
+[2026-12-05 16:45:54] task index refreshed (6361 asset tags)
+[2026-12-05 16:45:55] updated dashboard_data.json itr_summary.live
+[2026-12-05 16:45:57]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-05 16:45:57]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-05 16:45 (closed=8667) rc=0 [main b426747d] ITR live update 2026-12-05 16:45 (closed=8667)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-05 16:46:04]  >> git push OK
+[2026-12-05 16:46:29]  .. itr_live_state.json publish hiccup (IncompleteRead(581011 bytes read, 56852 more expected)) - retrying
+[2026-12-05 16:46:48]  >> published itr_live_state.json (462258 bytes)
+[2026-12-05 16:46:52]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-05 16:46:52]  >> platform publish OK (1 file(s) updated, closed=8667)
+[2026-12-05 16:46:52] PAGES PUSH rc=0
+[2026-12-05 16:46:52] cycle OK closed=8667 open=1712 updated=2026-12-05 16:45:55
+[2026-12-05 16:48:53] reused the sync's always-open browser (port 9222)
+[2026-12-05 16:48:53] LOGGED IN
+[2026-12-05 16:51:36] pulled off=0 n=4000 accum=4000
+[2026-12-05 16:54:06] pulled off=4000 n=4000 accum=8000
+[2026-12-05 16:54:06] call err off=8000: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+[2026-12-05 16:54:06] pull retry 2/3 - reloading Switchboard
+[2026-12-05 16:54:30] LOGGED IN
+[2026-12-05 16:56:33] pulled off=0 n=4000 accum=4000
+[2026-12-05 16:59:25] pulled off=4000 n=4000 accum=8000
