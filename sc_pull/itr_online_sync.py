@@ -616,25 +616,6 @@ def build_state(rows):
         c = daily_ts.get(label, {})
         daily.append({"label": label, "E": c.get("E", 0), "I": c.get("I", 0), "T": c.get("T", 0)})
         daily[-1]["Total"] = daily[-1]["E"] + daily[-1]["I"] + daily[-1]["T"]
-    # Don't report TODAY=0 just because the laptop's current day has no closures
-    # yet (or the clock advanced/changed): anchor "today" to the latest day that
-    # actually has closed tasks, within a small window. Counts stay task-level.
-    system_today = today_key
-    effective_today = system_today
-    if not daily_ts.get(system_today):
-        days_with_data = [d for d, c in daily_ts.items() if sum(c.values()) > 0]
-        if days_with_data:
-            latest_day = max(days_with_data)
-            try:
-                delta = (datetime.date.fromisoformat(system_today) -
-                         datetime.date.fromisoformat(latest_day)).days
-            except Exception:
-                delta = None
-            if delta is not None and 0 <= delta <= 2:
-                effective_today = latest_day
-    today_closed = sum(daily_ts.get(effective_today, {}).values())
-    today_source = "clock" if effective_today == system_today else "latest-data-day"
-    today_date = effective_today
     recent = recent_closed_rows(rows)
     closed_this_week, closed_this_month = 0, 0
     now_dt = datetime.datetime.now()
@@ -723,9 +704,7 @@ def build_state(rows):
         "eit_by_discipline": dict(by),
         "closed": sum(closed.values()),
         "open": sum(opened.values()),
-        "today_closed": today_closed,
-        "today_source": today_source,
-        "today_date": today_date,
+        "today_closed": today,
         "closed_by_discipline": dict(closed),
         "open_by_discipline": dict(opened),
         "daily": daily,
