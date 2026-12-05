@@ -16728,3 +16728,26 @@
 2026-12-05 09:34:25    written=333 notes=0 colors=1
 2026-12-05 09:34:25    derived(auto in Excel, not written): RFC PROGRESS:BALANCE (PS5-05-01)
 2026-12-05 09:34:25 >> local->DPR
+2026-12-05 09:44:33    [summery-sync] latest = PS-5 COMPLETIONS DPR SUMMARY -04-dec-2026.xlsx  (edits: 91279 cells / 0 notes)
+2026-12-05 09:44:33      [summery-sync] OK -> 65387 cells, 0 notes written, 15794 skipped (no matching column)
+2026-12-05 09:44:33 >> explorer rebuild
+2026-12-05 09:46:35      OV itr   : ovTasks_TestsPlanned_1369.xlsx -> 14094+9661 rows, 16551 updates
+2026-12-05 09:46:35      Punch rows: 5326 | ITR rows: 23755 | RFC: 273 | Miles: 292
+2026-12-05 09:46:35      Subsystems: 295 | max punch/sub: 197 | max itr/sub: 1153
+2026-12-05 09:46:35      Carry-over: 0 notes, 0 colored rows, 24549 pinned cells
+2026-12-05 09:46:35    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 SUBSYSTEM EXPLORER.xlsx
+2026-12-05 09:46:35    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\subsystem_explorer.html
+2026-12-05 09:46:35 >> dashboard xlsm
+2026-12-05 09:50:20    Source : C:\Users\mylap\Downloads\PS-5 COMPLETIONS DPR SUMMARY -04-dec-2026.xlsx
+2026-12-05 09:50:20      ITR rows 12 | Punch disc 10 | Miles 292 | Detail P 5326 | Detail I 23755 | RFC 273
+2026-12-05 09:50:20      Carry-over: dash 1 notes | detail 0 notes | 1 colored rows | 0 platform colors | 24549 pinned cells
+2026-12-05 09:50:20    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 DPR DASHBOARD.xlsm
+2026-12-05 09:50:20 >> platform full sync
+2026-12-05 09:59:08    >>> git commit / pull --rebase / push
+2026-12-05 09:59:08      committed the new build
+2026-12-05 09:59:08      rebased on origin/main
+2026-12-05 09:59:08      pushed to origin/main
+2026-12-05 09:59:08    
+2026-12-05 09:59:08    DONE - platform online + all downloads synced.
+2026-12-05 09:59:08 [mirror] PAGES -> _files
+2026-12-05 09:59:08 [done] build in 2195s
