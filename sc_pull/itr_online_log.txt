@@ -107336,3 +107336,42 @@ Call log:
 [2026-12-05 12:38:42]  >> platform publish OK (1 file(s) updated, closed=8667)
 [2026-12-05 12:38:42] PAGES PUSH rc=0
 [2026-12-05 12:38:42] cycle OK closed=8667 open=1705 updated=2026-12-05 12:37:49
+[2026-12-05 12:40:42] reused the sync's always-open browser (port 9222)
+[2026-12-05 12:40:42] LOGGED IN
+[2026-12-05 12:41:06] pulled off=0 n=4000 accum=4000
+[2026-12-05 12:41:31] pulled off=4000 n=4000 accum=8000
+[2026-12-05 12:42:10] pulled off=8000 n=4000 accum=12000
+[2026-12-05 12:42:18] pulled off=12000 n=2094 accum=14094
+[2026-12-05 12:42:19] task index refreshed (6354 asset tags)
+[2026-12-05 12:42:20] updated dashboard_data.json itr_summary.live
+[2026-12-05 12:42:21]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-05 12:42:21]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-05 12:42 (closed=8667) rc=0 [main 857ec484] ITR live update 2026-12-05 12:42 (closed=8667)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-05 12:42:27]  >> git push OK
+[2026-12-05 12:42:35]  >> published itr_live_state.json (462049 bytes)
+[2026-12-05 12:42:39]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-05 12:42:39]  >> platform publish OK (1 file(s) updated, closed=8667)
+[2026-12-05 12:42:39] PAGES PUSH rc=0
+[2026-12-05 12:42:39] cycle OK closed=8667 open=1705 updated=2026-12-05 12:42:20
+[2026-12-05 12:44:39] reused the sync's always-open browser (port 9222)
+[2026-12-05 12:44:39] LOGGED IN
+[2026-12-05 12:44:48] pulled off=0 n=4000 accum=4000
+[2026-12-05 12:45:18] pulled off=4000 n=4000 accum=8000
+[2026-12-05 12:45:29] pulled off=8000 n=4000 accum=12000
+[2026-12-05 12:54:47] call err off=12000: Page.evaluate: Target page, context or browser has been closed
+[2026-12-05 12:54:47] pull retry 2/3 - reloading Switchboard
+[2026-12-05 12:54:47] cycle got no complete data (fail 1/3)
+[2026-12-05 13:19:55] closed pull tab (will reopen) 0AC39F58 https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-05 13:19:59] closed frozen tab E9B8CB49 https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-05 13:19:59] pre-cycle cleanup: 2 wedged tab(s) closed
+[2026-12-05 13:20:12] opened the one pull tab (none was open)
+[2026-12-05 13:20:12] reused the sync's always-open browser (port 9222)
+[2026-12-05 13:20:12] LOGGED IN
+[2026-12-05 13:21:15] pulled off=0 n=4000 accum=4000
+[2026-12-05 13:22:16] pulled off=4000 n=4000 accum=8000
+[2026-12-05 13:22:43] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-05 13:22:47] closed pull tab (will reopen) 86D832F9 https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-05 13:22:47] pre-cycle cleanup: 1 wedged tab(s) closed
+[2026-12-05 13:22:55] opened the one pull tab (none was open)
+[2026-12-05 13:22:55] reused the sync's always-open browser (port 9222)
+[2026-12-05 13:22:56] LOGGED IN
