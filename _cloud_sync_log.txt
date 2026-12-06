@@ -16763,3 +16763,25 @@
 2026-12-06 07:36:42    [summery-sync] latest = PS-5 COMPLETIONS DPR SUMMARY -05-Dec-2026.xlsx  (edits: 91279 cells / 0 notes)
 2026-12-06 07:36:42      [summery-sync] OK -> 65387 cells, 0 notes written, 15794 skipped (no matching column)
 2026-12-06 07:36:42 >> explorer rebuild
+2026-12-06 07:40:35      OV itr   : ovTasks_TestsPlanned_1369.xlsx -> 14094+9661 rows, 16508 updates
+2026-12-06 07:40:35      Punch rows: 5341 | ITR rows: 23755 | RFC: 273 | Miles: 292
+2026-12-06 07:40:35      Subsystems: 295 | max punch/sub: 197 | max itr/sub: 1153
+2026-12-06 07:40:35      Carry-over: 0 notes, 0 colored rows, 24549 pinned cells
+2026-12-06 07:40:35    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 SUBSYSTEM EXPLORER.xlsx
+2026-12-06 07:40:35    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\subsystem_explorer.html
+2026-12-06 07:40:35 >> dashboard xlsm
+2026-12-06 07:45:22    Source : C:\Users\mylap\Downloads\PS-5 COMPLETIONS DPR SUMMARY -05-Dec-2026.xlsx
+2026-12-06 07:45:22      ITR rows 12 | Punch disc 10 | Miles 292 | Detail P 5341 | Detail I 23755 | RFC 273
+2026-12-06 07:45:22      Carry-over: dash 1 notes | detail 0 notes | 1 colored rows | 0 platform colors | 24549 pinned cells
+2026-12-06 07:45:22    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 DPR DASHBOARD.xlsm
+2026-12-06 07:45:22 >> platform full sync
+2026-12-06 07:54:25    >>> git commit / pull --rebase / push
+2026-12-06 07:54:25      committed the new build
+2026-12-06 07:54:25      rebased on origin/main
+2026-12-06 07:54:25      pushed to origin/main
+2026-12-06 07:54:25    
+2026-12-06 07:54:25    DONE - platform online + all downloads synced.
+2026-12-06 07:54:25 [mirror] PAGES -> _files
+2026-12-06 07:54:25 [done] build in 2100s
+2026-12-06 07:59:26 [trigger] state changed -> rebuilding downloads+pages
+2026-12-06 07:59:26 >> cloud->DPR
