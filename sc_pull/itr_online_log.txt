@@ -109925,3 +109925,24 @@ Call log:
 [2026-12-06 16:44:33] reused the sync's always-open browser (port 9222)
 [2026-12-06 16:44:33] LOGGED IN
 [2026-12-06 16:44:43] pulled off=0 n=4000 accum=4000
+[2026-12-06 16:44:52] pulled off=4000 n=4000 accum=8000
+[2026-12-06 16:45:12] pulled off=8000 n=4000 accum=12000
+[2026-12-06 16:45:34] pulled off=12000 n=2101 accum=14101
+[2026-12-06 16:45:34] task index refreshed (6361 asset tags)
+[2026-12-06 16:45:36] updated dashboard_data.json itr_summary.live
+[2026-12-06 16:45:37]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-06 16:45:37]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-06 16:45 (closed=8702) rc=0 [main fd3b019c] ITR live update 2026-12-06 16:45 (closed=8702)
+ 1 file changed, 42 insertions(+), 42 deletions(-)
+[2026-12-06 16:45:45]  >> pull --rebase (attempt 1)
+[2026-12-06 16:45:45]  !! rebase failed: error: cannot pull with rebase: You have unstaged changes. | error: Please commit or stash them.
+[2026-12-06 16:45:52]  >> published itr_live_state.json (462136 bytes)
+[2026-12-06 16:45:56]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-06 16:45:56]  >> platform publish OK (1 file(s) updated, closed=8702)
+[2026-12-06 16:45:56] PAGES PUSH rc=0
+[2026-12-06 16:45:56] cycle OK closed=8702 open=1677 updated=2026-12-06 16:45:35
+[2026-12-06 16:47:57] reused the sync's always-open browser (port 9222)
+[2026-12-06 16:47:57] LOGGED IN
+[2026-12-06 16:48:07] pulled off=0 n=4000 accum=4000
+[2026-12-06 16:48:42] pulled off=4000 n=4000 accum=8000
+[2026-12-06 16:48:54] call err off=8000: Page.evaluate: Connection closed while reading from the driver
+[2026-12-06 16:48:54] pull retry 2/3 - reloading Switchboard
