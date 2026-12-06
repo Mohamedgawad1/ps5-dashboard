@@ -107943,3 +107943,31 @@ Call log:
 [2026-12-05 17:20:16]  !! publish itr_live_state.json failed: IncompleteRead(587805 bytes read, 50058 more expected)
 [2026-12-05 17:20:16] PAGES PUSH rc=1
 [2026-12-05 17:20:16] cycle OK closed=8667 open=1712 updated=2026-12-05 17:18:14
+[2026-12-05 17:22:17] reused the sync's always-open browser (port 9222)
+[2026-12-05 17:22:17] LOGGED IN
+[2026-12-05 17:22:42] pulled off=0 n=4000 accum=4000
+[2026-12-05 17:23:15] pulled off=4000 n=4000 accum=8000
+[2026-12-05 17:23:53] pulled off=8000 n=4000 accum=12000
+[2026-12-05 17:24:03] pulled off=12000 n=2101 accum=14101
+[2026-12-05 17:24:03] task index refreshed (6361 asset tags)
+[2026-12-05 17:24:04] updated dashboard_data.json itr_summary.live
+[2026-12-05 17:24:06]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-05 17:24:07]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-05 17:24 (closed=8667) rc=0 [main 843434d2] ITR live update 2026-12-05 17:24 (closed=8667)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-05 17:24:13]  >> git push OK
+[2026-12-05 17:24:42]  .. itr_live_state.json publish hiccup (IncompleteRead(582109 bytes read, 55754 more expected)) - retrying
+[2026-12-05 17:25:24]  .. itr_live_state.json publish hiccup (IncompleteRead(581997 bytes read, 55866 more expected)) - retrying
+[2026-12-05 17:25:42]  >> published itr_live_state.json (462258 bytes)
+[2026-12-05 17:25:45]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-05 17:25:45]  >> platform publish OK (1 file(s) updated, closed=8667)
+[2026-12-05 17:25:45] PAGES PUSH rc=0
+[2026-12-05 17:25:45] cycle OK closed=8667 open=1712 updated=2026-12-05 17:24:04
+[2026-12-05 17:27:46] reused the sync's always-open browser (port 9222)
+[2026-12-05 17:27:46] LOGGED IN
+[2026-12-06 07:19:47] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-06 07:19:48] no browser on 9222 - skipping this cycle (open SmartCloud and it resumes)
+[2026-12-06 07:19:48] no pull tab this cycle - retrying in 120s
+[2026-12-06 07:20:48] no browser on 9222 - skipping this cycle (open SmartCloud and it resumes)
+[2026-12-06 07:20:48] no pull tab this cycle - retrying in 120s
+[2026-12-06 07:21:53] opened the one pull tab (none was open)
+[2026-12-06 07:21:53] reused the sync's always-open browser (port 9222)
