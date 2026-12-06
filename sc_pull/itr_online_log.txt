@@ -109946,3 +109946,78 @@ Call log:
 [2026-12-06 16:48:42] pulled off=4000 n=4000 accum=8000
 [2026-12-06 16:48:54] call err off=8000: Page.evaluate: Connection closed while reading from the driver
 [2026-12-06 16:48:54] pull retry 2/3 - reloading Switchboard
+[2026-12-06 17:02:56] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-06 17:03:08] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-06 17:03:13] closed frozen tab D8F216A4 https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-06 17:03:13] pre-cycle cleanup: 1 wedged tab(s) closed
+[2026-12-06 17:03:33] reuse failed: BrowserType.connect_over_cdp: Timeout 20000ms exceeded.
+Call log:
+  -  -> deep frozen-tab check
+[2026-12-06 17:03:37] closed frozen tab 8859E921 https://wly04-sc.intergraphsmartcloud.com/ISC/tools/vTasks_TestsPlanne
+[2026-12-06 17:03:37] reused the sync's always-open browser (port 9222)
+[2026-12-06 17:03:37] LOGGED IN
+[2026-12-06 17:04:25] pulled off=0 n=4000 accum=4000
+[2026-12-06 17:04:56] pulled off=4000 n=4000 accum=8000
+[2026-12-06 17:05:37] pulled off=8000 n=4000 accum=12000
+[2026-12-06 17:05:45] pulled off=12000 n=2101 accum=14101
+[2026-12-06 17:05:45] task index refreshed (6361 asset tags)
+[2026-12-06 17:05:45] milestone_map: 290 subsystems
+[2026-12-06 17:05:45] updated dashboard_data.json itr_summary.live
+[2026-12-06 17:05:47]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-06 17:05:47]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-06 17:05 (closed=8703) rc=0 [main 7bae2466] ITR live update 2026-12-06 17:05 (closed=8703)
+ 1 file changed, 24 insertions(+), 24 deletions(-)
+[2026-12-06 17:05:54]  >> git push OK
+[2026-12-06 17:06:30]  .. itr_live_state.json publish hiccup (IncompleteRead(378752 bytes read, 258945 more expected)) - retrying
+[2026-12-06 17:07:00]  .. itr_live_state.json publish hiccup (IncompleteRead(459870 bytes read, 177827 more expected)) - retrying
+[2026-12-06 17:07:41]  .. itr_live_state.json publish hiccup (IncompleteRead(453273 bytes read, 184424 more expected)) - retrying
+[2026-12-06 17:08:26]  !! publish itr_live_state.json failed: IncompleteRead(327459 bytes read, 310238 more expected)
+[2026-12-06 17:08:26] PAGES PUSH rc=1
+[2026-12-06 17:08:26] cycle OK closed=8703 open=1676 updated=2026-12-06 17:05:45
+[2026-12-06 17:10:26] reused the sync's always-open browser (port 9222)
+[2026-12-06 17:10:26] LOGGED IN
+[2026-12-06 17:10:43] pulled off=0 n=4000 accum=4000
+[2026-12-06 17:11:14] pulled off=4000 n=4000 accum=8000
+[2026-12-06 17:11:37] pulled off=8000 n=4000 accum=12000
+[2026-12-06 17:11:54] pulled off=12000 n=2101 accum=14101
+[2026-12-06 17:11:54] task index refreshed (6361 asset tags)
+[2026-12-06 17:11:54] updated dashboard_data.json itr_summary.live
+[2026-12-06 17:11:55]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-06 17:11:56]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-06 17:11 (closed=8703) rc=0 [main e451fbf7] ITR live update 2026-12-06 17:11 (closed=8703)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-06 17:12:04]  >> git push OK
+[2026-12-06 17:12:20]  >> published itr_live_state.json (462154 bytes)
+[2026-12-06 17:12:25]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-06 17:12:25]  >> platform publish OK (1 file(s) updated, closed=8703)
+[2026-12-06 17:12:25] PAGES PUSH rc=0
+[2026-12-06 17:12:25] cycle OK closed=8703 open=1676 updated=2026-12-06 17:11:54
+[2026-12-06 17:14:25] reused the sync's always-open browser (port 9222)
+[2026-12-06 17:14:25] LOGGED IN
+[2026-12-06 17:15:27] pulled off=0 n=4000 accum=4000
+[2026-12-06 17:16:03] pulled off=4000 n=4000 accum=8000
+[2026-12-06 17:16:19] pulled off=8000 n=4000 accum=12000
+[2026-12-06 17:16:23] pulled off=12000 n=2101 accum=14101
+[2026-12-06 17:16:23] task index refreshed (6361 asset tags)
+[2026-12-06 17:16:24] updated dashboard_data.json itr_summary.live
+[2026-12-06 17:16:25]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-06 17:16:25]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-06 17:16 (closed=8703) rc=0 [main 4384e933] ITR live update 2026-12-06 17:16 (closed=8703)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-06 17:16:32]  >> git push OK
+[2026-12-06 17:16:59]  .. itr_live_state.json publish hiccup (IncompleteRead(326253 bytes read, 311470 more expected)) - retrying
+[2026-12-06 17:17:08]  >> published itr_live_state.json (462154 bytes)
+[2026-12-06 17:17:12]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-06 17:17:12]  >> platform publish OK (1 file(s) updated, closed=8703)
+[2026-12-06 17:17:12] PAGES PUSH rc=0
+[2026-12-06 17:17:12] cycle OK closed=8703 open=1676 updated=2026-12-06 17:16:24
+[2026-12-06 17:19:13] reused the sync's always-open browser (port 9222)
+[2026-12-06 17:19:13] LOGGED IN
+[2026-12-06 17:19:24] pulled off=0 n=4000 accum=4000
+[2026-12-06 17:19:35] pulled off=4000 n=4000 accum=8000
+[2026-12-06 17:19:43] pulled off=8000 n=4000 accum=12000
+[2026-12-06 17:19:48] pulled off=12000 n=2101 accum=14101
+[2026-12-06 17:19:48] task index refreshed (6361 asset tags)
+[2026-12-06 17:19:48] updated dashboard_data.json itr_summary.live
+[2026-12-06 17:19:49]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-06 17:19:49]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-06 17:19 (closed=8703) rc=0 [main 4a188951] ITR live update 2026-12-06 17:19 (closed=8703)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-06 17:19:55]  >> git push OK
+[2026-12-06 17:20:14]  >> published itr_live_state.json (462154 bytes)
