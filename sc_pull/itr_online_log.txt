@@ -107971,3 +107971,37 @@ Call log:
 [2026-12-06 07:20:48] no pull tab this cycle - retrying in 120s
 [2026-12-06 07:21:53] opened the one pull tab (none was open)
 [2026-12-06 07:21:53] reused the sync's always-open browser (port 9222)
+[2026-12-06 07:22:43] session expired -> auto-login
+[2026-12-06 07:22:49] ssologin click: ok
+[2026-12-06 07:22:59] sso handoff -> verify password page
+[2026-12-06 07:23:02] verify submit: submitted
+[2026-12-06 07:24:50] auto-login attempt 1 still not logged in
+[2026-12-06 07:24:54] ssologin click: ok
+[2026-12-06 07:25:04] sso handoff -> verify password page
+[2026-12-06 07:25:07] verify submit: submitted
+[2026-12-06 07:26:58] auto-login attempt 2 still not logged in
+[2026-12-06 07:27:02] ssologin click: ok
+[2026-12-06 07:27:12] sso handoff -> verify password page
+[2026-12-06 07:27:14] verify submit: submitted
+[2026-12-06 07:29:01] auto-login attempt 3 still not logged in
+[2026-12-06 07:36:49] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-06 07:37:08] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-06 07:37:14] opened the one pull tab (none was open)
+[2026-12-06 07:37:14] reused the sync's always-open browser (port 9222)
+[2026-12-06 07:38:04] session expired -> auto-login
+[2026-12-06 07:38:09] ssologin click: no-btn
+[2026-12-06 07:38:19] sso handoff -> verify password page
+[2026-12-06 07:38:22] verify submit: submitted
+[2026-12-06 07:39:04] LOGGED IN
+[2026-12-06 07:39:24] pulled off=0 n=4000 accum=4000
+[2026-12-06 07:39:35] pulled off=4000 n=4000 accum=8000
+[2026-12-06 07:39:49] pulled off=8000 n=4000 accum=12000
+[2026-12-06 07:39:54] pulled off=12000 n=2101 accum=14101
+[2026-12-06 07:39:55] task index refreshed (6361 asset tags)
+[2026-12-06 07:39:55] milestone_map: 290 subsystems
+[2026-12-06 07:39:56] updated dashboard_data.json itr_summary.live
+[2026-12-06 07:39:58]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-06 07:39:59]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-06 07:39 (closed=8671) rc=0 [main d68951aa] ITR live update 2026-12-06 07:39 (closed=8671)
+ 1 file changed, 66 insertions(+), 91 deletions(-)
+[2026-12-06 07:40:09]  >> git push OK
+[2026-12-06 07:40:15]  >> published itr_live_state.json (461663 bytes)
