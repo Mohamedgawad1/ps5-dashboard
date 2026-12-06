@@ -109784,3 +109784,31 @@ Call log:
 [2026-12-06 14:38:39]  >> platform publish OK (1 file(s) updated, closed=8694)
 [2026-12-06 14:38:39] PAGES PUSH rc=0
 [2026-12-06 14:38:39] cycle OK closed=8694 open=1685 updated=2026-12-06 14:38:11
+[2026-12-06 14:40:39] reused the sync's always-open browser (port 9222)
+[2026-12-06 14:40:39] LOGGED IN
+[2026-12-06 14:40:51] pulled off=0 n=4000 accum=4000
+[2026-12-06 14:40:59] pulled off=4000 n=4000 accum=8000
+[2026-12-06 14:41:08] pulled off=8000 n=4000 accum=12000
+[2026-12-06 14:41:14] pulled off=12000 n=2101 accum=14101
+[2026-12-06 14:41:14] task index refreshed (6361 asset tags)
+[2026-12-06 14:41:14] updated dashboard_data.json itr_summary.live
+[2026-12-06 14:41:15]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-06 14:41:15]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-06 14:41 (closed=8694) rc=0 [main 0595c101] ITR live update 2026-12-06 14:41 (closed=8694)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-06 14:41:21]  >> git push OK
+[2026-12-06 14:41:31]  >> published itr_live_state.json (461967 bytes)
+[2026-12-06 14:41:35]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-06 14:41:35]  >> platform publish OK (1 file(s) updated, closed=8694)
+[2026-12-06 14:41:35] PAGES PUSH rc=0
+[2026-12-06 14:41:35] cycle OK closed=8694 open=1685 updated=2026-12-06 14:41:14
+[2026-12-06 14:43:35] reused the sync's always-open browser (port 9222)
+[2026-12-06 14:43:35] LOGGED IN
+[2026-12-06 14:58:35] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-06 14:58:47] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-06 14:58:51] closed pull tab (will reopen) 27D6D65B https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-06 14:58:51] pre-cycle cleanup: 1 wedged tab(s) closed
+[2026-12-06 14:58:58] opened the one pull tab (none was open)
+[2026-12-06 14:58:58] reused the sync's always-open browser (port 9222)
+[2026-12-06 14:58:58] LOGGED IN
+[2026-12-06 14:59:29] pulled off=0 n=4000 accum=4000
+[2026-12-06 15:00:15] pulled off=4000 n=4000 accum=8000
