@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-06 10:40:04",
+  "updated": "2026-12-06 11:01:44",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,17 +9,17 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8684,
-  "open": 1695,
-  "today_closed": 13,
+  "closed": 8692,
+  "open": 1687,
+  "today_closed": 21,
   "closed_by_discipline": {
     "I": 4052,
-    "E": 4204,
+    "E": 4212,
     "T": 428
   },
   "open_by_discipline": {
     "I": 559,
-    "E": 479,
+    "E": 471,
     "T": 657
   },
   "daily": [
@@ -228,14 +228,14 @@
     },
     {
       "label": "2026-12-06",
-      "E": 4,
+      "E": 12,
       "I": 9,
       "T": 0,
-      "Total": 13
+      "Total": 21
     }
   ],
-  "closed_this_week": 238,
-  "closed_this_month": 202,
+  "closed_this_week": 246,
+  "closed_this_month": 210,
   "today_milestone": [
     {
       "milestone": "Milestone D",
@@ -254,9 +254,15 @@
       "disc": "E",
       "discipline": "Electrical (E)",
       "count": 4
+    },
+    {
+      "milestone": "Milestone H",
+      "disc": "E",
+      "discipline": "Electrical (E)",
+      "count": 8
     }
   ],
-  "today_milestone_total": 13,
+  "today_milestone_total": 21,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -360,13 +366,13 @@
       "label": "Milestone H",
       "raw": "PS5 - Milestone H",
       "total": 3264,
-      "closed": 3115,
-      "remaining": 149,
-      "pct": 95.4,
+      "closed": 3123,
+      "remaining": 141,
+      "pct": 95.7,
       "status": {
-        "Closed": 3115,
+        "Closed": 3123,
         "Submitted": 0,
-        "To be completed": 138,
+        "To be completed": 130,
         "Other": 11
       }
     },
@@ -4323,17 +4329,17 @@
       "sid": "PS5-71-07",
       "name": "PS5-71-07 - Crude Fuel Separation Module (UCP)",
       "total": 112,
-      "closed": 104,
-      "open": 8,
-      "pct": 92.9,
-      "status": "IN PROGRESS",
+      "closed": 112,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
         "E": 64,
         "I": 44,
         "T": 4
       },
       "closed_by_discipline": {
-        "E": 56,
+        "E": 64,
         "I": 44,
         "T": 4
       }
@@ -15445,10 +15451,10 @@
     "T-00023-11252": "Closed",
     "T-00023-11253": "Closed",
     "T-00023-11254": "Closed",
-    "T-00023-11255": "Open",
-    "T-00023-11256": "Open",
-    "T-00023-11257": "Open",
-    "T-00023-11258": "Open",
+    "T-00023-11255": "Closed",
+    "T-00023-11256": "Closed",
+    "T-00023-11257": "Closed",
+    "T-00023-11258": "Closed",
     "T-00023-11259": "Closed",
     "T-00023-11260": "Closed",
     "T-00023-11261": "Closed",
@@ -15457,10 +15463,10 @@
     "T-00023-11264": "Closed",
     "T-00023-11265": "Closed",
     "T-00023-11266": "Closed",
-    "T-00023-11267": "Open",
-    "T-00023-11268": "Open",
-    "T-00023-11269": "Open",
-    "T-00023-11270": "Open",
+    "T-00023-11267": "Closed",
+    "T-00023-11268": "Closed",
+    "T-00023-11269": "Closed",
+    "T-00023-11270": "Closed",
     "T-00023-11271": "Closed",
     "T-00023-11272": "Closed",
     "T-00023-11273": "Closed",
@@ -15614,6 +15620,78 @@
     "T-00618-0371": "Open"
   },
   "recent_closed": [
+    {
+      "tag": "PS5-71-BE-0001B-CL09",
+      "task": "T-00023-11270",
+      "system": "PS5-71-07 - Crude Fuel Separation Module (UCP)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/6/2026 7:56:49 A"
+    },
+    {
+      "tag": "PS5-71-BE-0001B-CL08",
+      "task": "T-00023-11269",
+      "system": "PS5-71-07 - Crude Fuel Separation Module (UCP)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/6/2026 7:55:58 A"
+    },
+    {
+      "tag": "PS5-71-BE-0001B-CL07",
+      "task": "T-00023-11268",
+      "system": "PS5-71-07 - Crude Fuel Separation Module (UCP)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/6/2026 7:54:40 A"
+    },
+    {
+      "tag": "PS5-71-BE-0001B-CL06",
+      "task": "T-00023-11267",
+      "system": "PS5-71-07 - Crude Fuel Separation Module (UCP)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/6/2026 7:53:46 A"
+    },
+    {
+      "tag": "PS5-71-BE-0001A-CL09",
+      "task": "T-00023-11258",
+      "system": "PS5-71-07 - Crude Fuel Separation Module (UCP)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/6/2026 7:52:58 A"
+    },
+    {
+      "tag": "PS5-71-BE-0001A-CL08",
+      "task": "T-00023-11257",
+      "system": "PS5-71-07 - Crude Fuel Separation Module (UCP)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/6/2026 7:52:01 A"
+    },
+    {
+      "tag": "PS5-71-BE-0001A-CL07",
+      "task": "T-00023-11256",
+      "system": "PS5-71-07 - Crude Fuel Separation Module (UCP)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/6/2026 7:51:09 A"
+    },
+    {
+      "tag": "PS5-71-BE-0001A-CL06",
+      "task": "T-00023-11255",
+      "system": "PS5-71-07 - Crude Fuel Separation Module (UCP)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/6/2026 7:50:09 A"
+    },
     {
       "tag": "PS5-60-PIT-8114G-CC01",
       "task": "T-00069-13008",
@@ -16621,78 +16699,6 @@
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
       "approved": "12/3/2026 2:04:50 P"
-    },
-    {
-      "tag": "PS5-09-FD-0031-CU01",
-      "task": "T-00254-11708",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/3/2026 2:03:50 P"
-    },
-    {
-      "tag": "PS5-09-TIT-8404-CU01",
-      "task": "T-00254-11772",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/3/2026 2:02:27 P"
-    },
-    {
-      "tag": "",
-      "task": "T-00240-1359",
-      "system": "PS5-62-01 - Lighting Control Panel - PS5-62-IE-0001",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/3/2026 4:53:34 A"
-    },
-    {
-      "tag": "",
-      "task": "T-00240-1370",
-      "system": "PS5-62-02 - Lighting Control Panel - PS5-62-IE-0002",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/3/2026 4:51:09 A"
-    },
-    {
-      "tag": "",
-      "task": "T-00031-1370",
-      "system": "PS5-62-02 - Lighting Control Panel - PS5-62-IE-0002",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/3/2026 4:48:06 A"
-    },
-    {
-      "tag": "",
-      "task": "T-00031-1359",
-      "system": "PS5-62-01 - Lighting Control Panel - PS5-62-IE-0001",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/3/2026 4:47:09 A"
-    },
-    {
-      "tag": "PS5-08-05IN-0005-CA01",
-      "task": "T-00624-0773",
-      "system": "PS5-08-85b - Access Control, POB & e-Mustering (Not required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 6:13:12 P"
-    },
-    {
-      "tag": "PS5-03-RDOS-2102-CJ01",
-      "task": "T-00069-4507",
-      "system": "PS5-03-21 - FZ-21 - Power Generation Building - Air Handling Unit",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 5:56:11 P"
     }
   ]
 }
