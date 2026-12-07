@@ -111642,3 +111642,53 @@ Call log:
 [2026-12-07 14:17:48] pulled off=0 n=4000 accum=4000
 [2026-12-07 14:19:16] pulled off=4000 n=4000 accum=8000
 [2026-12-07 14:20:55] pulled off=8000 n=4000 accum=12000
+[2026-12-07 14:21:49] pulled off=12000 n=2101 accum=14101
+[2026-12-07 14:21:49] task index refreshed (6361 asset tags)
+[2026-12-07 14:21:49] updated dashboard_data.json itr_summary.live
+[2026-12-07 14:21:50]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-07 14:21:50]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-07 14:21 (closed=8731) rc=0 [main cf5be768] ITR live update 2026-12-07 14:21 (closed=8731)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-07 14:21:56]  >> pull --rebase (attempt 1)
+[2026-12-07 14:21:56]  !! rebase failed: error: cannot pull with rebase: You have unstaged changes. | error: Please commit or stash them.
+[2026-12-07 14:22:10]  >> published itr_live_state.json (461712 bytes)
+[2026-12-07 14:22:14]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-07 14:22:14]  >> platform publish OK (1 file(s) updated, closed=8731)
+[2026-12-07 14:22:14] PAGES PUSH rc=0
+[2026-12-07 14:22:14] cycle OK closed=8731 open=1648 updated=2026-12-07 14:21:49
+[2026-12-07 14:24:15] reused the sync's always-open browser (port 9222)
+[2026-12-07 14:24:15] LOGGED IN
+[2026-12-07 14:26:03] pulled off=0 n=4000 accum=4000
+[2026-12-07 14:27:51] pulled off=4000 n=4000 accum=8000
+[2026-12-07 14:29:44] pulled off=8000 n=4000 accum=12000
+[2026-12-07 14:30:29] pulled off=12000 n=2101 accum=14101
+[2026-12-07 14:30:30] task index refreshed (6361 asset tags)
+[2026-12-07 14:30:30] updated dashboard_data.json itr_summary.live
+[2026-12-07 14:30:31]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-07 14:30:31]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-07 14:30 (closed=8731) rc=0 [main ef2cc4ed] ITR live update 2026-12-07 14:30 (closed=8731)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-07 14:30:38]  >> git push OK
+[2026-12-07 14:30:52]  >> published itr_live_state.json (461712 bytes)
+[2026-12-07 14:30:58]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-07 14:30:58]  >> platform publish OK (1 file(s) updated, closed=8731)
+[2026-12-07 14:30:58] PAGES PUSH rc=0
+[2026-12-07 14:30:58] cycle OK closed=8731 open=1648 updated=2026-12-07 14:30:30
+[2026-12-07 14:33:02] closed frozen tab 58F887C3 https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-07 14:33:02] pre-cycle cleanup: 1 wedged tab(s) closed
+[2026-12-07 14:33:02] reused the sync's always-open browser (port 9222)
+[2026-12-07 14:33:02] LOGGED IN
+[2026-12-07 14:34:44] pulled off=0 n=4000 accum=4000
+[2026-12-07 14:36:28] pulled off=4000 n=4000 accum=8000
+[2026-12-07 14:38:16] pulled off=8000 n=4000 accum=12000
+[2026-12-07 14:39:12] pulled off=12000 n=2101 accum=14101
+[2026-12-07 14:39:12] task index refreshed (6361 asset tags)
+[2026-12-07 14:39:13] updated dashboard_data.json itr_summary.live
+[2026-12-07 14:39:14]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-07 14:39:14]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-07 14:39 (closed=8731) rc=0 [main a3d7770b] ITR live update 2026-12-07 14:39 (closed=8731)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-07 14:39:20]  >> git push OK
+[2026-12-07 14:39:52]  .. itr_live_state.json publish hiccup (IncompleteRead(582109 bytes read, 55002 more expected)) - retrying
+[2026-12-07 14:40:24]  >> published itr_live_state.json (461712 bytes)
+[2026-12-07 14:40:30]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-07 14:40:30]  >> platform publish OK (1 file(s) updated, closed=8731)
+[2026-12-07 14:40:30] PAGES PUSH rc=0
+[2026-12-07 14:40:30] cycle OK closed=8731 open=1648 updated=2026-12-07 14:39:13
