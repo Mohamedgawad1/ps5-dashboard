@@ -111863,3 +111863,33 @@ Call log:
 [2026-12-07 16:14:57] verify submit: submitted
 [2026-12-07 16:16:37] LOGGED IN
 [2026-12-07 16:19:03] pulled off=0 n=4000 accum=4000
+[2026-12-07 16:21:02] pulled off=4000 n=4000 accum=8000
+[2026-12-07 16:23:06] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-07 16:23:10] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-07 16:23:31] opened the one pull tab (none was open)
+[2026-12-07 16:23:31] reused the sync's always-open browser (port 9222)
+[2026-12-07 16:23:31] LOGGED IN
+[2026-12-07 16:25:49] pulled off=0 n=4000 accum=4000
+[2026-12-07 16:28:03] pulled off=4000 n=4000 accum=8000
+[2026-12-07 16:30:05] pulled off=8000 n=4000 accum=12000
+[2026-12-07 16:30:05] call err off=12000: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+[2026-12-07 16:30:05] pull retry 2/3 - reloading Switchboard
+[2026-12-07 16:30:23] LOGGED IN
+[2026-12-07 16:32:49] pulled off=0 n=4000 accum=4000
+[2026-12-07 16:35:43] pulled off=4000 n=4000 accum=8000
+[2026-12-07 16:38:10] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-07 16:38:13] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-07 16:38:17] closed pull tab (will reopen) 5987D70A https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-07 16:38:17] pre-cycle cleanup: 1 wedged tab(s) closed
+[2026-12-07 16:38:37] opened the one pull tab (none was open)
+[2026-12-07 16:38:37] reused the sync's always-open browser (port 9222)
+[2026-12-07 16:38:37] LOGGED IN
+[2026-12-07 16:40:11] pulled off=0 n=4000 accum=4000
+[2026-12-07 16:41:57] pulled off=4000 n=4000 accum=8000
+[2026-12-07 16:43:40] pulled off=8000 n=4000 accum=12000
+[2026-12-07 16:44:20] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-07 16:44:24] closed pull tab (will reopen) 3A1DA1DB https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-07 16:44:24] pre-cycle cleanup: 1 wedged tab(s) closed
+[2026-12-07 16:44:47] opened the one pull tab (none was open)
+[2026-12-07 16:44:47] reused the sync's always-open browser (port 9222)
+[2026-12-07 16:44:47] LOGGED IN
