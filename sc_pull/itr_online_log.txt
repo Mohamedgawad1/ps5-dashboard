@@ -111834,3 +111834,32 @@ Call log:
 [2026-12-07 15:58:26] reused the sync's always-open browser (port 9222)
 [2026-12-07 15:58:26] LOGGED IN
 [2026-12-07 15:59:59] pulled off=0 n=4000 accum=4000
+[2026-12-07 16:01:38] pulled off=4000 n=4000 accum=8000
+[2026-12-07 16:03:22] pulled off=8000 n=4000 accum=12000
+[2026-12-07 16:04:05] pulled off=12000 n=2101 accum=14101
+[2026-12-07 16:04:05] task index refreshed (6361 asset tags)
+[2026-12-07 16:04:06] updated dashboard_data.json itr_summary.live
+[2026-12-07 16:04:07]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-07 16:04:08]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-07 16:04 (closed=8731) rc=0 [main be666fa6] ITR live update 2026-12-07 16:04 (closed=8731)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-07 16:04:14]  >> git push OK
+[2026-12-07 16:04:43]  .. itr_live_state.json publish hiccup (<urlopen error [WinError 10054] An existing connection was forcibly closed by th) - retrying
+[2026-12-07 16:05:14]  .. itr_live_state.json publish hiccup (IncompleteRead(581231 bytes read, 55880 more expected)) - retrying
+[2026-12-07 16:06:00]  >> published itr_live_state.json (461712 bytes)
+[2026-12-07 16:06:06]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-07 16:06:06]  >> platform publish OK (1 file(s) updated, closed=8731)
+[2026-12-07 16:06:06] PAGES PUSH rc=0
+[2026-12-07 16:06:06] cycle OK closed=8731 open=1648 updated=2026-12-07 16:04:06
+[2026-12-07 16:08:07] reused the sync's always-open browser (port 9222)
+[2026-12-07 16:08:07] LOGGED IN
+[2026-12-07 16:09:40] pulled off=0 n=4000 accum=4000
+[2026-12-07 16:11:22] pulled off=4000 n=4000 accum=8000
+[2026-12-07 16:12:54] pulled off=8000 n=4000 accum=12000
+[2026-12-07 16:13:02] call err off=12000: Page.evaluate: Execution context was destroyed, most likely because of a navigation.
+[2026-12-07 16:13:02] pull retry 2/3 - reloading Switchboard
+[2026-12-07 16:14:23] session expired -> auto-login
+[2026-12-07 16:14:44] ssologin click: ok
+[2026-12-07 16:14:55] sso handoff -> verify password page
+[2026-12-07 16:14:57] verify submit: submitted
+[2026-12-07 16:16:37] LOGGED IN
+[2026-12-07 16:19:03] pulled off=0 n=4000 accum=4000
