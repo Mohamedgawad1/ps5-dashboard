@@ -111614,3 +111614,31 @@ Call log:
 [2026-12-07 13:58:04] pull retry 2/3 - reloading Switchboard
 [2026-12-07 13:58:08] LOGGED IN
 [2026-12-07 14:02:54] pulled off=0 n=4000 accum=4000
+[2026-12-07 14:05:54] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-07 14:06:04] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-07 14:06:08] closed frozen tab 106E99E1 https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-07 14:06:08] pre-cycle cleanup: 1 wedged tab(s) closed
+[2026-12-07 14:06:26] opened the one pull tab (none was open)
+[2026-12-07 14:06:26] reused the sync's always-open browser (port 9222)
+[2026-12-07 14:06:26] LOGGED IN
+[2026-12-07 14:08:56] pulled off=0 n=4000 accum=4000
+[2026-12-07 14:10:57] pulled off=4000 n=4000 accum=8000
+[2026-12-07 14:12:54] pulled off=8000 n=4000 accum=12000
+[2026-12-07 14:13:56] pulled off=12000 n=2101 accum=14101
+[2026-12-07 14:13:56] task index refreshed (6361 asset tags)
+[2026-12-07 14:13:56] milestone_map: 290 subsystems
+[2026-12-07 14:13:56] updated dashboard_data.json itr_summary.live
+[2026-12-07 14:13:57]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-07 14:13:57]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-07 14:13 (closed=8731) rc=0 [main ddada69d] ITR live update 2026-12-07 14:13 (closed=8731)
+ 1 file changed, 44 insertions(+), 44 deletions(-)
+[2026-12-07 14:14:03]  >> git push OK
+[2026-12-07 14:14:12]  >> published itr_live_state.json (461712 bytes)
+[2026-12-07 14:14:15]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-07 14:14:15]  >> platform publish OK (1 file(s) updated, closed=8731)
+[2026-12-07 14:14:15] PAGES PUSH rc=0
+[2026-12-07 14:14:15] cycle OK closed=8731 open=1648 updated=2026-12-07 14:13:56
+[2026-12-07 14:16:15] reused the sync's always-open browser (port 9222)
+[2026-12-07 14:16:15] LOGGED IN
+[2026-12-07 14:17:48] pulled off=0 n=4000 accum=4000
+[2026-12-07 14:19:16] pulled off=4000 n=4000 accum=8000
+[2026-12-07 14:20:55] pulled off=8000 n=4000 accum=12000
