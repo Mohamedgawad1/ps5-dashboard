@@ -111485,3 +111485,90 @@ Call log:
 [2026-12-07 13:19:34]  >> platform publish OK (1 file(s) updated, closed=8714)
 [2026-12-07 13:19:34] PAGES PUSH rc=0
 [2026-12-07 13:19:34] cycle OK closed=8714 open=1665 updated=2026-12-07 13:19:04
+[2026-12-07 13:21:34] reused the sync's always-open browser (port 9222)
+[2026-12-07 13:21:34] LOGGED IN
+[2026-12-07 13:22:04] pulled off=0 n=4000 accum=4000
+[2026-12-07 13:22:18] pulled off=4000 n=4000 accum=8000
+[2026-12-07 13:22:36] pulled off=8000 n=4000 accum=12000
+[2026-12-07 13:22:41] pulled off=12000 n=2101 accum=14101
+[2026-12-07 13:22:41] task index refreshed (6361 asset tags)
+[2026-12-07 13:22:42] updated dashboard_data.json itr_summary.live
+[2026-12-07 13:22:43]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-07 13:22:43]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-07 13:22 (closed=8714) rc=0 [main 32be04dd] ITR live update 2026-12-07 13:22 (closed=8714)
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+[2026-12-07 13:22:49]  >> git push OK
+[2026-12-07 13:23:03]  .. itr_live_state.json publish hiccup (IncompleteRead(581876 bytes read, 55251 more expected)) - retrying
+[2026-12-07 13:23:32]  .. itr_live_state.json publish hiccup (IncompleteRead(582158 bytes read, 54969 more expected)) - retrying
+[2026-12-07 13:23:47]  >> published itr_live_state.json (461724 bytes)
+[2026-12-07 13:23:52]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-07 13:23:52]  >> platform publish OK (1 file(s) updated, closed=8714)
+[2026-12-07 13:23:52] PAGES PUSH rc=0
+[2026-12-07 13:23:52] cycle OK closed=8714 open=1665 updated=2026-12-07 13:22:42
+[2026-12-07 13:25:54] reused the sync's always-open browser (port 9222)
+[2026-12-07 13:25:54] LOGGED IN
+[2026-12-07 13:26:16] pulled off=0 n=4000 accum=4000
+[2026-12-07 13:26:29] pulled off=4000 n=4000 accum=8000
+[2026-12-07 13:26:41] pulled off=8000 n=4000 accum=12000
+[2026-12-07 13:26:47] pulled off=12000 n=2101 accum=14101
+[2026-12-07 13:26:47] task index refreshed (6361 asset tags)
+[2026-12-07 13:26:48] updated dashboard_data.json itr_summary.live
+[2026-12-07 13:26:49]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-07 13:26:49]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-07 13:26 (closed=8715) rc=0 [main 62033688] ITR live update 2026-12-07 13:26 (closed=8715)
+ 1 file changed, 38 insertions(+), 32 deletions(-)
+[2026-12-07 13:26:56]  >> git push OK
+[2026-12-07 13:27:05]  >> published itr_live_state.json (461868 bytes)
+[2026-12-07 13:27:08]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-07 13:27:08]  >> platform publish OK (1 file(s) updated, closed=8715)
+[2026-12-07 13:27:08] PAGES PUSH rc=0
+[2026-12-07 13:27:08] cycle OK closed=8715 open=1664 updated=2026-12-07 13:26:47
+[2026-12-07 13:29:08] reused the sync's always-open browser (port 9222)
+[2026-12-07 13:29:08] LOGGED IN
+[2026-12-07 13:29:19] pulled off=0 n=4000 accum=4000
+[2026-12-07 13:29:31] pulled off=4000 n=4000 accum=8000
+[2026-12-07 13:29:51] pulled off=8000 n=4000 accum=12000
+[2026-12-07 13:30:01] pulled off=12000 n=2101 accum=14101
+[2026-12-07 13:30:02] task index refreshed (6361 asset tags)
+[2026-12-07 13:30:03] updated dashboard_data.json itr_summary.live
+[2026-12-07 13:30:05]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-07 13:30:05]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-07 13:30 (closed=8716) rc=0 [main 897a8e02] ITR live update 2026-12-07 13:30 (closed=8716)
+ 1 file changed, 32 insertions(+), 32 deletions(-)
+[2026-12-07 13:30:14]  >> git push OK
+[2026-12-07 13:30:25]  >> published itr_live_state.json (461866 bytes)
+[2026-12-07 13:30:29]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-07 13:30:29]  >> platform publish OK (1 file(s) updated, closed=8716)
+[2026-12-07 13:30:29] PAGES PUSH rc=0
+[2026-12-07 13:30:29] cycle OK closed=8716 open=1663 updated=2026-12-07 13:30:03
+[2026-12-07 13:32:32] reused the sync's always-open browser (port 9222)
+[2026-12-07 13:32:32] LOGGED IN
+[2026-12-07 13:32:45] pulled off=0 n=4000 accum=4000
+[2026-12-07 13:32:54] pulled off=4000 n=4000 accum=8000
+[2026-12-07 13:33:10] pulled off=8000 n=4000 accum=12000
+[2026-12-07 13:33:18] pulled off=12000 n=2101 accum=14101
+[2026-12-07 13:33:20] task index refreshed (6361 asset tags)
+[2026-12-07 13:33:21] updated dashboard_data.json itr_summary.live
+[2026-12-07 13:33:25]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-07 13:33:26]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-07 13:33 (closed=8716) rc=0 [main 8ce88617] ITR live update 2026-12-07 13:33 (closed=8716)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-07 13:33:31]  >> git push OK
+[2026-12-07 13:33:40]  >> published itr_live_state.json (461866 bytes)
+[2026-12-07 13:33:44]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-07 13:33:44]  >> platform publish OK (1 file(s) updated, closed=8716)
+[2026-12-07 13:33:44] PAGES PUSH rc=0
+[2026-12-07 13:33:44] cycle OK closed=8716 open=1663 updated=2026-12-07 13:33:20
+[2026-12-07 13:35:47] reused the sync's always-open browser (port 9222)
+[2026-12-07 13:35:47] LOGGED IN
+[2026-12-07 13:36:53] pulled off=0 n=4000 accum=4000
+[2026-12-07 13:37:56] pulled off=4000 n=4000 accum=8000
+[2026-12-07 13:38:56] pulled off=8000 n=4000 accum=12000
+[2026-12-07 13:39:26] pulled off=12000 n=2101 accum=14101
+[2026-12-07 13:39:26] task index refreshed (6361 asset tags)
+[2026-12-07 13:39:27] updated dashboard_data.json itr_summary.live
+[2026-12-07 13:39:27]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-07 13:39:28]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-07 13:39 (closed=8721) rc=0 [main 3ffd8104] ITR live update 2026-12-07 13:39 (closed=8721)
+ 1 file changed, 64 insertions(+), 64 deletions(-)
+[2026-12-07 13:39:34]  >> git push OK
+[2026-12-07 13:39:43]  >> published itr_live_state.json (461872 bytes)
+[2026-12-07 13:39:49]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-07 13:39:49]  >> platform publish OK (1 file(s) updated, closed=8721)
+[2026-12-07 13:39:49] PAGES PUSH rc=0
+[2026-12-07 13:39:49] cycle OK closed=8721 open=1658 updated=2026-12-07 13:39:26
