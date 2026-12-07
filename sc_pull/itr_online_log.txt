@@ -110817,3 +110817,18 @@ Call log:
 [2026-12-07 09:37:30] ssologin click: no-btn
 [2026-12-07 09:38:10] post-login goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
 [2026-12-07 09:39:10] auto-login attempt 3 still not logged in
+[2026-12-07 09:48:12] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-07 09:48:28] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-07 09:48:29] opened the one pull tab (none was open)
+[2026-12-07 09:48:29] reused the sync's always-open browser (port 9222)
+[2026-12-07 09:48:29] goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-07 09:49:15] session expired -> auto-login
+[2026-12-07 09:49:18] ssologin click: no-btn
+[2026-12-07 09:49:58] post-login goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-07 09:50:59] auto-login attempt 1 still not logged in
+[2026-12-07 09:51:02] ssologin click: no-btn
+[2026-12-07 09:51:42] post-login goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-07 09:52:42] auto-login attempt 2 still not logged in
+[2026-12-07 09:52:45] ssologin click: no-btn
+[2026-12-07 09:53:25] post-login goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-07 09:54:26] auto-login attempt 3 still not logged in
