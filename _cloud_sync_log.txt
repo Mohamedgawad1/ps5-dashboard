@@ -16908,3 +16908,20 @@
 2026-12-07 08:08:16 [done] build in 3303s
 2026-12-07 08:13:16 [trigger] state changed -> rebuilding downloads+pages
 2026-12-07 08:13:16 >> cloud->DPR
+2026-12-07 08:25:11    [sync] target : PS-5 COMPLETIONS DPR SUMMARY -05-Dec-2026.xlsx
+2026-12-07 08:25:11    [map] RFC PROGRESS columns verified: Priority=2, RFC BHMPS=3, RFC EIT=4, Baseline=5, Recovery=8, SIGNED=9, Milestone=10
+2026-12-07 08:25:11    [guard] ok - 273 rows intact, 333 cell(s) written in mapped columns
+2026-12-07 08:25:11    sync 2026-12-07 08:24:59 -> PS-5 COMPLETIONS DPR SUMMARY -05-Dec-2026.xlsx
+2026-12-07 08:25:11    written=333 notes=0 colors=1
+2026-12-07 08:25:11    derived(auto in Excel, not written): RFC PROGRESS:BALANCE (PS5-05-01)
+2026-12-07 08:25:11 >> local->DPR
+2026-12-07 08:35:41    [summery-sync] latest = PS-5 COMPLETIONS DPR SUMMARY -05-Dec-2026.xlsx  (edits: 91409 cells / 0 notes)
+2026-12-07 08:35:41      [summery-sync] OK -> 65460 cells, 0 notes written, 15797 skipped (no matching column)
+2026-12-07 08:35:41 >> explorer rebuild
+2026-12-07 08:37:39      OV itr   : ovTasks_TestsPlanned_1369.xlsx -> 14094+9675 rows, 16603 updates
+2026-12-07 08:37:39      Punch rows: 5341 | ITR rows: 23769 | RFC: 273 | Miles: 292
+2026-12-07 08:37:39      Subsystems: 295 | max punch/sub: 197 | max itr/sub: 1153
+2026-12-07 08:37:39      Carry-over: 0 notes, 0 colored rows, 24551 pinned cells
+2026-12-07 08:37:39    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 SUBSYSTEM EXPLORER.xlsx
+2026-12-07 08:37:39    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\subsystem_explorer.html
+2026-12-07 08:37:39 >> dashboard xlsm
