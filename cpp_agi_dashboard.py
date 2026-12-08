@@ -4309,7 +4309,7 @@ document.getElementById('universalSearch').addEventListener('input', e=>{
     var pdDaily = (typeof ITR !== 'undefined' && ITR.daily) ? ITR.daily : [];
     var pdRows = '';
     var pdTotal=0, pdE=0, pdI=0, pdT=0;
-    pdDaily.forEach(function(r){
+    pdDaily.slice().reverse().forEach(function(r){
       var tot = r.Total||0, e=r.E||0, i=r.I||0, t=r.T||0;
       pdTotal += tot; pdE += e; pdI += i; pdT += t;
       pdRows += '<tr><td>' + esc(r.label||'') + '</td><td><b>' + tot + '</b></td><td>' + e + '</td><td>' + i + '</td><td>' + t + '</td></tr>';
