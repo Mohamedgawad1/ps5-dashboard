@@ -113425,3 +113425,31 @@ Call log:
 [2026-12-08 11:30:27] reuse failed: BrowserType.connect_over_cdp: Connection closed while reading from the -> deep frozen-tab check
 [2026-12-08 11:30:27] no frozen tab found -> will retry next cycle, no new window
 [2026-12-08 11:30:29] LOOP ERR: BrowserType.connect_over_cdp: Connection closed while reading from the driver (fail 1/3)
+[2026-12-08 11:46:30] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-08 11:46:41] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-08 11:46:41] reused the sync's always-open browser (port 9222)
+[2026-12-08 11:46:41] LOGGED IN
+[2026-12-08 11:46:51] pulled off=0 n=4000 accum=4000
+[2026-12-08 11:47:07] pulled off=4000 n=4000 accum=8000
+[2026-12-08 11:47:18] pulled off=8000 n=4000 accum=12000
+[2026-12-08 11:47:24] pulled off=12000 n=2101 accum=14101
+[2026-12-08 11:47:25] task index refreshed (6361 asset tags)
+[2026-12-08 11:47:25] milestone_map: 290 subsystems
+[2026-12-08 11:47:25] updated dashboard_data.json itr_summary.live
+[2026-12-08 11:47:27]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-08 11:47:27]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-08 11:47 (closed=8754) rc=0 [main 31e291f1] ITR live update 2026-12-08 11:47 (closed=8754)
+ 1 file changed, 47 insertions(+), 41 deletions(-)
+[2026-12-08 11:47:35]  >> git push OK
+[2026-12-08 11:47:53]  .. itr_live_state.json publish hiccup (IncompleteRead(581289 bytes read, 55934 more expected)) - retrying
+[2026-12-08 11:48:19]  .. itr_live_state.json publish hiccup (IncompleteRead(583528 bytes read, 53695 more expected)) - retrying
+[2026-12-08 11:48:31]  >> published itr_live_state.json (461860 bytes)
+[2026-12-08 11:48:35]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-08 11:48:35]  >> platform publish OK (1 file(s) updated, closed=8754)
+[2026-12-08 11:48:35] PAGES PUSH rc=0
+[2026-12-08 11:48:35] cycle OK closed=8754 open=1625 updated=2026-12-08 11:47:25
+[2026-12-08 11:50:36] reused the sync's always-open browser (port 9222)
+[2026-12-08 11:50:36] LOGGED IN
+[2026-12-08 11:50:53] pulled off=0 n=4000 accum=4000
+[2026-12-08 11:51:12] pulled off=4000 n=4000 accum=8000
+[2026-12-08 11:51:54] call err off=8000: Page.evaluate: Connection closed while reading from the driver
+[2026-12-08 11:51:54] pull retry 2/3 - reloading Switchboard
