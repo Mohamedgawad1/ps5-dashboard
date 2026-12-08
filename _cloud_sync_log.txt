@@ -17041,3 +17041,13 @@
 2026-12-08 08:43:08 [done] build in 4072s
 2026-12-08 08:48:08 [trigger] state changed -> rebuilding downloads+pages
 2026-12-08 08:48:09 >> cloud->DPR
+2026-12-08 09:05:46    [sync] target : PS-5 COMPLETIONS DPR SUMMARY -05-Dec-2026.xlsx
+2026-12-08 09:05:46    [map] RFC PROGRESS columns verified: Priority=2, RFC BHMPS=3, RFC EIT=4, Baseline=5, Recovery=8, SIGNED=9, Milestone=10
+2026-12-08 09:05:46    [guard] ok - 273 rows intact, 333 cell(s) written in mapped columns
+2026-12-08 09:05:46    sync 2026-12-08 09:05:35 -> PS-5 COMPLETIONS DPR SUMMARY -05-Dec-2026.xlsx
+2026-12-08 09:05:46    written=333 notes=0 colors=1
+2026-12-08 09:05:46    derived(auto in Excel, not written): RFC PROGRESS:BALANCE (PS5-05-01)
+2026-12-08 09:05:46 >> local->DPR
+2026-12-08 09:17:38    [summery-sync] latest = PS-5 COMPLETIONS DPR SUMMARY -05-Dec-2026.xlsx  (edits: 91940 cells / 0 notes)
+2026-12-08 09:17:38      [summery-sync] OK -> 65546 cells, 0 notes written, 15797 skipped (no matching column)
+2026-12-08 09:17:38 >> explorer rebuild
