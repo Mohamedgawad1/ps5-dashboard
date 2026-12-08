@@ -398,11 +398,11 @@ def build_itr_data(excel_path, today_override=None):
     eit_mask = (closed['disc'].isin(['E','I','T'])) & (closed['Responsible Company (Summary)'] == RESPONSIBLE_COMPANY)
     closed['date'] = closed['Closing Date'].dt.strftime('%Y-%m-%d')
     daily = pivot_disc(closed[eit_mask], 'date')
-    daily = sorted(daily, key=lambda r: r['label'])[-30:]
+    daily = sorted(daily, key=lambda r: r['label'])[-90:]   # last 90 days
     daily_total = int(eit_mask.sum())
 
-    # ---- Fill in all dates in last 30 days even with 0 ----
-    all_dates = pd.date_range(end=now.date(), periods=30).strftime('%Y-%m-%d').tolist()
+    # ---- Fill in all dates in last 90 days even with 0 ----
+    all_dates = pd.date_range(end=now.date(), periods=90).strftime('%Y-%m-%d').tolist()
     if daily:
         found = {r['label']: r for r in daily}
         daily = [found.get(d, {'label': d, 'E': 0, 'I': 0, 'T': 0, 'Total': 0}) for d in all_dates]
