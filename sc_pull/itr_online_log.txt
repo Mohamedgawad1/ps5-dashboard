@@ -113453,3 +113453,82 @@ Call log:
 [2026-12-08 11:51:12] pulled off=4000 n=4000 accum=8000
 [2026-12-08 11:51:54] call err off=8000: Page.evaluate: Connection closed while reading from the driver
 [2026-12-08 11:51:54] pull retry 2/3 - reloading Switchboard
+[2026-12-08 12:05:35] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-08 12:05:44] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-08 12:05:52] opened the one pull tab (none was open)
+[2026-12-08 12:05:52] reused the sync's always-open browser (port 9222)
+[2026-12-08 12:05:52] LOGGED IN
+[2026-12-08 12:06:08] pulled off=0 n=4000 accum=4000
+[2026-12-08 12:06:17] pulled off=4000 n=4000 accum=8000
+[2026-12-08 12:06:25] pulled off=8000 n=4000 accum=12000
+[2026-12-08 12:06:30] pulled off=12000 n=2101 accum=14101
+[2026-12-08 12:06:30] task index refreshed (6361 asset tags)
+[2026-12-08 12:06:30] milestone_map: 290 subsystems
+[2026-12-08 12:06:30] updated dashboard_data.json itr_summary.live
+[2026-12-08 12:06:31]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-08 12:06:32]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-08 12:06 (closed=8765) rc=0 [main cd1869ce] ITR live update 2026-12-08 12:06 (closed=8765)
+ 1 file changed, 153 insertions(+), 153 deletions(-)
+[2026-12-08 12:06:37]  >> git push OK
+[2026-12-08 12:06:59]  >> published itr_live_state.json (461734 bytes)
+[2026-12-08 12:07:03]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-08 12:07:03]  >> platform publish OK (1 file(s) updated, closed=8765)
+[2026-12-08 12:07:03] PAGES PUSH rc=0
+[2026-12-08 12:07:03] cycle OK closed=8765 open=1614 updated=2026-12-08 12:06:30
+[2026-12-08 12:09:03] reused the sync's always-open browser (port 9222)
+[2026-12-08 12:09:03] LOGGED IN
+[2026-12-08 12:09:11] pulled off=0 n=4000 accum=4000
+[2026-12-08 12:09:19] pulled off=4000 n=4000 accum=8000
+[2026-12-08 12:09:26] pulled off=8000 n=4000 accum=12000
+[2026-12-08 12:09:30] pulled off=12000 n=2101 accum=14101
+[2026-12-08 12:09:30] task index refreshed (6361 asset tags)
+[2026-12-08 12:09:31] updated dashboard_data.json itr_summary.live
+[2026-12-08 12:09:31]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-08 12:09:32]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-08 12:09 (closed=8765) rc=0 [main 3c8bbb4d] ITR live update 2026-12-08 12:09 (closed=8765)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-08 12:09:37]  >> git push OK
+[2026-12-08 12:09:46]  >> published itr_live_state.json (461734 bytes)
+[2026-12-08 12:09:52]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-08 12:09:52]  >> platform publish OK (1 file(s) updated, closed=8765)
+[2026-12-08 12:09:52] PAGES PUSH rc=0
+[2026-12-08 12:09:52] cycle OK closed=8765 open=1614 updated=2026-12-08 12:09:31
+[2026-12-08 12:11:52] reused the sync's always-open browser (port 9222)
+[2026-12-08 12:11:52] LOGGED IN
+[2026-12-08 12:12:00] pulled off=0 n=4000 accum=4000
+[2026-12-08 12:12:08] pulled off=4000 n=4000 accum=8000
+[2026-12-08 12:12:16] pulled off=8000 n=4000 accum=12000
+[2026-12-08 12:12:21] pulled off=12000 n=2101 accum=14101
+[2026-12-08 12:12:21] task index refreshed (6361 asset tags)
+[2026-12-08 12:12:21] updated dashboard_data.json itr_summary.live
+[2026-12-08 12:12:22]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-08 12:12:23]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-08 12:12 (closed=8765) rc=0 [main c0971f4e] ITR live update 2026-12-08 12:12 (closed=8765)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-08 12:12:29]  >> git push OK
+[2026-12-08 12:12:46]  .. itr_live_state.json publish hiccup (IncompleteRead(586322 bytes read, 50821 more expected)) - retrying
+[2026-12-08 12:13:10]  .. itr_live_state.json publish hiccup (IncompleteRead(581232 bytes read, 55911 more expected)) - retrying
+[2026-12-08 12:13:38]  >> published itr_live_state.json (461734 bytes)
+[2026-12-08 12:13:43]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-08 12:13:43]  >> platform publish OK (1 file(s) updated, closed=8765)
+[2026-12-08 12:13:43] PAGES PUSH rc=0
+[2026-12-08 12:13:43] cycle OK closed=8765 open=1614 updated=2026-12-08 12:12:21
+[2026-12-08 12:15:44] reused the sync's always-open browser (port 9222)
+[2026-12-08 12:15:44] LOGGED IN
+[2026-12-08 12:15:59] pulled off=0 n=4000 accum=4000
+[2026-12-08 12:16:08] pulled off=4000 n=4000 accum=8000
+[2026-12-08 12:16:19] pulled off=8000 n=4000 accum=12000
+[2026-12-08 12:16:24] pulled off=12000 n=2101 accum=14101
+[2026-12-08 12:16:25] task index refreshed (6361 asset tags)
+[2026-12-08 12:16:25] updated dashboard_data.json itr_summary.live
+[2026-12-08 12:16:26]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-08 12:16:26]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-08 12:16 (closed=8765) rc=0 [main 850022d5] ITR live update 2026-12-08 12:16 (closed=8765)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-08 12:16:33]  >> git push OK
+[2026-12-08 12:16:47]  >> published itr_live_state.json (461734 bytes)
+[2026-12-08 12:16:51]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-08 12:16:51]  >> platform publish OK (1 file(s) updated, closed=8765)
+[2026-12-08 12:16:51] PAGES PUSH rc=0
+[2026-12-08 12:16:51] cycle OK closed=8765 open=1614 updated=2026-12-08 12:16:25
+[2026-12-08 12:18:51] reused the sync's always-open browser (port 9222)
+[2026-12-08 12:18:51] LOGGED IN
+[2026-12-08 12:19:16] pulled off=0 n=4000 accum=4000
+[2026-12-08 12:19:54] pulled off=4000 n=4000 accum=8000
+[2026-12-08 12:20:19] pulled off=8000 n=4000 accum=12000
