@@ -4306,25 +4306,37 @@ document.getElementById('universalSearch').addEventListener('input', e=>{
   }
   function buildRfiStatusPage(idx, rows){
     // === CONVERTED: per-day ITR Closed table replaces RFI Status content ===
-    var pdDaily = (typeof ITR !== 'undefined' && ITR.daily) ? ITR.daily : [];
-    var pdRows = '';
-    var pdTotal=0, pdE=0, pdI=0, pdT=0;
-    pdDaily.slice().reverse().forEach(function(r){
-      var tot = r.Total||0, e=r.E||0, i=r.I||0, t=r.T||0;
-      pdTotal += tot; pdE += e; pdI += i; pdT += t;
-      pdRows += '<tr><td>' + esc(r.label||'') + '</td><td><b>' + tot + '</b></td><td>' + e + '</td><td>' + i + '</td><td>' + t + '</td></tr>';
-    });
-    if(!pdDaily.length){ pdRows = '<tr><td colspan="5" style="text-align:center;color:var(--muted);padding:10px">No data</td></tr>'; }
-    var pdHtml =
-      '<div class="chart-card"><div class="section-title">📅 ITR Closed — Daily (Last ' + pdDaily.length + ' Days)</div>' +
-      '<div class="rfi-table-wrap"><table class="rfi-table"><thead><tr><th>Day</th><th>Total</th><th>E</th><th>I</th><th>T</th></tr></thead>' +
-      '<tbody>' + pdRows + '</tbody>' +
-      '<tfoot><tr class="rfi-total"><td>Sum</td><td><b>' + pdTotal + '</b></td><td>' + pdE + '</td><td>' + pdI + '</td><td>' + pdT + '</td></tr></tfoot></table></div></div>' +
-      '<style>' + RFI_PAGE_CSS + '</style>';
-    var pk = document.getElementById('pkpi-' + idx); if(pk) pk.innerHTML = '';
-    var pc = document.getElementById('pcharts-' + idx); if(pc) pc.innerHTML = '';
-    var cn = document.getElementById('count-' + idx); if(cn) cn.textContent = 'Per-day ITR Closed (replaces RFI Status)';
-    var w = document.getElementById('wrap-' + idx); if(w) w.innerHTML = pdHtml;
+    function renderPd(pdDaily){
+      var pdRows = '';
+      var pdTotal=0, pdE=0, pdI=0, pdT=0;
+      (pdDaily||[]).slice().reverse().forEach(function(r){
+        var tot = r.Total||0, e=r.E||0, i=r.I||0, t=r.T||0;
+        pdTotal += tot; pdE += e; pdI += i; pdT += t;
+        pdRows += '<tr><td>' + esc(r.label||'') + '</td><td><b>' + tot + '</b></td><td>' + e + '</td><td>' + i + '</td><td>' + t + '</td></tr>';
+      });
+      if(!(pdDaily||[]).length){ pdRows = '<tr><td colspan="5" style="text-align:center;color:var(--muted);padding:10px">No data</td></tr>'; }
+      var pdHtml =
+        '<div class="chart-card"><div class="section-title">📅 ITR Closed — Daily (Last ' + (pdDaily||[]).length + ' Days)</div>' +
+        '<div class="rfi-table-wrap"><table class="rfi-table"><thead><tr><th>Day</th><th>Total</th><th>E</th><th>I</th><th>T</th></tr></thead>' +
+        '<tbody>' + pdRows + '</tbody>' +
+        '<tfoot><tr class="rfi-total"><td>Sum</td><td><b>' + pdTotal + '</b></td><td>' + pdE + '</td><td>' + pdI + '</td><td>' + pdT + '</td></tr></tfoot></table></div></div>' +
+        '<style>' + RFI_PAGE_CSS + '</style>';
+      var pk = document.getElementById('pkpi-' + idx); if(pk) pk.innerHTML = '';
+      var pc = document.getElementById('pcharts-' + idx); if(pc) pc.innerHTML = '';
+      var cn = document.getElementById('count-' + idx); if(cn) cn.textContent = 'Per-day ITR Closed (replaces RFI Status)';
+      var w = document.getElementById('wrap-' + idx); if(w) w.innerHTML = pdHtml;
+    }
+    function mergeDaily(a, b){
+      var m = {}; (a||[]).forEach(function(r){ m[r.label] = r; }); (b||[]).forEach(function(r){ m[r.label] = r; });
+      return Object.keys(m).sort().map(function(k){ return m[k]; });
+    }
+    renderPd((typeof ITR !== 'undefined' && ITR.daily) ? ITR.daily : []);
+    try{
+      fetch('itr_live_state.json?v=' + Date.now(), {cache:'no-store'})
+        .then(function(r){ return r.json(); })
+        .then(function(u){ if(u && u.daily && u.daily.length){ renderPd(mergeDaily((typeof ITR!=='undefined'&&ITR.daily)||[], u.daily)); } })
+        .catch(function(){});
+    }catch(e){}
     return;
     pagesCache[idx] = pagesCache[idx] || {};
     var t = document.getElementById('tab-' + idx);
