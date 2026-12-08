@@ -114093,3 +114093,33 @@ Call log:
 [2026-12-08 15:39:23] cycle OK closed=8765 open=1614 updated=2026-12-08 15:38:12
 [2026-12-08 15:41:25] reused the sync's always-open browser (port 9222)
 [2026-12-08 15:41:25] LOGGED IN
+[2026-12-08 15:42:31] pulled off=0 n=4000 accum=4000
+[2026-12-08 15:44:03] pulled off=4000 n=4000 accum=8000
+[2026-12-08 15:45:53] pulled off=8000 n=4000 accum=12000
+[2026-12-08 15:46:51] pulled off=12000 n=2101 accum=14101
+[2026-12-08 15:46:51] task index refreshed (6361 asset tags)
+[2026-12-08 15:46:53] updated dashboard_data.json itr_summary.live
+[2026-12-08 15:46:55]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-08 15:46:56]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-08 15:46 (closed=8765) rc=0 [main 418deb8b] ITR live update 2026-12-08 15:46 (closed=8765)
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+[2026-12-08 15:47:07]  >> git push OK
+[2026-12-08 15:47:13]  >> published itr_live_state.json (461734 bytes)
+[2026-12-08 15:47:21]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-08 15:47:21]  >> platform publish OK (1 file(s) updated, closed=8765)
+[2026-12-08 15:47:21] PAGES PUSH rc=0
+[2026-12-08 15:47:21] cycle OK closed=8765 open=1614 updated=2026-12-08 15:46:52
+[2026-12-08 15:49:22] reused the sync's always-open browser (port 9222)
+[2026-12-08 15:49:23] LOGGED IN
+[2026-12-08 15:51:13] pulled off=0 n=4000 accum=4000
+[2026-12-08 15:53:04] pulled off=4000 n=4000 accum=8000
+[2026-12-08 15:55:04] pulled off=8000 n=4000 accum=12000
+[2026-12-08 16:18:35] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-08 16:18:40] closed pull tab (will reopen) 1B7FF104 https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-08 16:18:44] closed frozen tab BDDA706A https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-08 16:18:44] pre-cycle cleanup: 2 wedged tab(s) closed
+[2026-12-08 16:19:45] opened the one pull tab (none was open)
+[2026-12-08 16:19:45] reused the sync's always-open browser (port 9222)
+[2026-12-08 16:20:34] session expired -> auto-login
+[2026-12-08 16:21:09] ssologin click: no-btn
+[2026-12-08 16:21:56] LOGGED IN
+[2026-12-08 16:23:33] pulled off=0 n=4000 accum=4000
