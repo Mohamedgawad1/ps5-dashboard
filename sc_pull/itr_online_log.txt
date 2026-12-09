@@ -115883,3 +115883,56 @@ Call log:
 [2026-12-09 15:19:43] reused the sync's always-open browser (port 9222)
 [2026-12-09 15:19:43] LOGGED IN
 [2026-12-09 15:20:37] pulled off=0 n=4000 accum=4000
+[2026-12-09 15:21:28] pulled off=4000 n=4000 accum=8000
+[2026-12-09 15:22:32] pulled off=8000 n=4000 accum=12000
+[2026-12-09 15:23:05] pulled off=12000 n=2101 accum=14101
+[2026-12-09 15:23:05] task index refreshed (6361 asset tags)
+[2026-12-09 15:23:06] updated dashboard_data.json itr_summary.live
+[2026-12-09 15:23:07]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-09 15:23:07]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-09 15:23 (closed=8784) rc=0 [main a92a5668] ITR live update 2026-12-09 15:23 (closed=8784)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-09 15:23:14]  >> git push OK
+[2026-12-09 15:23:21]  >> published itr_live_state.json (461499 bytes)
+[2026-12-09 15:23:25]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-09 15:23:25]  >> platform publish OK (1 file(s) updated, closed=8784)
+[2026-12-09 15:23:25] PAGES PUSH rc=0
+[2026-12-09 15:23:25] cycle OK closed=8784 open=1595 updated=2026-12-09 15:23:05
+[2026-12-09 15:25:26] reused the sync's always-open browser (port 9222)
+[2026-12-09 15:25:26] LOGGED IN
+[2026-12-09 15:26:32] pulled off=0 n=4000 accum=4000
+[2026-12-09 15:27:38] pulled off=4000 n=4000 accum=8000
+[2026-12-09 15:28:35] pulled off=8000 n=4000 accum=12000
+[2026-12-09 15:29:05] pulled off=12000 n=2101 accum=14101
+[2026-12-09 15:29:05] task index refreshed (6361 asset tags)
+[2026-12-09 15:29:06] updated dashboard_data.json itr_summary.live
+[2026-12-09 15:29:07]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-09 15:29:07]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-09 15:29 (closed=8784) rc=0 [main 9440956c] ITR live update 2026-12-09 15:29 (closed=8784)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-09 15:29:14]  >> git push OK
+[2026-12-09 15:29:40]  .. itr_live_state.json publish hiccup (IncompleteRead(633502 bytes read, 3315 more expected)) - retrying
+[2026-12-09 15:29:53]  >> published itr_live_state.json (461499 bytes)
+[2026-12-09 15:29:58]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-09 15:29:58]  >> platform publish OK (1 file(s) updated, closed=8784)
+[2026-12-09 15:29:58] PAGES PUSH rc=0
+[2026-12-09 15:29:58] cycle OK closed=8784 open=1595 updated=2026-12-09 15:29:06
+[2026-12-09 15:31:58] reused the sync's always-open browser (port 9222)
+[2026-12-09 15:31:58] LOGGED IN
+[2026-12-09 15:32:57] pulled off=0 n=4000 accum=4000
+[2026-12-09 15:34:01] pulled off=4000 n=4000 accum=8000
+[2026-12-09 15:35:01] pulled off=8000 n=4000 accum=12000
+[2026-12-09 15:35:36] pulled off=12000 n=2101 accum=14101
+[2026-12-09 15:35:37] task index refreshed (6361 asset tags)
+[2026-12-09 15:35:38] updated dashboard_data.json itr_summary.live
+[2026-12-09 15:35:39]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-09 15:35:39]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-09 15:35 (closed=8784) rc=0 [main 54d9bd38] ITR live update 2026-12-09 15:35 (closed=8784)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-09 15:35:47]  >> git push OK
+[2026-12-09 15:36:11]  >> published itr_live_state.json (461499 bytes)
+[2026-12-09 15:36:14]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-09 15:36:14]  >> platform publish OK (1 file(s) updated, closed=8784)
+[2026-12-09 15:36:14] PAGES PUSH rc=0
+[2026-12-09 15:36:14] cycle OK closed=8784 open=1595 updated=2026-12-09 15:35:38
+[2026-12-09 15:38:15] reused the sync's always-open browser (port 9222)
+[2026-12-09 15:38:15] LOGGED IN
+[2026-12-09 15:39:20] pulled off=0 n=4000 accum=4000
+[2026-12-09 15:40:21] pulled off=4000 n=4000 accum=8000
