@@ -115688,3 +115688,55 @@ Call log:
 [2026-12-09 14:23:26]  >> platform publish OK (1 file(s) updated, closed=8784)
 [2026-12-09 14:23:26] PAGES PUSH rc=0
 [2026-12-09 14:23:26] cycle OK closed=8784 open=1595 updated=2026-12-09 14:22:58
+[2026-12-09 14:25:26] reused the sync's always-open browser (port 9222)
+[2026-12-09 14:25:26] LOGGED IN
+[2026-12-09 14:26:19] pulled off=0 n=4000 accum=4000
+[2026-12-09 14:27:13] pulled off=4000 n=4000 accum=8000
+[2026-12-09 14:28:00] pulled off=8000 n=4000 accum=12000
+[2026-12-09 14:28:18] pulled off=12000 n=2101 accum=14101
+[2026-12-09 14:28:18] task index refreshed (6361 asset tags)
+[2026-12-09 14:28:19] updated dashboard_data.json itr_summary.live
+[2026-12-09 14:28:20]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-09 14:28:20]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-09 14:28 (closed=8784) rc=0 [main 291e4585] ITR live update 2026-12-09 14:28 (closed=8784)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-09 14:28:26]  >> git push OK
+[2026-12-09 14:28:38]  >> published itr_live_state.json (461499 bytes)
+[2026-12-09 14:28:42]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-09 14:28:42]  >> platform publish OK (1 file(s) updated, closed=8784)
+[2026-12-09 14:28:42] PAGES PUSH rc=0
+[2026-12-09 14:28:42] cycle OK closed=8784 open=1595 updated=2026-12-09 14:28:19
+[2026-12-09 14:30:42] reused the sync's always-open browser (port 9222)
+[2026-12-09 14:30:42] LOGGED IN
+[2026-12-09 14:31:26] pulled off=0 n=4000 accum=4000
+[2026-12-09 14:32:15] pulled off=4000 n=4000 accum=8000
+[2026-12-09 14:33:03] pulled off=8000 n=4000 accum=12000
+[2026-12-09 14:33:25] pulled off=12000 n=2101 accum=14101
+[2026-12-09 14:33:25] task index refreshed (6361 asset tags)
+[2026-12-09 14:33:25] updated dashboard_data.json itr_summary.live
+[2026-12-09 14:33:26]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-09 14:33:27]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-09 14:33 (closed=8784) rc=0 [main 746afc28] ITR live update 2026-12-09 14:33 (closed=8784)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-09 14:33:36]  >> git push OK
+[2026-12-09 14:33:55]  >> published itr_live_state.json (461499 bytes)
+[2026-12-09 14:33:58]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-09 14:33:58]  >> platform publish OK (1 file(s) updated, closed=8784)
+[2026-12-09 14:33:58] PAGES PUSH rc=0
+[2026-12-09 14:33:58] cycle OK closed=8784 open=1595 updated=2026-12-09 14:33:25
+[2026-12-09 14:35:58] reused the sync's always-open browser (port 9222)
+[2026-12-09 14:35:58] LOGGED IN
+[2026-12-09 14:36:51] pulled off=0 n=4000 accum=4000
+[2026-12-09 14:37:43] pulled off=4000 n=4000 accum=8000
+[2026-12-09 14:38:32] pulled off=8000 n=4000 accum=12000
+[2026-12-09 14:39:04] pulled off=12000 n=2101 accum=14101
+[2026-12-09 14:39:04] task index refreshed (6361 asset tags)
+[2026-12-09 14:39:04] updated dashboard_data.json itr_summary.live
+[2026-12-09 14:39:06]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-09 14:39:06]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-09 14:39 (closed=8784) rc=0 [main c334229c] ITR live update 2026-12-09 14:39 (closed=8784)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-09 14:39:16]  >> git push OK
+[2026-12-09 14:39:38]  .. itr_live_state.json publish hiccup (IncompleteRead(581773 bytes read, 55044 more expected)) - retrying
+[2026-12-09 14:39:48]  >> published itr_live_state.json (461499 bytes)
+[2026-12-09 14:39:52]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-09 14:39:52]  >> platform publish OK (1 file(s) updated, closed=8784)
+[2026-12-09 14:39:52] PAGES PUSH rc=0
+[2026-12-09 14:39:52] cycle OK closed=8784 open=1595 updated=2026-12-09 14:39:04
