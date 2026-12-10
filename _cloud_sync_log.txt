@@ -17326,3 +17326,26 @@
 2026-12-10 10:33:22    written=333 notes=0 colors=1
 2026-12-10 10:33:22    derived(auto in Excel, not written): RFC PROGRESS:BALANCE (PS5-05-01)
 2026-12-10 10:33:22 >> local->DPR
+2026-12-10 10:45:36    [summery-sync] latest = PS-5 COMPLETIONS DPR SUMMARY -08-Dec-2026.xlsx  (edits: 92131 cells / 0 notes)
+2026-12-10 10:45:36      [summery-sync] OK -> 65678 cells, 0 notes written, 15797 skipped (no matching column)
+2026-12-10 10:45:36 >> explorer rebuild
+2026-12-10 10:47:23      OV itr   : ovTasks_TestsPlanned_1369.xlsx -> 14101+9672 rows, 16697 updates
+2026-12-10 10:47:23      Punch rows: 5354 | ITR rows: 23773 | RFC: 273 | Miles: 292
+2026-12-10 10:47:23      Subsystems: 295 | max punch/sub: 197 | max itr/sub: 1153
+2026-12-10 10:47:23      Carry-over: 0 notes, 0 colored rows, 24669 pinned cells
+2026-12-10 10:47:23    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 SUBSYSTEM EXPLORER.xlsx
+2026-12-10 10:47:23    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\subsystem_explorer.html
+2026-12-10 10:47:23 >> dashboard xlsm
+2026-12-10 10:50:04    Source : C:\Users\mylap\Downloads\PS-5 COMPLETIONS DPR SUMMARY -08-Dec-2026.xlsx
+2026-12-10 10:50:04      ITR rows 12 | Punch disc 10 | Miles 292 | Detail P 5354 | Detail I 23773 | RFC 273
+2026-12-10 10:50:04      Carry-over: dash 1 notes | detail 0 notes | 1 colored rows | 0 platform colors | 24669 pinned cells
+2026-12-10 10:50:04    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 DPR DASHBOARD.xlsm
+2026-12-10 10:50:04 >> platform full sync
+2026-12-10 10:59:24    >>> git commit / pull --rebase / push
+2026-12-10 10:59:24      committed the new build
+2026-12-10 10:59:24      rebased on origin/main
+2026-12-10 10:59:24      pushed to origin/main
+2026-12-10 10:59:24    
+2026-12-10 10:59:24    DONE - platform online + all downloads synced.
+2026-12-10 10:59:24 [mirror] PAGES -> _files
+2026-12-10 10:59:24 [done] build in 2678s
