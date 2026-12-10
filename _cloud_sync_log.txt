@@ -17349,3 +17349,10 @@
 2026-12-10 10:59:24    DONE - platform online + all downloads synced.
 2026-12-10 10:59:24 [mirror] PAGES -> _files
 2026-12-10 10:59:24 [done] build in 2678s
+2026-12-10 13:04:49 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-12-10 13:09:49 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-12-10 13:15:01 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-12-10 13:36:12 ==================================================
+2026-12-10 13:36:12 cloud_auto_update started (interval 300s)
+2026-12-10 13:36:14 [trigger] state changed -> rebuilding downloads+pages
+2026-12-10 13:36:14 >> cloud->DPR
