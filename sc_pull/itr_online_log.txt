@@ -117823,3 +117823,40 @@ Call log:
 [2026-12-10 16:18:08] pulled off=0 n=4000 accum=4000
 [2026-12-10 16:18:28] pulled off=4000 n=4000 accum=8000
 [2026-12-10 16:18:53] pulled off=8000 n=4000 accum=12000
+[2026-12-10 16:32:43] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-10 16:32:50] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-10 16:32:54] closed pull tab (will reopen) A26B765B https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-10 16:32:54] pre-cycle cleanup: 1 wedged tab(s) closed
+[2026-12-10 16:33:03] opened the one pull tab (none was open)
+[2026-12-10 16:33:03] reused the sync's always-open browser (port 9222)
+[2026-12-10 16:33:03] LOGGED IN
+[2026-12-10 16:33:31] pulled off=0 n=4000 accum=4000
+[2026-12-10 16:33:58] pulled off=4000 n=4000 accum=8000
+[2026-12-10 16:34:34] pulled off=8000 n=4000 accum=12000
+[2026-12-10 16:34:49] pulled off=12000 n=2101 accum=14101
+[2026-12-10 16:34:49] task index refreshed (6361 asset tags)
+[2026-12-10 16:34:49] milestone_map: 290 subsystems
+[2026-12-10 16:34:49] updated dashboard_data.json itr_summary.live
+[2026-12-10 16:34:51]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-10 16:34:51]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-10 16:34 (closed=8809) rc=0 [main 9e50a715] ITR live update 2026-12-10 16:34 (closed=8809)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-10 16:34:57]  >> git push OK
+[2026-12-10 16:35:06]  >> published itr_live_state.json (461819 bytes)
+[2026-12-10 16:35:12]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-10 16:35:12]  >> platform publish OK (1 file(s) updated, closed=8809)
+[2026-12-10 16:35:12] PAGES PUSH rc=0
+[2026-12-10 16:35:12] cycle OK closed=8809 open=1570 updated=2026-12-10 16:34:49
+[2026-12-10 16:37:12] reused the sync's always-open browser (port 9222)
+[2026-12-10 16:37:12] LOGGED IN
+[2026-12-10 16:37:41] pulled off=0 n=4000 accum=4000
+[2026-12-10 16:38:00] pulled off=4000 n=4000 accum=8000
+[2026-12-10 16:38:30] pulled off=8000 n=4000 accum=12000
+[2026-12-10 16:38:48] pulled off=12000 n=2101 accum=14101
+[2026-12-10 16:38:48] task index refreshed (6361 asset tags)
+[2026-12-10 16:38:49] updated dashboard_data.json itr_summary.live
+[2026-12-10 16:38:49]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-10 16:38:50]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-10 16:38 (closed=8809) rc=0 [main 377f6d5d] ITR live update 2026-12-10 16:38 (closed=8809)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-10 16:38:55]  >> git push OK
+[2026-12-10 16:39:25]  .. itr_live_state.json publish hiccup (<urlopen error [WinError 10054] An existing connection was forcibly closed by th) - retrying
+[2026-12-10 16:40:08]  .. itr_live_state.json publish hiccup (IncompleteRead(581287 bytes read, 55972 more expected)) - retrying
