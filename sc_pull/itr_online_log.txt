@@ -117662,3 +117662,40 @@ Call log:
 [2026-12-10 15:16:44] LOGGED IN
 [2026-12-10 15:18:07] pulled off=0 n=4000 accum=4000
 [2026-12-10 15:19:38] pulled off=4000 n=4000 accum=8000
+[2026-12-10 15:21:03] pulled off=8000 n=4000 accum=12000
+[2026-12-10 15:21:49] pulled off=12000 n=2101 accum=14101
+[2026-12-10 15:21:49] task index refreshed (6361 asset tags)
+[2026-12-10 15:21:50] updated dashboard_data.json itr_summary.live
+[2026-12-10 15:21:51]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-10 15:21:51]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-10 15:21 (closed=8804) rc=0 [main 2beff5c0] ITR live update 2026-12-10 15:21 (closed=8804)
+ 1 file changed, 33 insertions(+), 33 deletions(-)
+[2026-12-10 15:22:00]  >> git push OK
+[2026-12-10 15:22:35]  .. itr_live_state.json publish hiccup (IncompleteRead(581683 bytes read, 55440 more expected)) - retrying
+[2026-12-10 15:23:14]  >> published itr_live_state.json (461698 bytes)
+[2026-12-10 15:23:27]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-10 15:23:27]  >> platform publish OK (1 file(s) updated, closed=8804)
+[2026-12-10 15:23:27] PAGES PUSH rc=0
+[2026-12-10 15:23:27] cycle OK closed=8804 open=1575 updated=2026-12-10 15:21:50
+[2026-12-10 15:25:28] reused the sync's always-open browser (port 9222)
+[2026-12-10 15:25:28] LOGGED IN
+[2026-12-10 15:27:10] pulled off=0 n=4000 accum=4000
+[2026-12-10 15:28:46] pulled off=4000 n=4000 accum=8000
+[2026-12-10 15:30:19] pulled off=8000 n=4000 accum=12000
+[2026-12-10 15:30:39] pulled off=12000 n=2101 accum=14101
+[2026-12-10 15:30:39] task index refreshed (6361 asset tags)
+[2026-12-10 15:30:39] updated dashboard_data.json itr_summary.live
+[2026-12-10 15:30:40]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-10 15:30:40]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-10 15:30 (closed=8806) rc=0 [main 10ed3899] ITR live update 2026-12-10 15:30 (closed=8806)
+ 1 file changed, 56 insertions(+), 50 deletions(-)
+[2026-12-10 15:30:48]  >> git push OK
+[2026-12-10 15:31:16]  .. itr_live_state.json publish hiccup (IncompleteRead(383956 bytes read, 253137 more expected)) - retrying
+[2026-12-10 15:31:40]  .. itr_live_state.json publish hiccup (IncompleteRead(581619 bytes read, 55474 more expected)) - retrying
+[2026-12-10 15:32:38]  .. itr_live_state.json publish hiccup (IncompleteRead(581451 bytes read, 55642 more expected)) - retrying
+[2026-12-10 15:33:09]  !! publish itr_live_state.json failed: IncompleteRead(582161 bytes read, 54932 more expected)
+[2026-12-10 15:33:09] PAGES PUSH rc=1
+[2026-12-10 15:33:09] cycle OK closed=8806 open=1573 updated=2026-12-10 15:30:39
+[2026-12-10 15:35:09] reused the sync's always-open browser (port 9222)
+[2026-12-10 15:35:09] LOGGED IN
+[2026-12-10 15:36:36] pulled off=0 n=4000 accum=4000
+[2026-12-10 15:38:08] pulled off=4000 n=4000 accum=8000
+[2026-12-10 15:39:42] pulled off=8000 n=4000 accum=12000
