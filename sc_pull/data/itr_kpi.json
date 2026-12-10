@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-10 17:17:36",
+  "updated": "2026-12-10 18:02:17",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,18 +9,18 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8809,
-  "open": 1570,
-  "today_closed": 12,
+  "closed": 8821,
+  "open": 1558,
+  "today_closed": 24,
   "closed_by_discipline": {
     "I": 4069,
-    "E": 4263,
-    "T": 477
+    "E": 4269,
+    "T": 483
   },
   "open_by_discipline": {
     "I": 542,
-    "E": 420,
-    "T": 608
+    "E": 414,
+    "T": 602
   },
   "daily": [
     {
@@ -228,14 +228,14 @@
     },
     {
       "label": "2026-12-10",
-      "E": 12,
+      "E": 18,
       "I": 0,
-      "T": 0,
-      "Total": 12
+      "T": 6,
+      "Total": 24
     }
   ],
-  "closed_this_week": 106,
-  "closed_this_month": 327,
+  "closed_this_week": 118,
+  "closed_this_month": 339,
   "today_milestone": [
     {
       "milestone": "Milestone A",
@@ -247,6 +247,18 @@
       "milestone": "Milestone B",
       "disc": "E",
       "discipline": "Electrical (E)",
+      "count": 7
+    },
+    {
+      "milestone": "Milestone B",
+      "disc": "T",
+      "discipline": "Telecom (T)",
+      "count": 2
+    },
+    {
+      "milestone": "Milestone C",
+      "disc": "T",
+      "discipline": "Telecom (T)",
       "count": 1
     },
     {
@@ -256,7 +268,7 @@
       "count": 1
     }
   ],
-  "today_milestone_total": 12,
+  "today_milestone_total": 21,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -276,28 +288,28 @@
       "label": "Milestone B",
       "raw": "PS5 - Milestone B",
       "total": 1733,
-      "closed": 1694,
-      "remaining": 39,
-      "pct": 97.7,
+      "closed": 1702,
+      "remaining": 31,
+      "pct": 98.2,
       "status": {
-        "Closed": 1694,
+        "Closed": 1702,
         "Submitted": 0,
-        "To be completed": 39,
-        "Other": 0
+        "To be completed": 30,
+        "Other": 1
       }
     },
     {
       "label": "Milestone C",
       "raw": "PS5 - Milestone C",
       "total": 958,
-      "closed": 670,
-      "remaining": 288,
-      "pct": 69.9,
+      "closed": 671,
+      "remaining": 287,
+      "pct": 70.0,
       "status": {
-        "Closed": 670,
+        "Closed": 671,
         "Submitted": 1,
         "To be completed": 286,
-        "Other": 1
+        "Other": 0
       }
     },
     {
@@ -1131,9 +1143,9 @@
       "sid": "PS5-08-01b",
       "name": "PS5-08-01b - PAGA (Not required for SU)",
       "total": 134,
-      "closed": 31,
-      "open": 103,
-      "pct": 23.1,
+      "closed": 34,
+      "open": 100,
+      "pct": 25.4,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
@@ -1143,7 +1155,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 31
+        "T": 34
       }
     },
     {
@@ -1188,9 +1200,9 @@
       "sid": "PS5-08-12",
       "name": "PS5-08-12 - Corporate Wireless LAN (SIE)",
       "total": 34,
-      "closed": 13,
-      "open": 21,
-      "pct": 38.2,
+      "closed": 14,
+      "open": 20,
+      "pct": 41.2,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
@@ -1200,7 +1212,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 13
+        "T": 14
       }
     },
     {
@@ -2499,9 +2511,9 @@
       "sid": "PS5-60-22",
       "name": "PS5-60-22 - Power Gen Master UCP",
       "total": 119,
-      "closed": 103,
-      "open": 16,
-      "pct": 86.6,
+      "closed": 105,
+      "open": 14,
+      "pct": 88.2,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 57,
@@ -2511,7 +2523,7 @@
       "closed_by_discipline": {
         "E": 51,
         "I": 40,
-        "T": 12
+        "T": 14
       }
     },
     {
@@ -3886,9 +3898,9 @@
       "sid": "PS5-62-07",
       "name": "PS5-62-07 - CRO Generator Electrical Building Emergency Lighting DB  - PS5-05-IG-0026",
       "total": 17,
-      "closed": 8,
-      "open": 9,
-      "pct": 47.1,
+      "closed": 10,
+      "open": 7,
+      "pct": 58.8,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 17,
@@ -3896,7 +3908,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 8,
+        "E": 10,
         "I": 0,
         "T": 0
       }
@@ -3962,9 +3974,9 @@
       "sid": "PS5-62-11",
       "name": "PS5-62-11 - CRO Generator Electrical Building Normal L&SP DB  - PS5-61-IG-0016",
       "total": 19,
-      "closed": 7,
-      "open": 12,
-      "pct": 36.8,
+      "closed": 11,
+      "open": 8,
+      "pct": 57.9,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 19,
@@ -3972,7 +3984,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 7,
+        "E": 11,
         "I": 0,
         "T": 0
       }
@@ -13230,7 +13242,7 @@
     "T-00031-1288": "Open",
     "T-00031-1289": "Closed",
     "T-00031-1290": "Open",
-    "T-00031-1291": "Open",
+    "T-00031-1291": "Closed",
     "T-00031-1292": "Open",
     "T-00031-1293": "Closed",
     "T-00031-1294": "Open",
@@ -13283,8 +13295,8 @@
     "T-00031-1341": "Closed",
     "T-00031-1342": "Open",
     "T-00031-1343": "Closed",
-    "T-00031-1344": "Open",
-    "T-00031-1345": "Open",
+    "T-00031-1344": "Closed",
+    "T-00031-1345": "Closed",
     "T-00031-1346": "Open",
     "T-00031-1347": "Open",
     "T-00031-1348": "Open",
@@ -13384,7 +13396,7 @@
     "T-00240-1288": "Open",
     "T-00240-1289": "Closed",
     "T-00240-1290": "Open",
-    "T-00240-1291": "Open",
+    "T-00240-1291": "Closed",
     "T-00240-1292": "Open",
     "T-00240-1293": "Open",
     "T-00240-1294": "Open",
@@ -13437,8 +13449,8 @@
     "T-00240-1341": "Closed",
     "T-00240-1342": "Open",
     "T-00240-1343": "Closed",
-    "T-00240-1344": "Open",
-    "T-00240-1345": "Open",
+    "T-00240-1344": "Closed",
+    "T-00240-1345": "Closed",
     "T-00240-1346": "Open",
     "T-00240-1347": "Open",
     "T-00240-1348": "Open",
@@ -14415,7 +14427,7 @@
     "T-00621-2821": "Closed",
     "T-00621-2822": "Open",
     "T-00621-2823": "Open",
-    "T-00621-2824": "Open",
+    "T-00621-2824": "Closed",
     "T-00621-2825": "Open",
     "T-00621-2826": "Open",
     "T-00621-2827": "Closed",
@@ -14469,7 +14481,7 @@
     "T-00621-2875": "Open",
     "T-00621-2876": "Open",
     "T-00621-2877": "Open",
-    "T-00621-2878": "Open",
+    "T-00621-2878": "Closed",
     "T-00621-2879": "Closed",
     "T-00621-2880": "Closed",
     "T-00621-2881": "Closed",
@@ -14548,7 +14560,7 @@
     "T-00621-2954": "Open",
     "T-00621-2955": "Open",
     "T-00621-2956": "Open",
-    "T-00621-2957": "Open",
+    "T-00621-2957": "Closed",
     "T-00621-2958": "Open",
     "T-00621-2959": "Open",
     "T-00621-2960": "Open",
@@ -15107,7 +15119,7 @@
     "T-00624-0776": "Open",
     "T-00624-0777": "Open",
     "T-00624-0778": "Open",
-    "T-00624-0779": "Open",
+    "T-00624-0779": "Closed",
     "T-00624-0780": "Closed",
     "T-00624-0781": "Closed",
     "T-00624-0782": "Open",
@@ -15605,8 +15617,8 @@
     "T-00284-0307": "Open",
     "T-00284-0308": "Closed",
     "T-00284-0309": "Closed",
-    "T-00618-0365": "Open",
-    "T-00618-0366": "Open",
+    "T-00618-0365": "Closed",
+    "T-00618-0366": "Closed",
     "T-00618-0367": "Open",
     "T-00618-0368": "Open",
     "T-00618-0369": "Open",
@@ -15614,6 +15626,114 @@
     "T-00618-0371": "Open"
   },
   "recent_closed": [
+    {
+      "tag": "",
+      "task": "T-00240-1291",
+      "system": "PS5-62-07 - CRO Generator Electrical Building Emergency Lighting DB  - PS5-05-IG-0026",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/10/2026 2:48:11 "
+    },
+    {
+      "tag": "",
+      "task": "T-00031-1291",
+      "system": "PS5-62-07 - CRO Generator Electrical Building Emergency Lighting DB  - PS5-05-IG-0026",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/10/2026 2:47:01 "
+    },
+    {
+      "tag": "",
+      "task": "T-00240-1344",
+      "system": "PS5-62-11 - CRO Generator Electrical Building Normal L&SP DB  - PS5-61-IG-0016",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/10/2026 2:42:23 "
+    },
+    {
+      "tag": "",
+      "task": "T-00240-1345",
+      "system": "PS5-62-11 - CRO Generator Electrical Building Normal L&SP DB  - PS5-61-IG-0016",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/10/2026 2:42:04 "
+    },
+    {
+      "tag": "",
+      "task": "T-00031-1345",
+      "system": "PS5-62-11 - CRO Generator Electrical Building Normal L&SP DB  - PS5-61-IG-0016",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/10/2026 2:37:03 "
+    },
+    {
+      "tag": "",
+      "task": "T-00031-1344",
+      "system": "PS5-62-11 - CRO Generator Electrical Building Normal L&SP DB  - PS5-61-IG-0016",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/10/2026 2:35:03 "
+    },
+    {
+      "tag": "PS5-08-01LS-0720-CR01",
+      "task": "T-00621-2957",
+      "system": "PS5-08-01b - PAGA (Not required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/10/2026 2:26:43 "
+    },
+    {
+      "tag": "PS5-08-01LS-0410-CR01",
+      "task": "T-00621-2878",
+      "system": "PS5-08-01b - PAGA (Not required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/10/2026 2:25:36 "
+    },
+    {
+      "tag": "PS5-08-01BT-1601-CR01",
+      "task": "T-00621-2824",
+      "system": "PS5-08-01b - PAGA (Not required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/10/2026 2:24:24 "
+    },
+    {
+      "tag": "PS5-60-IE-0004-CX02",
+      "task": "T-00618-0366",
+      "system": "PS5-60-22 - Power Gen Master UCP",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/10/2026 2:23:14 "
+    },
+    {
+      "tag": "PS5-60-IE-0004-CX01",
+      "task": "T-00618-0365",
+      "system": "PS5-60-22 - Power Gen Master UCP",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/10/2026 2:22:26 "
+    },
+    {
+      "tag": "PS5-08-12BT-0003-CA01",
+      "task": "T-00624-0779",
+      "system": "PS5-08-12 - Corporate Wireless LAN (SIE)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/10/2026 2:18:05 "
+    },
     {
       "tag": "PS5 - RECEIVER AND LAUNCHER AREA_Lightning",
       "task": "T-00248-0052",
@@ -16585,114 +16705,6 @@
       "disc": "T - Telecom",
       "cat": "PCOM - Precommissioning",
       "approved": "12/6/2026 1:44:58 P"
-    },
-    {
-      "tag": "PS5-08-23AN-0901-CV01",
-      "task": "T-00621-3082",
-      "system": "PS5-08-23 - VHF Trunk Radio System",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/6/2026 1:42:55 P"
-    },
-    {
-      "tag": "PS5-08-23AN-0005-CV01",
-      "task": "T-00621-3081",
-      "system": "PS5-08-23 - VHF Trunk Radio System",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/6/2026 1:39:52 P"
-    },
-    {
-      "tag": "PS5-08-03TP-0003-CJ01",
-      "task": "T-00621-3028",
-      "system": "PS5-08-03 - Telephone",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/6/2026 1:36:30 P"
-    },
-    {
-      "tag": "PS5-08-15CP-0008-CX01",
-      "task": "T-00618-0238",
-      "system": "PS5-08-15 - Security Data Network (SII SP3 SEC)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/6/2026 1:32:31 P"
-    },
-    {
-      "tag": "PS5-08-15CP-0001-CX01",
-      "task": "T-00618-0230",
-      "system": "PS5-08-15 - Security Data Network (SII SP3 SEC)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/6/2026 1:30:30 P"
-    },
-    {
-      "tag": "PS5-08-12BT-1904-CX01",
-      "task": "T-00618-0229",
-      "system": "PS5-08-12 - Corporate Wireless LAN (SIE)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/6/2026 1:28:49 P"
-    },
-    {
-      "tag": "PS5-08-12BT-1903-CX01",
-      "task": "T-00618-0228",
-      "system": "PS5-08-12 - Corporate Wireless LAN (SIE)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/6/2026 1:26:50 P"
-    },
-    {
-      "tag": "",
-      "task": "T-00031-1379",
-      "system": "PS5-62-02 - Lighting Control Panel - PS5-62-IE-0002",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/6/2026 10:59:42 "
-    },
-    {
-      "tag": "",
-      "task": "T-00240-1379",
-      "system": "PS5-62-02 - Lighting Control Panel - PS5-62-IE-0002",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/6/2026 10:57:47 "
-    },
-    {
-      "tag": "PS5-71-BE-0001B-CL09",
-      "task": "T-00023-11270",
-      "system": "PS5-71-07 - Crude Fuel Separation Module (UCP)",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/6/2026 7:56:49 A"
-    },
-    {
-      "tag": "PS5-71-BE-0001B-CL08",
-      "task": "T-00023-11269",
-      "system": "PS5-71-07 - Crude Fuel Separation Module (UCP)",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/6/2026 7:55:58 A"
-    },
-    {
-      "tag": "PS5-71-BE-0001B-CL07",
-      "task": "T-00023-11268",
-      "system": "PS5-71-07 - Crude Fuel Separation Module (UCP)",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/6/2026 7:54:40 A"
     }
   ]
 }

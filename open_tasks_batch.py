@@ -550,6 +550,7 @@ def main():
     args = ap.parse_args()
 
     tasks = list(args.tasks or [])
+    log_types = set()
     if not tasks:
         # one (asset, type) pair per PDF - never share a single type across PDFs
         pairs = []

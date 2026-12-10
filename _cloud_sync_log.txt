@@ -17419,3 +17419,14 @@
 2026-12-10 14:37:25    !! push failed - the live platform was NOT updated
 2026-12-10 14:37:25 !! platform full sync FAILED (rc=1)
 2026-12-10 14:37:25 [done] build in 2085s
+2026-12-10 17:47:53 ==================================================
+2026-12-10 17:47:53 cloud_auto_update started (interval 300s)
+2026-12-10 17:47:55 [trigger] state changed -> rebuilding downloads+pages
+2026-12-10 17:47:55 >> cloud->DPR
+2026-12-10 18:03:42    [sync] target : PS-5 COMPLETIONS DPR SUMMARY -10-Dec-2026.xlsx
+2026-12-10 18:03:42    [map] RFC PROGRESS columns verified: Priority=2, RFC BHMPS=3, RFC EIT=4, Baseline=5, Recovery=8, SIGNED=9, Milestone=10
+2026-12-10 18:03:42    [guard] ok - 273 rows intact, 333 cell(s) written in mapped columns
+2026-12-10 18:03:42    sync 2026-12-10 18:03:33 -> PS-5 COMPLETIONS DPR SUMMARY -10-Dec-2026.xlsx
+2026-12-10 18:03:42    written=333 notes=0 colors=1
+2026-12-10 18:03:42    derived(auto in Excel, not written): RFC PROGRESS:BALANCE (PS5-05-01)
+2026-12-10 18:03:42 >> local->DPR
