@@ -119029,3 +119029,26 @@ Call log:
 [2026-12-11 10:20:16] auto-login attempt 1 still not logged in
 [2026-12-11 10:20:20] ssologin click: ok
 [2026-12-11 10:20:30] sso handoff -> verify password page
+[2026-12-11 10:20:32] verify submit: submitted
+[2026-12-11 10:22:17] auto-login attempt 2 still not logged in
+[2026-12-11 10:22:20] ssologin click: ok
+[2026-12-11 10:22:30] sso handoff -> verify password page
+[2026-12-11 10:22:33] verify submit: submitted
+[2026-12-11 10:24:49] auto-login attempt 3 still not logged in
+[2026-12-11 10:32:20] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-11 10:32:26] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-11 10:32:30] opened the one pull tab (none was open)
+[2026-12-11 10:32:30] reused the sync's always-open browser (port 9222)
+[2026-12-11 10:33:22] session expired -> auto-login
+[2026-12-11 10:33:26] ssologin click: ok
+[2026-12-11 10:33:36] sso handoff -> verify password page
+[2026-12-11 10:33:39] verify submit: submitted
+[2026-12-11 10:35:26] auto-login attempt 1 still not logged in
+[2026-12-11 10:35:30] ssologin click: ok
+[2026-12-11 10:35:40] sso handoff -> verify password page
+[2026-12-11 10:35:42] verify submit: submitted
+[2026-12-11 10:37:27] auto-login attempt 2 still not logged in
+[2026-12-11 10:37:32] ssologin click: ok
+[2026-12-11 10:37:42] sso handoff -> verify password page
+[2026-12-11 10:37:44] verify submit: submitted
+[2026-12-11 10:39:29] auto-login attempt 3 still not logged in
