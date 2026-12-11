@@ -119791,3 +119791,23 @@ Call log:
 [2026-12-11 14:17:13] cycle OK closed=8826 open=1553 updated=2026-12-11 14:16:45
 [2026-12-11 14:19:14] reused the sync's always-open browser (port 9222)
 [2026-12-11 14:19:14] LOGGED IN
+[2026-12-11 14:34:13] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-11 14:34:24] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-11 14:34:29] closed pull tab (will reopen) 9CD75DF0 https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-11 14:34:30] pre-cycle cleanup: 1 wedged tab(s) closed
+[2026-12-11 14:34:40] opened the one pull tab (none was open)
+[2026-12-11 14:34:40] reused the sync's always-open browser (port 9222)
+[2026-12-11 14:34:40] LOGGED IN
+[2026-12-11 14:36:24] pulled off=0 n=4000 accum=4000
+[2026-12-11 14:37:29] pulled off=4000 n=4000 accum=8000
+[2026-12-11 14:38:31] pulled off=8000 n=4000 accum=12000
+[2026-12-11 14:39:15] pulled off=12000 n=2101 accum=14101
+[2026-12-11 14:39:15] task index refreshed (6361 asset tags)
+[2026-12-11 14:39:15] milestone_map: 290 subsystems
+[2026-12-11 14:39:15] updated dashboard_data.json itr_summary.live
+[2026-12-11 14:39:16]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-11 14:39:16]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-11 14:39 (closed=8826) rc=0 [main 3db433f6] ITR live update 2026-12-11 14:39 (closed=8826)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-11 14:39:27]  >> git push OK
+[2026-12-11 14:40:20]  .. itr_live_state.json publish hiccup (IncompleteRead(386915 bytes read, 250360 more expected)) - retrying
+[2026-12-11 14:40:50]  .. itr_live_state.json publish hiccup (IncompleteRead(518477 bytes read, 118798 more expected)) - retrying
