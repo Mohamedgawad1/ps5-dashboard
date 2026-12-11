@@ -118329,3 +118329,19 @@ Call log:
 [2026-12-10 18:39:50] reused the sync's always-open browser (port 9222)
 [2026-12-10 18:39:50] LOGGED IN
 [2026-12-10 18:40:16] pulled off=0 n=4000 accum=4000
+[2026-12-10 18:40:36] pulled off=4000 n=4000 accum=8000
+[2026-12-10 18:40:52] pulled off=8000 n=4000 accum=12000
+[2026-12-10 18:40:59] pulled off=12000 n=2101 accum=14101
+[2026-12-10 18:40:59] task index refreshed (6361 asset tags)
+[2026-12-10 18:41:00] updated dashboard_data.json itr_summary.live
+[2026-12-10 18:41:03]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-10 18:41:04]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-10 18:41 (closed=8823) rc=0 [main 8320f212] ITR live update 2026-12-10 18:41 (closed=8823)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-11 07:18:04] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-11 07:18:13] opened the one pull tab (none was open)
+[2026-12-11 07:18:13] reused the sync's always-open browser (port 9222)
+[2026-12-11 07:19:03] session expired -> auto-login
+[2026-12-11 07:19:07] ssologin click: ok
+[2026-12-11 07:19:08] pull attempt 1 crashed: Page.wait_for_timeout: Target page, context or browser has been closed
+[2026-12-11 07:19:08] pull retry 2/3 - reloading Switchboard
+[2026-12-11 07:19:08] cycle got no complete data (fail 1/3)
