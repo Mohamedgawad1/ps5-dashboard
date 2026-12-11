@@ -119241,3 +119241,56 @@ Call log:
 [2026-12-11 11:58:42]  >> platform publish OK (1 file(s) updated, closed=8826)
 [2026-12-11 11:58:42] PAGES PUSH rc=0
 [2026-12-11 11:58:42] cycle OK closed=8826 open=1553 updated=2026-12-11 11:58:23
+[2026-12-11 12:00:43] reused the sync's always-open browser (port 9222)
+[2026-12-11 12:00:43] LOGGED IN
+[2026-12-11 12:01:47] pulled off=0 n=4000 accum=4000
+[2026-12-11 12:02:57] pulled off=4000 n=4000 accum=8000
+[2026-12-11 12:04:04] pulled off=8000 n=4000 accum=12000
+[2026-12-11 12:04:37] pulled off=12000 n=2101 accum=14101
+[2026-12-11 12:04:38] task index refreshed (6361 asset tags)
+[2026-12-11 12:04:38] updated dashboard_data.json itr_summary.live
+[2026-12-11 12:04:39]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-11 12:04:39]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-11 12:04 (closed=8826) rc=0 [main e48d1dd1] ITR live update 2026-12-11 12:04 (closed=8826)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-11 12:04:45]  >> git push OK
+[2026-12-11 12:05:21]  >> published itr_live_state.json (461832 bytes)
+[2026-12-11 12:05:32]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-11 12:05:32]  >> platform publish OK (1 file(s) updated, closed=8826)
+[2026-12-11 12:05:32] PAGES PUSH rc=0
+[2026-12-11 12:05:32] cycle OK closed=8826 open=1553 updated=2026-12-11 12:04:38
+[2026-12-11 12:07:32] reused the sync's always-open browser (port 9222)
+[2026-12-11 12:07:32] LOGGED IN
+[2026-12-11 12:08:34] pulled off=0 n=4000 accum=4000
+[2026-12-11 12:09:39] pulled off=4000 n=4000 accum=8000
+[2026-12-11 12:10:41] pulled off=8000 n=4000 accum=12000
+[2026-12-11 12:11:08] pulled off=12000 n=2101 accum=14101
+[2026-12-11 12:11:08] task index refreshed (6361 asset tags)
+[2026-12-11 12:11:09] updated dashboard_data.json itr_summary.live
+[2026-12-11 12:11:10]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-11 12:11:10]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-11 12:11 (closed=8826) rc=0 [main b6da5351] ITR live update 2026-12-11 12:11 (closed=8826)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-11 12:11:16]  >> git push OK
+[2026-12-11 12:11:40]  >> published itr_live_state.json (461832 bytes)
+[2026-12-11 12:11:47]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-11 12:11:47]  >> platform publish OK (1 file(s) updated, closed=8826)
+[2026-12-11 12:11:47] PAGES PUSH rc=0
+[2026-12-11 12:11:47] cycle OK closed=8826 open=1553 updated=2026-12-11 12:11:09
+[2026-12-11 12:13:47] reused the sync's always-open browser (port 9222)
+[2026-12-11 12:13:47] LOGGED IN
+[2026-12-11 12:14:38] pulled off=0 n=4000 accum=4000
+[2026-12-11 12:15:41] pulled off=4000 n=4000 accum=8000
+[2026-12-11 12:16:43] pulled off=8000 n=4000 accum=12000
+[2026-12-11 12:17:15] pulled off=12000 n=2101 accum=14101
+[2026-12-11 12:17:15] task index refreshed (6361 asset tags)
+[2026-12-11 12:17:16] updated dashboard_data.json itr_summary.live
+[2026-12-11 12:17:17]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-11 12:17:19]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-11 12:17 (closed=8826) rc=0 [main 6e98e98d] ITR live update 2026-12-11 12:17 (closed=8826)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-11 12:17:24]  >> git push OK
+[2026-12-11 12:17:30]  >> published itr_live_state.json (461832 bytes)
+[2026-12-11 12:17:34]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-11 12:17:34]  >> platform publish OK (1 file(s) updated, closed=8826)
+[2026-12-11 12:17:34] PAGES PUSH rc=0
+[2026-12-11 12:17:34] cycle OK closed=8826 open=1553 updated=2026-12-11 12:17:16
+[2026-12-11 12:19:34] reused the sync's always-open browser (port 9222)
+[2026-12-11 12:19:34] LOGGED IN
