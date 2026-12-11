@@ -119052,3 +119052,37 @@ Call log:
 [2026-12-11 10:37:42] sso handoff -> verify password page
 [2026-12-11 10:37:44] verify submit: submitted
 [2026-12-11 10:39:29] auto-login attempt 3 still not logged in
+[2026-12-11 10:46:02] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-11 10:46:05] opened the one pull tab (none was open)
+[2026-12-11 10:46:05] reused the sync's always-open browser (port 9222)
+[2026-12-11 10:46:56] session expired -> auto-login
+[2026-12-11 10:46:59] ssologin click: ok
+[2026-12-11 10:47:09] sso handoff -> verify password page
+[2026-12-11 10:47:12] verify submit: submitted
+[2026-12-11 10:48:55] auto-login attempt 1 still not logged in
+[2026-12-11 10:48:55] pull attempt 1 crashed: Page.wait_for_timeout: Target page, context or browser has been closed
+[2026-12-11 10:48:55] pull retry 2/3 - reloading Switchboard
+[2026-12-11 10:48:55] cycle got no complete data (fail 1/3)
+[2026-12-11 10:51:05] opened the one pull tab (none was open)
+[2026-12-11 10:51:05] reused the sync's always-open browser (port 9222)
+[2026-12-11 10:51:05] LOGGED IN
+[2026-12-11 10:52:05] pulled off=0 n=4000 accum=4000
+[2026-12-11 10:53:13] pulled off=4000 n=4000 accum=8000
+[2026-12-11 10:54:21] pulled off=8000 n=4000 accum=12000
+[2026-12-11 10:55:06] pulled off=12000 n=2101 accum=14101
+[2026-12-11 10:55:07] task index refreshed (6361 asset tags)
+[2026-12-11 10:55:07] milestone_map: 290 subsystems
+[2026-12-11 10:55:07] updated dashboard_data.json itr_summary.live
+[2026-12-11 10:55:11]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-11 10:55:11]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-11 10:55 (closed=8823) rc=0 [main e39c0b69] ITR live update 2026-12-11 10:55 (closed=8823)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-11 10:55:18]  >> git push OK
+[2026-12-11 10:55:25]  >> published itr_live_state.json (461604 bytes)
+[2026-12-11 10:55:29]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-11 10:55:29]  >> platform publish OK (1 file(s) updated, closed=8823)
+[2026-12-11 10:55:29] PAGES PUSH rc=0
+[2026-12-11 10:55:29] cycle OK closed=8823 open=1556 updated=2026-12-11 10:55:07
+[2026-12-11 10:57:32] reused the sync's always-open browser (port 9222)
+[2026-12-11 10:57:33] LOGGED IN
+[2026-12-11 10:58:39] pulled off=0 n=4000 accum=4000
+[2026-12-11 10:59:48] pulled off=4000 n=4000 accum=8000
