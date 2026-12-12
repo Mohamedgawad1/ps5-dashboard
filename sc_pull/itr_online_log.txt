@@ -121287,3 +121287,55 @@ Call log:
 [2026-12-12 10:34:29] ssologin click: no-btn
 [2026-12-12 10:35:09] post-login goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
 [2026-12-12 10:36:09] auto-login attempt 3 still not logged in
+[2026-12-12 10:45:11] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-12 10:45:26] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-12 10:45:27] opened the one pull tab (none was open)
+[2026-12-12 10:45:27] reused the sync's always-open browser (port 9222)
+[2026-12-12 10:45:27] goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-12 10:46:13] session expired -> auto-login
+[2026-12-12 10:46:16] ssologin click: no-btn
+[2026-12-12 10:46:56] post-login goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-12 10:47:57] auto-login attempt 1 still not logged in
+[2026-12-12 10:48:00] ssologin click: no-btn
+[2026-12-12 10:48:40] post-login goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-12 10:49:40] auto-login attempt 2 still not logged in
+[2026-12-12 10:49:43] ssologin click: no-btn
+[2026-12-12 10:50:24] post-login goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-12 10:51:24] auto-login attempt 3 still not logged in
+[2026-12-12 10:53:00] LOGGED IN
+[2026-12-12 10:53:20] pulled off=0 n=4000 accum=4000
+[2026-12-12 10:53:37] pulled off=4000 n=4000 accum=8000
+[2026-12-12 10:53:52] pulled off=8000 n=4000 accum=12000
+[2026-12-12 10:54:02] pulled off=12000 n=2101 accum=14101
+[2026-12-12 10:54:02] task index refreshed (6361 asset tags)
+[2026-12-12 10:54:03] milestone_map: 290 subsystems
+[2026-12-12 10:54:05] updated dashboard_data.json itr_summary.live
+[2026-12-12 10:54:11]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-12 10:54:13]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-12 10:54 (closed=8844) rc=0 [main 32db44f8] ITR live update 2026-12-12 10:54 (closed=8844)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-12 10:54:23]  >> git push OK
+[2026-12-12 10:54:29]  >> published itr_live_state.json (461729 bytes)
+[2026-12-12 10:54:32]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-12 10:54:32]  >> platform publish OK (1 file(s) updated, closed=8844)
+[2026-12-12 10:54:32] PAGES PUSH rc=0
+[2026-12-12 10:54:32] cycle OK closed=8844 open=1535 updated=2026-12-12 10:54:04
+[2026-12-12 10:56:33] reused the sync's always-open browser (port 9222)
+[2026-12-12 10:56:33] LOGGED IN
+[2026-12-12 10:56:43] pulled off=0 n=4000 accum=4000
+[2026-12-12 10:56:51] pulled off=4000 n=4000 accum=8000
+[2026-12-12 10:56:59] pulled off=8000 n=4000 accum=12000
+[2026-12-12 10:57:03] pulled off=12000 n=2101 accum=14101
+[2026-12-12 10:57:04] task index refreshed (6361 asset tags)
+[2026-12-12 10:57:04] updated dashboard_data.json itr_summary.live
+[2026-12-12 10:57:05]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-12 10:57:05]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-12 10:57 (closed=8844) rc=0 [main 0b8e4e82] ITR live update 2026-12-12 10:57 (closed=8844)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-12 10:57:10]  >> git push OK
+[2026-12-12 10:57:24]  >> published itr_live_state.json (461729 bytes)
+[2026-12-12 10:57:28]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-12 10:57:28]  >> platform publish OK (1 file(s) updated, closed=8844)
+[2026-12-12 10:57:28] PAGES PUSH rc=0
+[2026-12-12 10:57:28] cycle OK closed=8844 open=1535 updated=2026-12-12 10:57:04
+[2026-12-12 10:59:29] reused the sync's always-open browser (port 9222)
+[2026-12-12 10:59:29] LOGGED IN
+[2026-12-12 10:59:49] pulled off=0 n=4000 accum=4000
