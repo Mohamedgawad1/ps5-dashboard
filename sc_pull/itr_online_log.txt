@@ -122352,3 +122352,53 @@ Call log:
 [2026-12-12 15:31:43] reuse failed: BrowserType.connect_over_cdp: Connection closed while reading from the -> deep frozen-tab check
 [2026-12-12 15:31:43] no frozen tab found -> will retry next cycle, no new window
 [2026-12-12 15:31:45] LOOP ERR: BrowserType.connect_over_cdp: Connection closed while reading from the driver (fail 2/3)
+[2026-12-12 15:47:45] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+                                                                                  [2026-12-12 17:02:39] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-12 17:02:44] closed frozen tab F0C6FB3A https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-12 17:02:48] closed pull tab (will reopen) DEEB3A9C https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-12 17:02:54] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-12 17:02:58] closed frozen tab 7740492E https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-12 17:03:02] closed frozen tab D6DFFD1A https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-12 17:03:02] pre-cycle cleanup: 2 wedged tab(s) closed
+[2026-12-12 17:04:06] opened the one pull tab (none was open)
+[2026-12-12 17:04:06] reused the sync's always-open browser (port 9222)
+[2026-12-12 17:04:47] LOGGED IN
+[2026-12-12 17:05:21] pulled off=0 n=4000 accum=4000
+[2026-12-12 17:05:54] pulled off=4000 n=4000 accum=8000
+[2026-12-12 17:06:37] pulled off=8000 n=4000 accum=12000
+[2026-12-12 17:07:01] pulled off=12000 n=2101 accum=14101
+[2026-12-12 17:07:01] task index refreshed (6361 asset tags)
+[2026-12-12 17:07:01] milestone_map: 290 subsystems
+[2026-12-12 17:07:02] updated dashboard_data.json itr_summary.live
+[2026-12-12 17:07:06]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-12 17:07:09]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-12 17:07 (closed=8859) rc=0 [main 619552a5] ITR live update 2026-12-12 17:07 (closed=8859)
+ 1 file changed, 191 insertions(+), 184 deletions(-)
+[2026-12-12 17:07:19]  >> git push OK
+[2026-12-12 17:07:49]  >> published itr_live_state.json (462068 bytes)
+[2026-12-12 17:07:56]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-12 17:07:56]  >> platform publish OK (1 file(s) updated, closed=8859)
+[2026-12-12 17:07:56] PAGES PUSH rc=0
+[2026-12-12 17:07:56] cycle OK closed=8859 open=1520 updated=2026-12-12 17:07:02
+[2026-12-12 17:09:57] reused the sync's always-open browser (port 9222)
+[2026-12-12 17:09:57] LOGGED IN
+[2026-12-12 17:11:31] pulled off=0 n=4000 accum=4000
+[2026-12-12 17:13:10] pulled off=4000 n=4000 accum=8000
+[2026-12-12 17:14:37] pulled off=8000 n=4000 accum=12000
+[2026-12-12 17:15:18] pulled off=12000 n=2101 accum=14101
+[2026-12-12 17:15:18] task index refreshed (6361 asset tags)
+[2026-12-12 17:15:19] updated dashboard_data.json itr_summary.live
+[2026-12-12 17:15:22]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-12 17:15:23]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-12 17:15 (closed=8862) rc=0 [main b91cf48f] ITR live update 2026-12-12 17:15 (closed=8862)
+ 1 file changed, 44 insertions(+), 44 deletions(-)
+[2026-12-12 17:15:30]  >> git push OK
+[2026-12-12 17:16:01]  .. itr_live_state.json publish hiccup (IncompleteRead(581731 bytes read, 55872 more expected)) - retrying
+[2026-12-12 17:16:10]  >> published itr_live_state.json (462110 bytes)
+[2026-12-12 17:16:16]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-12 17:16:16]  >> platform publish OK (1 file(s) updated, closed=8862)
+[2026-12-12 17:16:16] PAGES PUSH rc=0
+[2026-12-12 17:16:16] cycle OK closed=8862 open=1517 updated=2026-12-12 17:15:19
+[2026-12-12 17:18:18] reused the sync's always-open browser (port 9222)
+[2026-12-12 17:18:18] LOGGED IN
+[2026-12-12 17:18:26] call err off=0: Page.evaluate: Target page, context or browser has been closed
+[2026-12-12 17:18:26] pull retry 2/3 - reloading Switchboard
+[2026-12-12 17:18:26] cycle got no complete data (fail 1/3)

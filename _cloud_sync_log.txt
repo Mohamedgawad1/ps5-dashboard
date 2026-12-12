@@ -17589,3 +17589,22 @@
 2026-12-12 15:11:44 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
 2026-12-12 15:16:44 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
 2026-12-12 15:21:44 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-12-12 17:02:30 ==================================================
+2026-12-12 17:02:30 cloud_auto_update started (interval 300s)
+2026-12-12 17:02:31 [trigger] state changed -> rebuilding downloads+pages
+2026-12-12 17:02:31 >> cloud->DPR
+2026-12-12 17:11:24    [map]   col 9 expected 'WD STATUS' but found ['RECOVERY/ REVISED']
+2026-12-12 17:11:24    [map]   col 10 expected 'EIT' but found ['CPP 1', 'WD STATUS']
+2026-12-12 17:11:24    [map]   col 11 expected 'RFC' but found ['EIT']
+2026-12-12 17:11:24    [map]   col 13 expected 'WD STATUS' but found ['RFC SIGNED DATE']
+2026-12-12 17:11:24    [map] NOT writing RFC values - check the column map first
+2026-12-12 17:11:24    [sync] RFC PROGRESS column map unresolved - skipping the RFC sheet entirely (file left untouched)
+2026-12-12 17:11:24 >> local->DPR
+2026-12-12 17:19:49      [wait] "PS-5 COMPLETIONS DPR SUMMARY -12-Dec-2026 for itr.xlsx" is open in another program - close it (11/15)
+2026-12-12 17:19:49      [wait] "PS-5 COMPLETIONS DPR SUMMARY -12-Dec-2026 for itr.xlsx" is open in another program - close it (12/15)
+2026-12-12 17:19:49      [wait] "PS-5 COMPLETIONS DPR SUMMARY -12-Dec-2026 for itr.xlsx" is open in another program - close it (13/15)
+2026-12-12 17:19:49      [wait] "PS-5 COMPLETIONS DPR SUMMARY -12-Dec-2026 for itr.xlsx" is open in another program - close it (14/15)
+2026-12-12 17:19:49      [skip] "PS-5 COMPLETIONS DPR SUMMARY -12-Dec-2026 for itr.xlsx" is open in Excel - left untouched, will retry next cycle
+2026-12-12 17:19:49      [summery-sync] deferred - workbook is open in Excel, edits kept for the next cycle
+2026-12-12 17:19:49    [defer] workbook is open in Excel - retry next cycle
+2026-12-12 17:19:49 [done] build in 1038s (deferred)
