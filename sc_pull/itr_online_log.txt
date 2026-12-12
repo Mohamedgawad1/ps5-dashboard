@@ -122062,3 +122062,50 @@ Call log:
 [2026-12-12 14:11:00]  >> platform publish OK (1 file(s) updated, closed=8844)
 [2026-12-12 14:11:00] PAGES PUSH rc=0
 [2026-12-12 14:11:00] cycle OK closed=8844 open=1535 updated=2026-12-12 14:10:42
+[2026-12-12 14:24:13] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-12 14:24:19] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-12 14:24:23] closed pull tab (will reopen) E67341D5 https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-12 14:24:23] pre-cycle cleanup: 1 wedged tab(s) closed
+[2026-12-12 14:24:27] opened the one pull tab (none was open)
+[2026-12-12 14:24:27] reused the sync's always-open browser (port 9222)
+[2026-12-12 14:25:22] session expired -> auto-login
+[2026-12-12 14:25:28] ssologin click: ok
+[2026-12-12 14:26:00] LOGGED IN
+[2026-12-12 14:27:17] pulled off=0 n=4000 accum=4000
+[2026-12-12 14:28:16] pulled off=4000 n=4000 accum=8000
+[2026-12-12 14:29:03] pulled off=8000 n=4000 accum=12000
+[2026-12-12 14:29:27] pulled off=12000 n=2101 accum=14101
+[2026-12-12 14:29:27] task index refreshed (6361 asset tags)
+[2026-12-12 14:29:27] milestone_map: 290 subsystems
+[2026-12-12 14:29:27] updated dashboard_data.json itr_summary.live
+[2026-12-12 14:29:28]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-12 14:29:28]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-12 14:29 (closed=8844) rc=0 [main 32e701a0] ITR live update 2026-12-12 14:29 (closed=8844)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-12 14:29:33]  >> git push OK
+[2026-12-12 14:29:40]  >> published itr_live_state.json (461729 bytes)
+[2026-12-12 14:29:44]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-12 14:29:44]  >> platform publish OK (1 file(s) updated, closed=8844)
+[2026-12-12 14:29:44] PAGES PUSH rc=0
+[2026-12-12 14:29:44] cycle OK closed=8844 open=1535 updated=2026-12-12 14:29:27
+[2026-12-12 14:31:44] reused the sync's always-open browser (port 9222)
+[2026-12-12 14:31:44] LOGGED IN
+[2026-12-12 14:32:31] pulled off=0 n=4000 accum=4000
+[2026-12-12 14:33:27] pulled off=4000 n=4000 accum=8000
+[2026-12-12 14:34:17] pulled off=8000 n=4000 accum=12000
+[2026-12-12 14:34:48] pulled off=12000 n=2101 accum=14101
+[2026-12-12 14:34:48] task index refreshed (6361 asset tags)
+[2026-12-12 14:34:48] updated dashboard_data.json itr_summary.live
+[2026-12-12 14:34:49]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-12 14:34:49]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-12 14:34 (closed=8844) rc=0 [main a0635699] ITR live update 2026-12-12 14:34 (closed=8844)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-12 14:34:53]  >> git push OK
+[2026-12-12 14:35:16]  .. itr_live_state.json publish hiccup (<urlopen error [WinError 10054] An existing connection was forcibly closed by th) - retrying
+[2026-12-12 14:35:37]  >> published itr_live_state.json (461729 bytes)
+[2026-12-12 14:35:42]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-12 14:35:42]  >> platform publish OK (1 file(s) updated, closed=8844)
+[2026-12-12 14:35:42] PAGES PUSH rc=0
+[2026-12-12 14:35:42] cycle OK closed=8844 open=1535 updated=2026-12-12 14:34:48
+[2026-12-12 14:37:42] reused the sync's always-open browser (port 9222)
+[2026-12-12 14:37:42] LOGGED IN
+[2026-12-12 14:38:36] pulled off=0 n=4000 accum=4000
+[2026-12-12 14:39:22] pulled off=4000 n=4000 accum=8000
