@@ -17708,3 +17708,20 @@
 2026-12-14 09:11:07 [done] build in 1858s
 2026-12-14 09:16:08 [trigger] state changed -> rebuilding downloads+pages
 2026-12-14 09:16:08 >> cloud->DPR
+2026-12-14 09:27:47    [map]   col 9 expected 'WD STATUS' but found ['RECOVERY/ REVISED']
+2026-12-14 09:27:47    [map]   col 10 expected 'EIT' but found ['CPP 1', 'WD STATUS']
+2026-12-14 09:27:47    [map]   col 11 expected 'RFC' but found ['EIT']
+2026-12-14 09:27:47    [map]   col 13 expected 'WD STATUS' but found ['RFC SIGNED DATE']
+2026-12-14 09:27:47    [map] NOT writing RFC values - check the column map first
+2026-12-14 09:27:47    [sync] RFC PROGRESS column map unresolved - skipping the RFC sheet entirely (file left untouched)
+2026-12-14 09:27:47 >> local->DPR
+2026-12-14 09:36:34    [summery-sync] latest = PS-5 COMPLETIONS DPR SUMMARY -12-Dec-2026 for itr.xlsx  (edits: 92322 cells / 0 notes)
+2026-12-14 09:36:34      [summery-sync] OK -> 65792 cells, 0 notes written, 15799 skipped (no matching column)
+2026-12-14 09:36:34 >> explorer rebuild
+2026-12-14 09:38:16      OV itr   : ovTasks_TestsPlanned_1369.xlsx -> 14101+9671 rows, 16714 updates
+2026-12-14 09:38:16      Punch rows: 5374 | ITR rows: 23772 | RFC: 273 | Miles: 292
+2026-12-14 09:38:16      Subsystems: 295 | max punch/sub: 197 | max itr/sub: 1153
+2026-12-14 09:38:16      Carry-over: 0 notes, 0 colored rows, 24731 pinned cells
+2026-12-14 09:38:16    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 SUBSYSTEM EXPLORER.xlsx
+2026-12-14 09:38:16    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\subsystem_explorer.html
+2026-12-14 09:38:16 >> dashboard xlsm
