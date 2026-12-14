@@ -124185,3 +124185,39 @@ Call log:
 [2026-12-14 13:57:31] cycle OK closed=8863 open=1516 updated=2026-12-14 13:57:08
 [2026-12-14 13:59:31] reused the sync's always-open browser (port 9222)
 [2026-12-14 13:59:31] LOGGED IN
+[2026-12-14 14:14:31] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-14 14:14:38] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-14 14:14:42] closed pull tab (will reopen) EC0077A0 https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-14 14:14:42] pre-cycle cleanup: 1 wedged tab(s) closed
+[2026-12-14 14:14:47] opened the one pull tab (none was open)
+[2026-12-14 14:14:47] reused the sync's always-open browser (port 9222)
+[2026-12-14 14:14:47] LOGGED IN
+[2026-12-14 14:14:57] pulled off=0 n=4000 accum=4000
+[2026-12-14 14:15:04] pulled off=4000 n=4000 accum=8000
+[2026-12-14 14:15:13] pulled off=8000 n=4000 accum=12000
+[2026-12-14 14:15:17] pulled off=12000 n=2101 accum=14101
+[2026-12-14 14:15:17] task index refreshed (6361 asset tags)
+[2026-12-14 14:15:17] milestone_map: 290 subsystems
+[2026-12-14 14:15:18] updated dashboard_data.json itr_summary.live
+[2026-12-14 14:15:18]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-14 14:15:19]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-14 14:15 (closed=8863) rc=0 [main f9c3b977] ITR live update 2026-12-14 14:15 (closed=8863)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-14 14:15:25]  >> git push OK
+[2026-12-14 14:15:34]  >> published itr_live_state.json (461967 bytes)
+[2026-12-14 14:15:38]  .. platform index check failed: HTTP Error 501: Unsupported client range
+[2026-12-14 14:15:38]  >> platform publish OK (1 file(s) updated, closed=8863)
+[2026-12-14 14:15:38] PAGES PUSH rc=0
+[2026-12-14 14:15:38] cycle OK closed=8863 open=1516 updated=2026-12-14 14:15:17
+[2026-12-14 14:17:38] reused the sync's always-open browser (port 9222)
+[2026-12-14 14:17:38] LOGGED IN
+[2026-12-14 14:17:38] err off=0: [object Object]
+[2026-12-14 14:17:38] pull retry 2/3 - reloading Switchboard
+[2026-12-14 14:17:42] LOGGED IN
+[2026-12-14 14:17:42] err off=0: [object Object]
+[2026-12-14 14:17:42] pull retry 3/3 - reloading Switchboard
+[2026-12-14 14:17:46] LOGGED IN
+[2026-12-14 14:17:46] err off=0: [object Object]
+[2026-12-14 14:17:46] cycle got no complete data (fail 1/3)
+[2026-12-14 14:19:47] opened the one pull tab (none was open)
+[2026-12-14 14:19:47] reused the sync's always-open browser (port 9222)
+[2026-12-14 14:19:47] goto err: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDa
