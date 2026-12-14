@@ -17674,3 +17674,12 @@
 2026-12-14 08:35:09    DONE - platform online + all downloads synced.
 2026-12-14 08:35:09 [mirror] PAGES -> _files
 2026-12-14 08:35:09 [done] build in 2329s
+2026-12-14 08:40:09 [trigger] state changed -> rebuilding downloads+pages
+2026-12-14 08:40:09 >> cloud->DPR
+2026-12-14 08:50:36    [map]   col 9 expected 'WD STATUS' but found ['RECOVERY/ REVISED']
+2026-12-14 08:50:36    [map]   col 10 expected 'EIT' but found ['CPP 1', 'WD STATUS']
+2026-12-14 08:50:36    [map]   col 11 expected 'RFC' but found ['EIT']
+2026-12-14 08:50:36    [map]   col 13 expected 'WD STATUS' but found ['RFC SIGNED DATE']
+2026-12-14 08:50:36    [map] NOT writing RFC values - check the column map first
+2026-12-14 08:50:36    [sync] RFC PROGRESS column map unresolved - skipping the RFC sheet entirely (file left untouched)
+2026-12-14 08:50:36 >> local->DPR
