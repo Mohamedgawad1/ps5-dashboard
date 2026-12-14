@@ -122402,3 +122402,16 @@ Call log:
 [2026-12-12 17:18:26] call err off=0: Page.evaluate: Target page, context or browser has been closed
 [2026-12-12 17:18:26] pull retry 2/3 - reloading Switchboard
 [2026-12-12 17:18:26] cycle got no complete data (fail 1/3)
+[2026-12-12 17:20:27] opened the one pull tab (none was open)
+[2026-12-12 17:20:27] reused the sync's always-open browser (port 9222)
+[2026-12-12 17:20:27] goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-14 07:20:49] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-14 07:20:53] opened the one pull tab (none was open)
+[2026-12-14 07:20:53] reused the sync's always-open browser (port 9222)
+[2026-12-14 07:21:10] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-14 07:21:15] opened the one pull tab (none was open)
+[2026-12-14 07:21:15] reused the sync's always-open browser (port 9222)
+[2026-12-14 07:22:04] session expired -> auto-login
+[2026-12-14 07:22:10] ssologin click: ok
+[2026-12-14 07:22:20] sso handoff -> verify password page
+[2026-12-14 07:22:22] verify submit: submitted
