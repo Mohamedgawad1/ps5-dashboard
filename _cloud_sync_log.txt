@@ -18002,3 +18002,18 @@
 2026-12-14 15:21:40    [map] NOT writing RFC values - check the column map first
 2026-12-14 15:21:40    [sync] RFC PROGRESS column map unresolved - skipping the RFC sheet entirely (file left untouched)
 2026-12-14 15:21:40 >> local->DPR
+2026-12-14 15:29:48    [summery-sync] latest = PS-5 COMPLETIONS DPR SUMMARY -14-Dec-2026.xlsx  (edits: 92332 cells / 0 notes)
+2026-12-14 15:29:48      [summery-sync] OK -> 65802 cells, 0 notes written, 15799 skipped (no matching column)
+2026-12-14 15:29:48 >> explorer rebuild
+2026-12-14 15:31:50      OV itr   : ovTasks_TestsPlanned_1369.xlsx -> 14101+9671 rows, 16676 updates
+2026-12-14 15:31:50      Punch rows: 5380 | ITR rows: 23772 | RFC: 273 | Miles: 292
+2026-12-14 15:31:50      Subsystems: 295 | max punch/sub: 197 | max itr/sub: 1153
+2026-12-14 15:31:50      Carry-over: 0 notes, 0 colored rows, 24731 pinned cells
+2026-12-14 15:31:50    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 SUBSYSTEM EXPLORER.xlsx
+2026-12-14 15:31:50    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\subsystem_explorer.html
+2026-12-14 15:31:50 >> dashboard xlsm
+2026-12-14 15:35:00    Source : C:\Users\mylap\Downloads\PS-5 COMPLETIONS DPR SUMMARY -14-Dec-2026.xlsx
+2026-12-14 15:35:00      ITR rows 12 | Punch disc 10 | Miles 292 | Detail P 5380 | Detail I 23772 | RFC 273
+2026-12-14 15:35:00      Carry-over: dash 1 notes | detail 0 notes | 1 colored rows | 0 platform colors | 24758 pinned cells
+2026-12-14 15:35:00    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 DPR DASHBOARD.xlsm
+2026-12-14 15:35:00 >> platform full sync
