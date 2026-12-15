@@ -18087,3 +18087,18 @@
 2026-12-15 08:17:48    !! push failed - the live platform was NOT updated
 2026-12-15 08:17:48 !! platform full sync FAILED (rc=1)
 2026-12-15 08:17:48 [done] build in 3608s
+2026-12-15 08:22:48 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-12-15 08:22:48 [trigger] state changed -> rebuilding downloads+pages
+2026-12-15 08:22:48 >> cloud->DPR
+2026-12-15 08:22:49    [cloud] download failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-12-15 08:22:49 >> local->DPR
+2026-12-15 08:37:12    [summery-sync] latest = PS-5 COMPLETIONS DPR SUMMARY -14-Dec-2026.xlsx  (edits: 92460 cells / 0 notes)
+2026-12-15 08:37:12      [summery-sync] OK -> 65904 cells, 0 notes written, 15799 skipped (no matching column)
+2026-12-15 08:37:12 >> explorer rebuild
+2026-12-15 08:38:52      OV itr   : ovTasks_TestsPlanned_1369.xlsx -> 14101+9671 rows, 16707 updates
+2026-12-15 08:38:52      Punch rows: 5380 | ITR rows: 23772 | RFC: 273 | Miles: 292
+2026-12-15 08:38:52      Subsystems: 295 | max punch/sub: 197 | max itr/sub: 1153
+2026-12-15 08:38:52      Carry-over: 0 notes, 0 colored rows, 24784 pinned cells
+2026-12-15 08:38:52    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 SUBSYSTEM EXPLORER.xlsx
+2026-12-15 08:38:52    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\subsystem_explorer.html
+2026-12-15 08:38:52 >> dashboard xlsm
