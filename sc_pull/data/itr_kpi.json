@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-15 14:10:29",
+  "updated": "2026-12-15 19:03:34",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,18 +9,18 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8881,
-  "open": 1498,
-  "today_closed": 3,
+  "closed": 8901,
+  "open": 1478,
+  "today_closed": 23,
   "closed_by_discipline": {
-    "I": 4092,
-    "E": 4286,
-    "T": 503
+    "I": 4100,
+    "E": 4288,
+    "T": 513
   },
   "open_by_discipline": {
-    "I": 519,
-    "E": 397,
-    "T": 582
+    "I": 511,
+    "E": 395,
+    "T": 572
   },
   "daily": [
     {
@@ -228,15 +228,21 @@
     },
     {
       "label": "2026-12-15",
-      "E": 1,
-      "I": 2,
-      "T": 0,
-      "Total": 3
+      "E": 3,
+      "I": 10,
+      "T": 10,
+      "Total": 23
     }
   ],
-  "closed_this_week": 18,
-  "closed_this_month": 399,
+  "closed_this_week": 38,
+  "closed_this_month": 419,
   "today_milestone": [
+    {
+      "milestone": "Milestone B",
+      "disc": "T",
+      "discipline": "Telecom (T)",
+      "count": 1
+    },
     {
       "milestone": "Milestone D",
       "disc": "E",
@@ -248,9 +254,39 @@
       "disc": "I",
       "discipline": "Instrumentation (I)",
       "count": 2
+    },
+    {
+      "milestone": "Milestone D",
+      "disc": "T",
+      "discipline": "Telecom (T)",
+      "count": 1
+    },
+    {
+      "milestone": "Milestone G",
+      "disc": "E",
+      "discipline": "Electrical (E)",
+      "count": 1
+    },
+    {
+      "milestone": "Milestone H",
+      "disc": "I",
+      "discipline": "Instrumentation (I)",
+      "count": 5
+    },
+    {
+      "milestone": "Milestone I",
+      "disc": "E",
+      "discipline": "Electrical (E)",
+      "count": 1
+    },
+    {
+      "milestone": "Milestone I",
+      "disc": "I",
+      "discipline": "Instrumentation (I)",
+      "count": 3
     }
   ],
-  "today_milestone_total": 3,
+  "today_milestone_total": 15,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -270,13 +306,13 @@
       "label": "Milestone B",
       "raw": "PS5 - Milestone B",
       "total": 1733,
-      "closed": 1712,
-      "remaining": 21,
+      "closed": 1713,
+      "remaining": 20,
       "pct": 98.8,
       "status": {
-        "Closed": 1712,
+        "Closed": 1713,
         "Submitted": 0,
-        "To be completed": 21,
+        "To be completed": 20,
         "Other": 0
       }
     },
@@ -298,13 +334,13 @@
       "label": "Milestone D",
       "raw": "PS5 - Milestone D",
       "total": 3474,
-      "closed": 3122,
-      "remaining": 352,
+      "closed": 3123,
+      "remaining": 351,
       "pct": 89.9,
       "status": {
-        "Closed": 3122,
+        "Closed": 3123,
         "Submitted": 0,
-        "To be completed": 349,
+        "To be completed": 348,
         "Other": 3
       }
     },
@@ -340,42 +376,42 @@
       "label": "Milestone G",
       "raw": "PS5 - Milestone G",
       "total": 907,
-      "closed": 883,
-      "remaining": 24,
-      "pct": 97.4,
+      "closed": 884,
+      "remaining": 23,
+      "pct": 97.5,
       "status": {
-        "Closed": 883,
+        "Closed": 884,
         "Submitted": 0,
         "To be completed": 23,
-        "Other": 1
+        "Other": 0
       }
     },
     {
       "label": "Milestone H",
       "raw": "PS5 - Milestone H",
       "total": 3264,
-      "closed": 3141,
-      "remaining": 123,
-      "pct": 96.2,
+      "closed": 3146,
+      "remaining": 118,
+      "pct": 96.4,
       "status": {
-        "Closed": 3141,
+        "Closed": 3146,
         "Submitted": 2,
-        "To be completed": 114,
-        "Other": 7
+        "To be completed": 108,
+        "Other": 8
       }
     },
     {
       "label": "Milestone I",
       "raw": "PS5 - Milestone I",
       "total": 788,
-      "closed": 212,
-      "remaining": 576,
-      "pct": 26.9,
+      "closed": 217,
+      "remaining": 571,
+      "pct": 27.5,
       "status": {
-        "Closed": 212,
+        "Closed": 217,
         "Submitted": 1,
-        "To be completed": 569,
-        "Other": 6
+        "To be completed": 565,
+        "Other": 5
       }
     }
   ],
@@ -1448,9 +1484,9 @@
       "sid": "PS5-08-85a",
       "name": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
       "total": 92,
-      "closed": 74,
-      "open": 18,
-      "pct": 80.4,
+      "closed": 82,
+      "open": 10,
+      "pct": 89.1,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
@@ -1460,7 +1496,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 74
+        "T": 82
       }
     },
     {
@@ -1676,9 +1712,9 @@
       "sid": "PS5-25-06",
       "name": "PS5-25-06 - Crude Oil Export Pumps Discharge",
       "total": 37,
-      "closed": 35,
-      "open": 2,
-      "pct": 94.6,
+      "closed": 36,
+      "open": 1,
+      "pct": 97.3,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 5,
@@ -1687,7 +1723,7 @@
       },
       "closed_by_discipline": {
         "E": 5,
-        "I": 30,
+        "I": 31,
         "T": 0
       }
     },
@@ -1961,9 +1997,9 @@
       "sid": "PS5-50-01",
       "name": "PS5-50-01 - Water Well Submersible Pumps (3100)",
       "total": 12,
-      "closed": 3,
-      "open": 9,
-      "pct": 25.0,
+      "closed": 7,
+      "open": 5,
+      "pct": 58.3,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 5,
@@ -1971,8 +2007,8 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 1,
-        "I": 2,
+        "E": 2,
+        "I": 5,
         "T": 0
       }
     },
@@ -3595,10 +3631,10 @@
       "sid": "PS5-61-05",
       "name": "PS5-61-05 - 0.4kV Switchboard Power Generator Building (PS5-61-IK-0003)",
       "total": 115,
-      "closed": 114,
-      "open": 1,
-      "pct": 99.1,
-      "status": "IN PROGRESS",
+      "closed": 115,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
         "E": 114,
         "I": 0,
@@ -3607,17 +3643,17 @@
       "closed_by_discipline": {
         "E": 114,
         "I": 0,
-        "T": 0
+        "T": 1
       }
     },
     {
       "sid": "PS5-61-06",
       "name": "PS5-61-06 - 0.4kV Switchboard Power Generator Building (PS5-61-IK-0006)",
       "total": 95,
-      "closed": 94,
-      "open": 1,
-      "pct": 98.9,
-      "status": "IN PROGRESS",
+      "closed": 95,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
         "E": 94,
         "I": 0,
@@ -3626,7 +3662,7 @@
       "closed_by_discipline": {
         "E": 94,
         "I": 0,
-        "T": 0
+        "T": 1
       }
     },
     {
@@ -3671,9 +3707,9 @@
       "sid": "PS5-61-09",
       "name": "PS5-61-09 - Outdoor Power Distribution Board - PS5-61-IG-0014",
       "total": 20,
-      "closed": 17,
-      "open": 3,
-      "pct": 85.0,
+      "closed": 18,
+      "open": 2,
+      "pct": 90.0,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 20,
@@ -3681,7 +3717,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 17,
+        "E": 18,
         "I": 0,
         "T": 0
       }
@@ -4260,9 +4296,9 @@
       "sid": "PS5-71-04",
       "name": "PS5-71-04 - CFO Storage Tank",
       "total": 82,
-      "closed": 77,
-      "open": 5,
-      "pct": 93.9,
+      "closed": 79,
+      "open": 3,
+      "pct": 96.3,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 22,
@@ -4271,7 +4307,7 @@
       },
       "closed_by_discipline": {
         "E": 21,
-        "I": 56,
+        "I": 58,
         "T": 0
       }
     },
@@ -4374,9 +4410,9 @@
       "sid": "PS5-71-12",
       "name": "PS5-71-12 - CFO Service Tank",
       "total": 95,
-      "closed": 86,
-      "open": 9,
-      "pct": 90.5,
+      "closed": 88,
+      "open": 7,
+      "pct": 92.6,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 24,
@@ -4385,7 +4421,7 @@
       },
       "closed_by_discipline": {
         "E": 20,
-        "I": 66,
+        "I": 68,
         "T": 0
       }
     },
@@ -7805,7 +7841,7 @@
     "T-00284-0109": "Closed",
     "T-00067-2145": "Closed",
     "T-00067-2146": "Closed",
-    "T-00067-2147": "Open",
+    "T-00067-2147": "Closed",
     "T-00067-2148": "Closed",
     "T-00067-2149": "Closed",
     "T-00067-2150": "Closed",
@@ -7815,13 +7851,13 @@
     "T-00067-2154": "Closed",
     "T-00067-2155": "Closed",
     "T-00067-2156": "Closed",
-    "T-00067-2157": "Open",
+    "T-00067-2157": "Closed",
     "T-00067-2158": "Closed",
     "T-00067-2159": "Closed",
     "T-00067-2160": "Closed",
-    "T-00067-2161": "Open",
+    "T-00067-2161": "Closed",
     "T-00067-2162": "Closed",
-    "T-00067-2163": "Open",
+    "T-00067-2163": "Closed",
     "T-00067-2164": "Closed",
     "T-00067-2165": "Closed",
     "T-00067-2166": "Closed",
@@ -8260,7 +8296,7 @@
     "T-00069-4696": "Closed",
     "T-00069-4697": "Closed",
     "T-00069-4698": "Closed",
-    "T-00069-4699": "Open",
+    "T-00069-4699": "Closed",
     "T-00069-4700": "Closed",
     "T-00069-4701": "Closed",
     "T-00069-4702": "Closed",
@@ -10495,7 +10531,7 @@
     "T-00044-0179": "Closed",
     "T-00044-0180": "Closed",
     "T-00044-0182": "Closed",
-    "T-00044-0183": "Open",
+    "T-00044-0183": "Closed",
     "T-00044-0184": "Open",
     "T-00044-0185": "Closed",
     "T-00044-0186": "Closed",
@@ -13335,7 +13371,7 @@
     "T-00032-0457": "Open",
     "T-00032-0458": "Open",
     "T-00032-0459": "Closed",
-    "T-00032-0460": "Open",
+    "T-00032-0460": "Closed",
     "T-00032-0461": "Closed",
     "T-00032-0462": "Closed",
     "T-00032-0463": "Closed",
@@ -14196,8 +14232,8 @@
     "T-00614-1021": "Closed",
     "T-00614-1022": "Closed",
     "T-00614-1023": "Closed",
-    "T-00614-1024": "Open",
-    "T-00614-1025": "Open",
+    "T-00614-1024": "Closed",
+    "T-00614-1025": "Closed",
     "T-00614-1026": "Open",
     "T-00614-1027": "Open",
     "T-00614-1028": "Open",
@@ -14914,17 +14950,17 @@
     "T-00621-3326": "Closed",
     "T-00621-3327": "Closed",
     "T-00621-3328": "Closed",
-    "T-00621-3329": "Open",
+    "T-00621-3329": "Closed",
     "T-00621-3330": "Closed",
-    "T-00621-3331": "Open",
+    "T-00621-3331": "Closed",
     "T-00621-3332": "Closed",
     "T-00621-3333": "Closed",
-    "T-00621-3334": "Open",
-    "T-00621-3335": "Open",
+    "T-00621-3334": "Closed",
+    "T-00621-3335": "Closed",
     "T-00621-3336": "Closed",
-    "T-00621-3337": "Open",
+    "T-00621-3337": "Closed",
     "T-00621-3338": "Closed",
-    "T-00621-3339": "Open",
+    "T-00621-3339": "Closed",
     "T-00621-3340": "Closed",
     "T-00621-3341": "Closed",
     "T-00621-3342": "Closed",
@@ -14981,7 +15017,7 @@
     "T-00621-3393": "Closed",
     "T-00621-3394": "Closed",
     "T-00621-3395": "Closed",
-    "T-00621-3396": "Open",
+    "T-00621-3396": "Closed",
     "T-00621-3397": "Open",
     "T-00621-3398": "Open",
     "T-00621-3399": "Open",
@@ -15003,7 +15039,7 @@
     "T-00621-3415": "Open",
     "T-00621-3416": "Open",
     "T-00621-3417": "Closed",
-    "T-00621-3418": "Open",
+    "T-00621-3418": "Closed",
     "T-00621-3419": "Closed",
     "T-00621-3420": "Closed",
     "T-00621-3421": "Closed",
@@ -15274,7 +15310,7 @@
     "T-00624-0949": "Open",
     "T-00624-0950": "Open",
     "T-00624-0951": "Closed",
-    "T-00614-2628": "Open",
+    "T-00614-2628": "Closed",
     "T-00614-2629": "Open",
     "T-00614-2630": "Closed",
     "T-00023-10965": "Open",
@@ -15604,10 +15640,190 @@
     "T-00618-0367": "Closed",
     "T-00618-0368": "Closed",
     "T-00618-0369": "Closed",
-    "T-00618-0370": "Open",
-    "T-00618-0371": "Open"
+    "T-00618-0370": "Closed",
+    "T-00618-0371": "Closed"
   },
   "recent_closed": [
+    {
+      "tag": "PS5-25-PDIT-0050-CJ01",
+      "task": "T-00069-4699",
+      "system": "PS5-25-06 - Crude Oil Export Pumps Discharge",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/15/2026 4:01:30 "
+    },
+    {
+      "tag": "PS5-50-IE-0001-CJ01",
+      "task": "T-00614-2628",
+      "system": "PS5-50-01 - Water Well Submersible Pumps (3100)",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/15/2026 4:00:24 "
+    },
+    {
+      "tag": "PS5-50-IE-0001-CC02",
+      "task": "T-00614-1025",
+      "system": "PS5-50-01 - Water Well Submersible Pumps (3100)",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/15/2026 3:58:59 "
+    },
+    {
+      "tag": "PS5-50-IE-0001-CC01",
+      "task": "T-00614-1024",
+      "system": "PS5-50-01 - Water Well Submersible Pumps (3100)",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/15/2026 3:57:43 "
+    },
+    {
+      "tag": "PS5-50-IE-0001",
+      "task": "T-00044-0183",
+      "system": "PS5-50-01 - Water Well Submersible Pumps (3100)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/15/2026 3:54:22 "
+    },
+    {
+      "tag": "PS5-08-85DC-0017-CJ01",
+      "task": "T-00621-3418",
+      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/15/2026 2:38:55 "
+    },
+    {
+      "tag": "",
+      "task": "T-00032-0460",
+      "system": "PS5-61-09 - Outdoor Power Distribution Board - PS5-61-IG-0014",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/15/2026 2:37:18 "
+    },
+    {
+      "tag": "PS5-71-TIT-4203",
+      "task": "T-00067-2147",
+      "system": "PS5-71-12 - CFO Service Tank",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/15/2026 2:36:32 "
+    },
+    {
+      "tag": "PS5-08-85BT-1909-CJ01",
+      "task": "T-00621-3396",
+      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/15/2026 2:34:59 "
+    },
+    {
+      "tag": "PS5-71-TIT-4103",
+      "task": "T-00067-2161",
+      "system": "PS5-71-04 - CFO Storage Tank",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/15/2026 2:33:56 "
+    },
+    {
+      "tag": "PS5-71-TIT-4202",
+      "task": "T-00067-2157",
+      "system": "PS5-71-12 - CFO Service Tank",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/15/2026 2:33:52 "
+    },
+    {
+      "tag": "PS5-71-TIT-4102",
+      "task": "T-00067-2163",
+      "system": "PS5-71-04 - CFO Storage Tank",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/15/2026 2:31:17 "
+    },
+    {
+      "tag": "PS5-08-85BT-0015-CJ01",
+      "task": "T-00621-3339",
+      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/15/2026 2:31:01 "
+    },
+    {
+      "tag": "PS5-08-85BT-0013-CJ01",
+      "task": "T-00621-3337",
+      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/15/2026 2:28:25 "
+    },
+    {
+      "tag": "PS5-08-85BT-0011-CJ01",
+      "task": "T-00621-3335",
+      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/15/2026 2:26:19 "
+    },
+    {
+      "tag": "PS5-08-85BT-0010-CJ01",
+      "task": "T-00621-3334",
+      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/15/2026 2:23:47 "
+    },
+    {
+      "tag": "PS5-08-85BT-0007-CJ01",
+      "task": "T-00621-3331",
+      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/15/2026 2:21:27 "
+    },
+    {
+      "tag": "PS5-08-85BT-0005-CJ01",
+      "task": "T-00621-3329",
+      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/15/2026 2:19:47 "
+    },
+    {
+      "tag": "PS5-61-IK-0006-CX01",
+      "task": "T-00618-0371",
+      "system": "PS5-61-06 - 0.4kV Switchboard Power Generator Building (PS5-61-IK-0006)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/15/2026 2:16:54 "
+    },
+    {
+      "tag": "PS5-61-IK-0003-CX01",
+      "task": "T-00618-0370",
+      "system": "PS5-61-05 - 0.4kV Switchboard Power Generator Building (PS5-61-IK-0003)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/15/2026 2:14:42 "
+    },
     {
       "tag": "PS5-61-IK-0006",
       "task": "T-00230-0036",
@@ -16507,186 +16723,6 @@
       "disc": "T - Telecom",
       "cat": "PCOM - Precommissioning",
       "approved": "12/9/2026 10:59:33 "
-    },
-    {
-      "tag": "PS5-08-85DC-0025-CJ01",
-      "task": "T-00621-3425",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/9/2026 10:58:27 "
-    },
-    {
-      "tag": "PS5-08-85DC-0024-CJ01",
-      "task": "T-00621-3424",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/9/2026 10:57:16 "
-    },
-    {
-      "tag": "PS5-08-85DC-0023-CJ01",
-      "task": "T-00621-3423",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/9/2026 10:56:02 "
-    },
-    {
-      "tag": "PS5-08-85DC-0022-CJ01",
-      "task": "T-00621-3422",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/9/2026 10:54:46 "
-    },
-    {
-      "tag": "PS5-08-85DC-0021-CJ01",
-      "task": "T-00621-3421",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/9/2026 10:53:24 "
-    },
-    {
-      "tag": "PS5-08-85DC-0006-CJ01",
-      "task": "T-00621-3407",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/9/2026 10:52:23 "
-    },
-    {
-      "tag": "PS5-08-85DC-0003-CJ01",
-      "task": "T-00621-3404",
-      "system": "PS5-08-85b - Access Control, POB & e-Mustering (Not required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/9/2026 10:51:13 "
-    },
-    {
-      "tag": "PS5-08-85BT-1908-CJ01",
-      "task": "T-00621-3395",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/9/2026 10:50:04 "
-    },
-    {
-      "tag": "PS5-08-85BT-1907-CJ01",
-      "task": "T-00621-3394",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/9/2026 10:46:08 "
-    },
-    {
-      "tag": "PS5-09-IES-8401B-CD01",
-      "task": "T-00024-3672",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/8/2026 2:19:58 P"
-    },
-    {
-      "tag": "PS5-09-IES-8311B-CD01",
-      "task": "T-00024-3658",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/8/2026 2:10:28 P"
-    },
-    {
-      "tag": "PS5-09-IES-8311A-CD01",
-      "task": "T-00024-3657",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/8/2026 2:09:21 P"
-    },
-    {
-      "tag": "PS5-09-IES-8308B-CD01",
-      "task": "T-00024-3656",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/8/2026 2:07:47 P"
-    },
-    {
-      "tag": "PS5-09-IES-8202D-CD01",
-      "task": "T-00024-3644",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/8/2026 2:05:44 P"
-    },
-    {
-      "tag": "PS5-09-IES-8201A-CD01",
-      "task": "T-00024-3639",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/8/2026 2:04:30 P"
-    },
-    {
-      "tag": "PS5-09-IES-8102C-CD01",
-      "task": "T-00024-3638",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/8/2026 2:03:24 P"
-    },
-    {
-      "tag": "PS5-08-85BR-1901-CC01",
-      "task": "T-00621-3323",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/8/2026 9:04:57 A"
-    },
-    {
-      "tag": "PS5-08-71SK-1903A-CA01",
-      "task": "T-00621-3280",
-      "system": "PS5-08-71 - Structured Cabling (CAT6)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/8/2026 9:03:37 A"
-    },
-    {
-      "tag": "PS5-08-71SK-1901-CA01",
-      "task": "T-00621-3279",
-      "system": "PS5-08-71 - Structured Cabling (CAT6)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/8/2026 9:02:21 A"
-    },
-    {
-      "tag": "PS5-08-13CB-1201-CJ01",
-      "task": "T-00621-3071",
-      "system": "PS5-08-13 - Safety Data Network (SII SP3 SAF)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/8/2026 9:01:09 A"
     }
   ]
 }
