@@ -125312,3 +125312,92 @@ Call log:
 [2026-12-15 09:58:28]  >> platform publish OK (1 file(s) updated, closed=8878)
 [2026-12-15 09:58:28] PAGES PUSH rc=0
 [2026-12-15 09:58:28] cycle OK closed=8878 open=1501 updated=2026-12-15 09:58:05
+[2026-12-15 10:00:28] reused the sync's always-open browser (port 9222)
+[2026-12-15 10:00:28] LOGGED IN
+[2026-12-15 10:00:53] pulled off=0 n=4000 accum=4000
+[2026-12-15 10:01:25] pulled off=4000 n=4000 accum=8000
+[2026-12-15 10:02:06] pulled off=8000 n=4000 accum=12000
+[2026-12-15 10:02:20] pulled off=12000 n=2101 accum=14101
+[2026-12-15 10:02:20] task index refreshed (6361 asset tags)
+[2026-12-15 10:02:21] updated dashboard_data.json itr_summary.live
+[2026-12-15 10:02:22]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-15 10:02:22]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-15 10:02 (closed=8878) rc=0 [main 9618dfd0] ITR live update 2026-12-15 10:02 (closed=8878)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-15 10:02:28]  >> git push OK
+[2026-12-15 10:02:38]  >> published itr_live_state.json (462094 bytes)
+[2026-12-15 10:02:41]  >> platform publish OK (1 file(s) updated, closed=8878)
+[2026-12-15 10:02:41] PAGES PUSH rc=0
+[2026-12-15 10:02:41] cycle OK closed=8878 open=1501 updated=2026-12-15 10:02:21
+[2026-12-15 10:04:42] reused the sync's always-open browser (port 9222)
+[2026-12-15 10:04:42] LOGGED IN
+[2026-12-15 10:05:21] pulled off=0 n=4000 accum=4000
+[2026-12-15 10:22:32] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-15 10:22:32] no browser on 9222 - skipping this cycle (open SmartCloud and it resumes)
+[2026-12-15 10:22:32] no pull tab this cycle - retrying in 120s
+[2026-12-15 10:23:40] opened the one pull tab (none was open)
+[2026-12-15 10:23:41] reused the sync's always-open browser (port 9222)
+[2026-12-15 10:23:41] LOGGED IN
+[2026-12-15 10:23:50] pulled off=0 n=4000 accum=4000
+[2026-12-15 10:24:01] pulled off=4000 n=4000 accum=8000
+[2026-12-15 10:24:39] pulled off=8000 n=4000 accum=12000
+[2026-12-15 10:24:48] pulled off=12000 n=2101 accum=14101
+[2026-12-15 10:24:48] task index refreshed (6361 asset tags)
+[2026-12-15 10:24:48] milestone_map: 290 subsystems
+[2026-12-15 10:24:49] updated dashboard_data.json itr_summary.live
+[2026-12-15 10:24:53]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-15 10:24:55]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-15 10:24 (closed=8878) rc=0 [main 931bcc99] ITR live update 2026-12-15 10:24 (closed=8878)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-15 10:25:04]  >> git push OK
+[2026-12-15 10:25:14]  >> published itr_live_state.json (462094 bytes)
+[2026-12-15 10:25:17]  >> platform publish OK (1 file(s) updated, closed=8878)
+[2026-12-15 10:25:17] PAGES PUSH rc=0
+[2026-12-15 10:25:17] cycle OK closed=8878 open=1501 updated=2026-12-15 10:24:49
+[2026-12-15 10:27:18] closed a duplicate pull tab
+[2026-12-15 10:27:18] reused the sync's always-open browser (port 9222)
+[2026-12-15 10:27:18] LOGGED IN
+[2026-12-15 10:27:50] pulled off=0 n=4000 accum=4000
+[2026-12-15 10:28:33] pulled off=4000 n=4000 accum=8000
+[2026-12-15 10:29:18] pulled off=8000 n=4000 accum=12000
+[2026-12-15 10:29:44] pulled off=12000 n=2101 accum=14101
+[2026-12-15 10:29:44] task index refreshed (6361 asset tags)
+[2026-12-15 10:29:45] updated dashboard_data.json itr_summary.live
+[2026-12-15 10:29:47]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-15 10:29:47]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-15 10:29 (closed=8878) rc=0 [main de08c384] ITR live update 2026-12-15 10:29 (closed=8878)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-15 10:29:52]  >> git push OK
+[2026-12-15 10:30:04]  >> published itr_live_state.json (462094 bytes)
+[2026-12-15 10:30:08]  >> platform publish OK (1 file(s) updated, closed=8878)
+[2026-12-15 10:30:08] PAGES PUSH rc=0
+[2026-12-15 10:30:08] cycle OK closed=8878 open=1501 updated=2026-12-15 10:29:45
+[2026-12-15 10:32:08] reused the sync's always-open browser (port 9222)
+[2026-12-15 10:32:08] LOGGED IN
+[2026-12-15 10:32:47] pulled off=0 n=4000 accum=4000
+[2026-12-15 10:33:37] pulled off=4000 n=4000 accum=8000
+[2026-12-15 10:34:27] pulled off=8000 n=4000 accum=12000
+[2026-12-15 10:34:44] pulled off=12000 n=2101 accum=14101
+[2026-12-15 10:34:44] task index refreshed (6361 asset tags)
+[2026-12-15 10:34:44] updated dashboard_data.json itr_summary.live
+[2026-12-15 10:34:46]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-15 10:34:46]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-15 10:34 (closed=8878) rc=0 [main 0dfb8314] ITR live update 2026-12-15 10:34 (closed=8878)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-15 10:34:51]  >> git push OK
+[2026-12-15 10:34:58]  >> published itr_live_state.json (462094 bytes)
+[2026-12-15 10:35:02]  >> platform publish OK (1 file(s) updated, closed=8878)
+[2026-12-15 10:35:02] PAGES PUSH rc=0
+[2026-12-15 10:35:02] cycle OK closed=8878 open=1501 updated=2026-12-15 10:34:44
+[2026-12-15 10:37:02] reused the sync's always-open browser (port 9222)
+[2026-12-15 10:37:02] LOGGED IN
+[2026-12-15 10:37:40] pulled off=0 n=4000 accum=4000
+[2026-12-15 10:38:20] pulled off=4000 n=4000 accum=8000
+[2026-12-15 10:38:35] pulled off=8000 n=4000 accum=12000
+[2026-12-15 10:38:42] pulled off=12000 n=2101 accum=14101
+[2026-12-15 10:38:42] task index refreshed (6361 asset tags)
+[2026-12-15 10:38:43] updated dashboard_data.json itr_summary.live
+[2026-12-15 10:38:44]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-15 10:38:45]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-15 10:38 (closed=8878) rc=0 [main ea26a9ec] ITR live update 2026-12-15 10:38 (closed=8878)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-15 10:38:52]  >> git push OK
+[2026-12-15 10:39:00]  >> published itr_live_state.json (462094 bytes)
+[2026-12-15 10:39:05]  >> platform publish OK (1 file(s) updated, closed=8878)
+[2026-12-15 10:39:05] PAGES PUSH rc=0
+[2026-12-15 10:39:05] cycle OK closed=8878 open=1501 updated=2026-12-15 10:38:43
