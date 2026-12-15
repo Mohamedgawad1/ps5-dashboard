@@ -18061,3 +18061,29 @@
 2026-12-15 07:41:36    [map] NOT writing RFC values - check the column map first
 2026-12-15 07:41:36    [sync] RFC PROGRESS column map unresolved - skipping the RFC sheet entirely (file left untouched)
 2026-12-15 07:41:36 >> local->DPR
+2026-12-15 08:06:51    [summery-sync] latest = PS-5 COMPLETIONS DPR SUMMARY -14-Dec-2026.xlsx  (edits: 92419 cells / 0 notes)
+2026-12-15 08:06:51      [summery-sync] OK -> 65889 cells, 0 notes written, 15799 skipped (no matching column)
+2026-12-15 08:06:51 >> explorer rebuild
+2026-12-15 08:08:51      OV itr   : ovTasks_TestsPlanned_1369.xlsx -> 14101+9671 rows, 16707 updates
+2026-12-15 08:08:51      Punch rows: 5380 | ITR rows: 23772 | RFC: 273 | Miles: 292
+2026-12-15 08:08:51      Subsystems: 295 | max punch/sub: 197 | max itr/sub: 1153
+2026-12-15 08:08:51      Carry-over: 0 notes, 0 colored rows, 24758 pinned cells
+2026-12-15 08:08:51    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 SUBSYSTEM EXPLORER.xlsx
+2026-12-15 08:08:51    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\subsystem_explorer.html
+2026-12-15 08:08:51 >> dashboard xlsm
+2026-12-15 08:11:39    Source : C:\Users\mylap\Downloads\PS-5 COMPLETIONS DPR SUMMARY -14-Dec-2026.xlsx
+2026-12-15 08:11:39      ITR rows 12 | Punch disc 10 | Miles 292 | Detail P 5380 | Detail I 23772 | RFC 273
+2026-12-15 08:11:39      Carry-over: dash 1 notes | detail 0 notes | 1 colored rows | 0 platform colors | 24784 pinned cells
+2026-12-15 08:11:39    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 DPR DASHBOARD.xlsm
+2026-12-15 08:11:39 >> platform full sync
+2026-12-15 08:17:48      committed the new build
+2026-12-15 08:17:48      pull --rebase failed (1) - pushing our commit anyway
+2026-12-15 08:17:48    fatal: unable to access 'https://github.com/Mohamedgawad1/PS5-COMPLETION-PLATFORM.git/': Could not resolve host: github.com
+2026-12-15 08:17:48      push rejected (128) - rebasing and retrying
+2026-12-15 08:17:48      push rejected (128) - rebasing and retrying
+2026-12-15 08:17:48    fatal: unable to access 'https://github.com/Mohamedgawad1/PS5-COMPLETION-PLATFORM.git/': Could not resolve host: github.com
+2026-12-15 08:17:48    !! C:\Python315\Lib\site-packages\openpyxl\styles\stylesheet.py:237: UserWarning: Workbook contains no default style, apply openpyxl's default
+2026-12-15 08:17:48    !!   warn("Workbook contains no default style, apply openpyxl's default")
+2026-12-15 08:17:48    !! push failed - the live platform was NOT updated
+2026-12-15 08:17:48 !! platform full sync FAILED (rc=1)
+2026-12-15 08:17:48 [done] build in 3608s
