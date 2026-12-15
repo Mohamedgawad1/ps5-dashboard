@@ -126290,3 +126290,30 @@ Call log:
 [2026-12-15 16:38:12] sso handoff -> verify password page
 [2026-12-15 16:38:14] verify submit: submitted
 [2026-12-15 16:40:04] auto-login attempt 3 still not logged in
+[2026-12-15 16:45:31] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-15 16:45:49] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-15 16:46:09] opened the one pull tab (none was open)
+[2026-12-15 16:46:09] reused the sync's always-open browser (port 9222)
+[2026-12-15 16:47:00] session expired -> auto-login
+[2026-12-15 16:47:08] pull attempt 1 crashed: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+[2026-12-15 16:47:08] pull retry 2/3 - reloading Switchboard
+[2026-12-15 16:48:18] session expired -> auto-login
+[2026-12-15 16:48:22] ssologin click: ok
+[2026-12-15 16:48:32] sso handoff -> verify password page
+[2026-12-15 16:48:34] verify submit: submitted
+[2026-12-15 16:50:21] auto-login attempt 1 still not logged in
+[2026-12-15 16:50:28] ssologin click: ok
+[2026-12-15 16:50:38] sso handoff -> verify password page
+[2026-12-15 16:50:40] verify submit: submitted
+[2026-12-15 16:52:30] auto-login attempt 2 still not logged in
+[2026-12-15 16:52:35] ssologin click: ok
+[2026-12-15 16:52:45] sso handoff -> verify password page
+[2026-12-15 16:52:48] verify submit: submitted
+[2026-12-15 16:54:32] auto-login attempt 3 still not logged in
+[2026-12-15 16:58:36] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-15 16:58:43] opened the one pull tab (none was open)
+[2026-12-15 16:58:43] reused the sync's always-open browser (port 9222)
+[2026-12-15 16:59:38] session expired -> auto-login
+[2026-12-15 16:59:44] ssologin click: ok
+[2026-12-15 16:59:54] sso handoff -> verify password page
+[2026-12-15 16:59:56] verify submit: submitted
