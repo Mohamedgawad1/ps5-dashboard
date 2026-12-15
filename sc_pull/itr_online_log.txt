@@ -126161,3 +126161,22 @@ Call log:
 [2026-12-15 14:12:54] reused the sync's always-open browser (port 9222)
 [2026-12-15 14:12:54] LOGGED IN
 [2026-12-15 14:14:20] pulled off=0 n=4000 accum=4000
+[2026-12-15 14:27:54] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-15 14:28:08] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-15 14:28:12] closed pull tab (will reopen) C1A82086 https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-15 14:28:13] pre-cycle cleanup: 1 wedged tab(s) closed
+[2026-12-15 14:28:17] opened the one pull tab (none was open)
+[2026-12-15 14:28:17] reused the sync's always-open browser (port 9222)
+[2026-12-15 14:29:05] session expired -> auto-login
+[2026-12-15 14:29:12] ssologin click: ok
+[2026-12-15 14:29:22] sso handoff -> verify password page
+[2026-12-15 14:29:24] verify submit: submitted
+[2026-12-15 14:31:08] auto-login attempt 1 still not logged in
+[2026-12-15 14:31:14] ssologin click: ok
+[2026-12-15 14:31:24] sso handoff -> verify password page
+[2026-12-15 14:31:26] verify submit: submitted
+[2026-12-15 14:33:13] auto-login attempt 2 still not logged in
+[2026-12-15 14:33:17] ssologin click: ok
+[2026-12-15 14:33:27] sso handoff -> verify password page
+[2026-12-15 14:33:30] verify submit: submitted
+[2026-12-15 14:35:15] auto-login attempt 3 still not logged in
