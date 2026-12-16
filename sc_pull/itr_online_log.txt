@@ -127807,3 +127807,35 @@ Call log:
 [2026-12-16 13:08:54] cycle OK closed=8906 open=1473 updated=2026-12-16 13:08:37
 [2026-12-16 13:10:55] reused the sync's always-open browser (port 9222)
 [2026-12-16 13:10:55] LOGGED IN
+[2026-12-16 13:25:54] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-16 13:26:06] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-16 13:26:11] closed pull tab (will reopen) F9A5123C https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-16 13:26:11] pre-cycle cleanup: 1 wedged tab(s) closed
+[2026-12-16 13:26:12] opened the one pull tab (none was open)
+[2026-12-16 13:26:12] reused the sync's always-open browser (port 9222)
+[2026-12-16 13:26:13] goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-16 13:27:09] session expired -> auto-login
+[2026-12-16 13:27:22] ssologin click: no-btn
+[2026-12-16 13:28:13] LOGGED IN
+[2026-12-16 13:29:31] pulled off=0 n=4000 accum=4000
+[2026-12-16 13:30:55] pulled off=4000 n=4000 accum=8000
+[2026-12-16 13:32:23] pulled off=8000 n=4000 accum=12000
+[2026-12-16 13:33:09] pulled off=12000 n=2101 accum=14101
+[2026-12-16 13:33:09] task index refreshed (6361 asset tags)
+[2026-12-16 13:33:09] milestone_map: 290 subsystems
+[2026-12-16 13:33:10] updated dashboard_data.json itr_summary.live
+[2026-12-16 13:33:12]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-16 13:33:12]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-16 13:33 (closed=8906) rc=0 [main 1fac9b0c] ITR live update 2026-12-16 13:33 (closed=8906)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-16 13:33:19]  >> git push OK
+[2026-12-16 13:33:44]  .. itr_live_state.json publish hiccup (<urlopen error [WinError 10054] An existing connection was forcibly closed by th) - retrying
+[2026-12-16 13:34:00]  .. itr_live_state.json publish hiccup (IncompleteRead(589508 bytes read, 48669 more expected)) - retrying
+[2026-12-16 13:34:15]  >> published itr_live_state.json (462486 bytes)
+[2026-12-16 13:34:20]  >> platform publish OK (1 file(s) updated, closed=8906)
+[2026-12-16 13:34:20] PAGES PUSH rc=0
+[2026-12-16 13:34:20] cycle OK closed=8906 open=1473 updated=2026-12-16 13:33:10
+[2026-12-16 13:36:20] reused the sync's always-open browser (port 9222)
+[2026-12-16 13:36:20] LOGGED IN
+[2026-12-16 13:37:23] pulled off=0 n=4000 accum=4000
+[2026-12-16 13:38:38] pulled off=4000 n=4000 accum=8000
+[2026-12-16 13:39:49] pulled off=8000 n=4000 accum=12000
