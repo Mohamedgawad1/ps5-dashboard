@@ -127438,3 +127438,39 @@ Call log:
 [2026-12-16 11:19:33] ssologin click: ok
 [2026-12-16 11:19:43] sso handoff -> verify password page
 [2026-12-16 11:19:46] verify submit: submitted
+[2026-12-16 11:21:32] auto-login attempt 2 still not logged in
+[2026-12-16 11:21:37] ssologin click: ok
+[2026-12-16 11:21:47] sso handoff -> verify password page
+[2026-12-16 11:21:50] verify submit: submitted
+[2026-12-16 11:23:36] auto-login attempt 3 still not logged in
+[2026-12-16 11:31:31] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-16 11:31:46] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-16 11:31:50] opened the one pull tab (none was open)
+[2026-12-16 11:31:50] reused the sync's always-open browser (port 9222)
+[2026-12-16 11:32:48] session expired -> auto-login
+[2026-12-16 11:32:52] ssologin click: ok
+[2026-12-16 11:33:02] sso handoff -> verify password page
+[2026-12-16 11:33:05] verify submit: submitted
+[2026-12-16 11:34:50] auto-login attempt 1 still not logged in
+[2026-12-16 11:34:56] ssologin click: ok
+[2026-12-16 11:35:06] sso handoff -> verify password page
+[2026-12-16 11:35:09] verify submit: submitted
+[2026-12-16 11:36:56] LOGGED IN
+[2026-12-16 11:37:04] pulled off=0 n=4000 accum=4000
+[2026-12-16 11:37:15] pulled off=4000 n=4000 accum=8000
+[2026-12-16 11:37:35] pulled off=8000 n=4000 accum=12000
+[2026-12-16 11:37:44] pulled off=12000 n=2101 accum=14101
+[2026-12-16 11:37:44] task index refreshed (6361 asset tags)
+[2026-12-16 11:37:44] milestone_map: 290 subsystems
+[2026-12-16 11:37:45] updated dashboard_data.json itr_summary.live
+[2026-12-16 11:37:46]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-16 11:37:47]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-16 11:37 (closed=8906) rc=0 [main 100669fd] ITR live update 2026-12-16 11:37 (closed=8906)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-16 11:37:56]  >> git push OK
+[2026-12-16 11:38:09]  .. itr_live_state.json publish hiccup (IncompleteRead(587484 bytes read, 50693 more expected)) - retrying
+[2026-12-16 11:38:34]  .. itr_live_state.json publish hiccup (IncompleteRead(580900 bytes read, 57277 more expected)) - retrying
+[2026-12-16 11:39:01]  .. itr_live_state.json publish hiccup (IncompleteRead(581399 bytes read, 56778 more expected)) - retrying
+[2026-12-16 11:39:17]  >> published itr_live_state.json (462486 bytes)
+[2026-12-16 11:39:22]  >> platform publish OK (1 file(s) updated, closed=8906)
+[2026-12-16 11:39:22] PAGES PUSH rc=0
+[2026-12-16 11:39:22] cycle OK closed=8906 open=1473 updated=2026-12-16 11:37:44
