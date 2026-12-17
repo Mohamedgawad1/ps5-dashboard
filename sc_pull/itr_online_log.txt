@@ -128349,3 +128349,61 @@ Call log:
 [2026-12-16 17:18:36] ssologin click: ok
 [2026-12-16 17:18:46] sso handoff -> verify password page
 [2026-12-16 17:18:48] verify submit: submitted
+[2026-12-16 17:20:33] auto-login attempt 2 still not logged in
+[2026-12-16 17:20:39] ssologin click: ok
+[2026-12-16 17:20:49] sso handoff -> verify password page
+[2026-12-16 17:20:52] verify submit: submitted
+[2026-12-16 17:22:40] auto-login attempt 3 still not logged in
+[2026-12-16 17:28:26] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-16 17:28:31] opened the one pull tab (none was open)
+[2026-12-16 17:28:31] reused the sync's always-open browser (port 9222)
+[2026-12-16 17:29:22] session expired -> auto-login
+[2026-12-16 17:29:26] ssologin click: ok
+[2026-12-16 17:29:36] sso handoff -> verify password page
+[2026-12-16 17:29:38] verify submit: submitted
+[2026-12-16 17:31:25] auto-login attempt 1 still not logged in
+[2026-12-16 17:31:31] ssologin click: ok
+[2026-12-16 17:31:41] sso handoff -> verify password page
+[2026-12-16 17:31:43] verify submit: submitted
+[2026-12-16 17:33:28] auto-login attempt 2 still not logged in
+[2026-12-16 17:33:37] ssologin click: ok
+[2026-12-16 17:33:47] sso handoff -> verify password page
+[2026-12-16 17:33:49] verify submit: submitted
+[2026-12-16 17:35:36] auto-login attempt 3 still not logged in
+[2026-12-17 07:30:17] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-17 07:30:19] no browser on 9222 - skipping this cycle (open SmartCloud and it resumes)
+[2026-12-17 07:30:19] no pull tab this cycle - retrying in 120s
+[2026-12-17 07:30:34] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-17 07:30:35] no browser on 9222 - skipping this cycle (open SmartCloud and it resumes)
+[2026-12-17 07:30:35] no pull tab this cycle - retrying in 120s
+[2026-12-17 07:31:45] opened the one pull tab (none was open)
+[2026-12-17 07:31:45] reused the sync's always-open browser (port 9222)
+[2026-12-17 07:31:50] goto err: Page.goto: Target page, context or browser has been closed
+Call log:
+  - navigating to "https://wly0
+[2026-12-17 07:32:35] session expired -> auto-login
+[2026-12-17 07:32:35] pull attempt 1 crashed: Page.wait_for_timeout: Target page, context or browser has been closed
+[2026-12-17 07:32:35] pull retry 2/3 - reloading Switchboard
+[2026-12-17 07:32:35] cycle got no complete data (fail 1/3)
+[2026-12-17 07:34:40] opened the one pull tab (none was open)
+[2026-12-17 07:34:40] reused the sync's always-open browser (port 9222)
+[2026-12-17 07:35:32] session expired -> auto-login
+[2026-12-17 07:35:37] ssologin click: ok
+[2026-12-17 07:35:47] sso handoff -> verify password page
+[2026-12-17 07:35:49] verify submit: submitted
+[2026-12-17 07:37:26] LOGGED IN
+[2026-12-17 07:37:40] pulled off=0 n=4000 accum=4000
+[2026-12-17 07:37:57] pulled off=4000 n=4000 accum=8000
+[2026-12-17 07:38:11] pulled off=8000 n=4000 accum=12000
+[2026-12-17 07:38:21] pulled off=12000 n=2101 accum=14101
+[2026-12-17 07:38:21] task index refreshed (6361 asset tags)
+[2026-12-17 07:38:21] milestone_map: 290 subsystems
+[2026-12-17 07:38:22] updated dashboard_data.json itr_summary.live
+[2026-12-17 07:38:28]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-17 07:38:29]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-17 07:38 (closed=8920) rc=0 [main 3b982786] ITR live update 2026-12-17 07:38 (closed=8920)
+ 1 file changed, 201 insertions(+), 220 deletions(-)
+[2026-12-17 07:38:39]  >> git push OK
+[2026-12-17 07:38:45]  >> published itr_live_state.json (462298 bytes)
+[2026-12-17 07:38:51]  >> platform publish OK (1 file(s) updated, closed=8920)
+[2026-12-17 07:38:51] PAGES PUSH rc=0
+[2026-12-17 07:38:51] cycle OK closed=8920 open=1459 updated=2026-12-17 07:38:22
