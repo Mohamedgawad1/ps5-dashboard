@@ -129060,3 +129060,50 @@ Call log:
 [2026-12-17 09:59:08] opened the one pull tab (none was open)
 [2026-12-17 09:59:08] reused the sync's always-open browser (port 9222)
 [2026-12-17 09:59:08] goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-17 09:59:54] session expired -> auto-login
+[2026-12-17 09:59:57] ssologin click: no-btn
+[2026-12-17 10:00:38] post-login goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-17 10:01:38] auto-login attempt 1 still not logged in
+[2026-12-17 10:01:41] ssologin click: no-btn
+[2026-12-17 10:02:21] post-login goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-17 10:03:22] auto-login attempt 2 still not logged in
+[2026-12-17 10:03:25] ssologin click: no-btn
+[2026-12-17 10:04:05] post-login goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-17 10:05:05] auto-login attempt 3 still not logged in
+[2026-12-17 10:14:07] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-17 10:14:21] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-17 10:14:22] opened the one pull tab (none was open)
+[2026-12-17 10:14:22] reused the sync's always-open browser (port 9222)
+[2026-12-17 10:14:23] goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-17 10:15:09] session expired -> auto-login
+[2026-12-17 10:15:12] ssologin click: no-btn
+[2026-12-17 10:15:57] LOGGED IN
+[2026-12-17 10:16:06] pulled off=0 n=4000 accum=4000
+[2026-12-17 10:16:23] pulled off=4000 n=4000 accum=8000
+[2026-12-17 10:16:33] pulled off=8000 n=4000 accum=12000
+[2026-12-17 10:16:37] pulled off=12000 n=2101 accum=14101
+[2026-12-17 10:16:37] task index refreshed (6361 asset tags)
+[2026-12-17 10:16:37] milestone_map: 290 subsystems
+[2026-12-17 10:16:38] updated dashboard_data.json itr_summary.live
+[2026-12-17 10:16:41]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-17 10:16:41]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-17 10:16 (closed=8929) rc=0 [main e349d48d] ITR live update 2026-12-17 10:16 (closed=8929)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-17 10:16:51]  >> git push OK
+[2026-12-17 10:17:11]  .. itr_live_state.json publish hiccup (IncompleteRead(586324 bytes read, 51919 more expected)) - retrying
+[2026-12-17 10:17:21]  >> published itr_live_state.json (462533 bytes)
+[2026-12-17 10:17:26]  >> platform publish OK (1 file(s) updated, closed=8929)
+[2026-12-17 10:17:27] PAGES PUSH rc=0
+[2026-12-17 10:17:27] cycle OK closed=8929 open=1450 updated=2026-12-17 10:16:38
+[2026-12-17 10:19:30] opened the one pull tab (none was open)
+[2026-12-17 10:19:30] reused the sync's always-open browser (port 9222)
+[2026-12-17 10:19:31] LOGGED IN
+[2026-12-17 10:19:38] pulled off=0 n=4000 accum=4000
+[2026-12-17 10:19:47] pulled off=4000 n=4000 accum=8000
+[2026-12-17 10:19:55] pulled off=8000 n=4000 accum=12000
+[2026-12-17 10:20:01] pulled off=12000 n=2097 accum=14097
+[2026-12-17 10:20:01] task index refreshed (6361 asset tags)
+[2026-12-17 10:20:02] updated dashboard_data.json itr_summary.live
+[2026-12-17 10:20:04]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-17 10:20:04]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-17 10:20 (closed=8929) rc=0 [main cc6306ca] ITR live update 2026-12-17 10:20 (closed=8929)
+ 1 file changed, 37 insertions(+), 41 deletions(-)
+[2026-12-17 10:20:10]  >> git push OK
