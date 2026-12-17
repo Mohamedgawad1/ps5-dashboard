@@ -129472,3 +129472,18 @@ Call log:
 [2026-12-17 12:40:57] reused the sync's always-open browser (port 9222)
 [2026-12-17 12:40:58] LOGGED IN
 [2026-12-17 12:43:58] pulled off=0 n=4000 accum=4000
+[2026-12-17 12:47:26] pulled off=4000 n=4000 accum=8000
+[2026-12-17 12:52:30] pulled off=8000 n=4000 accum=12000
+[2026-12-17 12:53:58] pulled off=12000 n=2097 accum=14097
+[2026-12-17 12:53:59] task index refreshed (6361 asset tags)
+[2026-12-17 12:54:00] updated dashboard_data.json itr_summary.live
+[2026-12-17 12:54:04]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-17 12:54:09]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-17 12:54 (closed=8929) rc=0 [main 5df7ae70] ITR live update 2026-12-17 12:54 (closed=8929)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-17 12:54:22]  >> git push OK
+[2026-12-17 12:55:10]  .. itr_live_state.json publish hiccup (IncompleteRead(454858 bytes read, 183215 more expected)) - retrying
+[2026-12-17 12:55:49]  .. itr_live_state.json publish hiccup (IncompleteRead(327819 bytes read, 310254 more expected)) - retrying
+[2026-12-17 12:55:51] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-17 12:55:57] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-17 12:55:59] reused the sync's always-open browser (port 9222)
+[2026-12-17 12:55:59] LOGGED IN
