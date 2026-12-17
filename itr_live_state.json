@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-17 16:58:50",
+  "updated": "2026-12-17 17:06:40",
   "total_tasks_ps5": 14097,
   "eit_total": 10375,
   "eit_by_discipline": {
@@ -9,18 +9,18 @@
     "E": 4679,
     "T": 1085
   },
-  "closed": 8929,
-  "open": 1446,
-  "today_closed": 9,
+  "closed": 8932,
+  "open": 1443,
+  "today_closed": 12,
   "closed_by_discipline": {
     "I": 4106,
     "E": 4295,
-    "T": 528
+    "T": 531
   },
   "open_by_discipline": {
     "E": 384,
     "I": 505,
-    "T": 557
+    "T": 554
   },
   "daily": [
     {
@@ -230,13 +230,19 @@
       "label": "2026-12-17",
       "E": 4,
       "I": 5,
-      "T": 0,
-      "Total": 9
+      "T": 3,
+      "Total": 12
     }
   ],
-  "closed_this_week": 68,
-  "closed_this_month": 449,
+  "closed_this_week": 71,
+  "closed_this_month": 452,
   "today_milestone": [
+    {
+      "milestone": "Milestone C",
+      "disc": "T",
+      "discipline": "Telecom (T)",
+      "count": 1
+    },
     {
       "milestone": "Milestone G",
       "disc": "E",
@@ -250,7 +256,7 @@
       "count": 5
     }
   ],
-  "today_milestone_total": 9,
+  "today_milestone_total": 10,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -284,13 +290,13 @@
       "label": "Milestone C",
       "raw": "PS5 - Milestone C",
       "total": 958,
-      "closed": 673,
-      "remaining": 285,
-      "pct": 70.3,
+      "closed": 674,
+      "remaining": 284,
+      "pct": 70.4,
       "status": {
-        "Closed": 673,
+        "Closed": 674,
         "Submitted": 0,
-        "To be completed": 285,
+        "To be completed": 284,
         "Other": 0
       }
     },
@@ -1125,9 +1131,9 @@
       "sid": "PS5-08-01b",
       "name": "PS5-08-01b - PAGA (Not required for SU)",
       "total": 134,
-      "closed": 35,
-      "open": 99,
-      "pct": 26.1,
+      "closed": 37,
+      "open": 97,
+      "pct": 27.6,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
@@ -1137,7 +1143,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 35
+        "T": 37
       }
     },
     {
@@ -1410,9 +1416,9 @@
       "sid": "PS5-08-72",
       "name": "PS5-08-72 - Structured Cabling (FO)",
       "total": 6,
-      "closed": 3,
-      "open": 3,
-      "pct": 50.0,
+      "closed": 4,
+      "open": 2,
+      "pct": 66.7,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
@@ -1422,7 +1428,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 3
+        "T": 4
       }
     },
     {
@@ -14338,7 +14344,7 @@
     "T-00608-1058": "Closed",
     "T-00608-1059": "Closed",
     "T-00087-0528": "Closed",
-    "T-00618-0217": "Open",
+    "T-00618-0217": "Closed",
     "T-00618-0218": "Closed",
     "T-00618-0219": "Closed",
     "T-00618-0220": "Closed",
@@ -14377,7 +14383,7 @@
     "T-00618-0253": "Closed",
     "T-00621-2796": "Open",
     "T-00621-2797": "Open",
-    "T-00621-2798": "Open",
+    "T-00621-2798": "Closed",
     "T-00621-2799": "Open",
     "T-00621-2800": "Closed",
     "T-00621-2801": "Closed",
@@ -14404,7 +14410,7 @@
     "T-00621-2822": "Open",
     "T-00621-2823": "Open",
     "T-00621-2824": "Closed",
-    "T-00621-2825": "Open",
+    "T-00621-2825": "Closed",
     "T-00621-2826": "Open",
     "T-00621-2827": "Closed",
     "T-00621-2828": "Closed",
@@ -15605,6 +15611,33 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-08-01BT-1601-CR02",
+      "task": "T-00621-2825",
+      "system": "PS5-08-01b - PAGA (Not required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/17/2026 2:05:09 "
+    },
+    {
+      "tag": "PS5-08-01BT-0002-CR01",
+      "task": "T-00621-2798",
+      "system": "PS5-08-01b - PAGA (Not required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/17/2026 2:03:16 "
+    },
+    {
+      "tag": "PS5-08-11CB-1201-CX01",
+      "task": "T-00618-0217",
+      "system": "PS5-08-72 - Structured Cabling (FO)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/17/2026 2:01:16 "
+    },
+    {
       "tag": "",
       "task": "T-00240-1315",
       "system": "PS5-62-09 - Outdoor Normal Lighting DB  - PS5-61-IG-0007",
@@ -16656,33 +16689,6 @@
       "disc": "T - Telecom",
       "cat": "PCOM - Precommissioning",
       "approved": "12/10/2026 2:26:43 "
-    },
-    {
-      "tag": "PS5-08-01LS-0410-CR01",
-      "task": "T-00621-2878",
-      "system": "PS5-08-01b - PAGA (Not required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/10/2026 2:25:36 "
-    },
-    {
-      "tag": "PS5-08-01BT-1601-CR01",
-      "task": "T-00621-2824",
-      "system": "PS5-08-01b - PAGA (Not required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/10/2026 2:24:24 "
-    },
-    {
-      "tag": "PS5-60-IE-0004-CX02",
-      "task": "T-00618-0366",
-      "system": "PS5-60-22 - Power Gen Master UCP",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/10/2026 2:23:14 "
     }
   ]
 }
