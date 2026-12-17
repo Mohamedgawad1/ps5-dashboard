@@ -18312,3 +18312,34 @@
 2026-12-17 09:26:06 >> cloud->DPR
 2026-12-17 09:26:07    [cloud] download failed: <urlopen error [Errno 11001] getaddrinfo failed>
 2026-12-17 09:26:07 >> local->DPR
+2026-12-17 09:41:14    [summery-sync] latest = PS-5 COMPLETIONS DPR SUMMARY -16-Dec-2026.xlsx  (edits: 92595 cells / 0 notes)
+2026-12-17 09:41:14      [summery-sync] OK -> 66003 cells, 0 notes written, 15801 skipped (no matching column)
+2026-12-17 09:41:14 >> explorer rebuild
+2026-12-17 09:42:57      OV itr   : ovTasks_TestsPlanned_1369 (1).xlsx -> 14101+9674 rows, 16785 updates
+2026-12-17 09:42:57      Punch rows: 5390 | ITR rows: 23775 | RFC: 273 | Miles: 292
+2026-12-17 09:42:57      Subsystems: 295 | max punch/sub: 197 | max itr/sub: 1153
+2026-12-17 09:42:57      Carry-over: 0 notes, 0 colored rows, 24792 pinned cells
+2026-12-17 09:42:57    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 SUBSYSTEM EXPLORER.xlsx
+2026-12-17 09:42:57    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\subsystem_explorer.html
+2026-12-17 09:42:57 >> dashboard xlsm
+2026-12-17 09:45:49    Source : C:\Users\mylap\Downloads\PS-5 COMPLETIONS DPR SUMMARY -16-Dec-2026.xlsx
+2026-12-17 09:45:49      ITR rows 12 | Punch disc 10 | Miles 292 | Detail P 5390 | Detail I 23775 | RFC 273
+2026-12-17 09:45:49      Carry-over: dash 1 notes | detail 0 notes | 1 colored rows | 0 platform colors | 24792 pinned cells
+2026-12-17 09:45:49    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 DPR DASHBOARD.xlsm
+2026-12-17 09:45:49 >> platform full sync
+2026-12-17 09:51:44      committed the new build
+2026-12-17 09:51:44      pull --rebase failed (1) - pushing our commit anyway
+2026-12-17 09:51:44    fatal: unable to access 'https://github.com/Mohamedgawad1/PS5-COMPLETION-PLATFORM.git/': Could not resolve host: github.com
+2026-12-17 09:51:44      push rejected (128) - rebasing and retrying
+2026-12-17 09:51:44      push rejected (128) - rebasing and retrying
+2026-12-17 09:51:44    fatal: unable to access 'https://github.com/Mohamedgawad1/PS5-COMPLETION-PLATFORM.git/': Could not resolve host: github.com
+2026-12-17 09:51:44    !! C:\Python315\Lib\site-packages\openpyxl\styles\stylesheet.py:237: UserWarning: Workbook contains no default style, apply openpyxl's default
+2026-12-17 09:51:44    !!   warn("Workbook contains no default style, apply openpyxl's default")
+2026-12-17 09:51:44    !! push failed - the live platform was NOT updated
+2026-12-17 09:51:44 !! platform full sync FAILED (rc=1)
+2026-12-17 09:51:44 [done] build in 1538s
+2026-12-17 09:56:44 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-12-17 09:56:44 [trigger] state changed -> rebuilding downloads+pages
+2026-12-17 09:56:44 >> cloud->DPR
+2026-12-17 09:56:45    [cloud] download failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-12-17 09:56:45 >> local->DPR
