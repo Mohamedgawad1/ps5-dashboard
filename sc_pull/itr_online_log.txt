@@ -130027,3 +130027,59 @@ Call log:
  1 file changed, 1 insertion(+), 1 deletion(-)
 [2026-12-17 16:39:33]  >> git push OK
 [2026-12-17 16:40:25]  .. itr_live_state.json publish hiccup (IncompleteRead(580787 bytes read, 57286 more expected)) - retrying
+[2026-12-17 16:40:54]  .. itr_live_state.json publish hiccup (IncompleteRead(581143 bytes read, 56930 more expected)) - retrying
+[2026-12-17 16:41:13]  >> published itr_live_state.json (462410 bytes)
+[2026-12-17 16:41:21]  >> platform publish OK (1 file(s) updated, closed=8929)
+[2026-12-17 16:41:21] PAGES PUSH rc=0
+[2026-12-17 16:41:21] cycle OK closed=8929 open=1446 updated=2026-12-17 16:39:25
+[2026-12-17 16:43:22] reused the sync's always-open browser (port 9222)
+[2026-12-17 16:43:22] LOGGED IN
+[2026-12-17 16:44:00] pulled off=0 n=4000 accum=4000
+[2026-12-17 16:44:32] pulled off=4000 n=4000 accum=8000
+[2026-12-17 16:45:04] pulled off=8000 n=4000 accum=12000
+[2026-12-17 16:45:23] pulled off=12000 n=2097 accum=14097
+[2026-12-17 16:45:23] task index refreshed (6361 asset tags)
+[2026-12-17 16:45:24] updated dashboard_data.json itr_summary.live
+[2026-12-17 16:45:26]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-17 16:45:27]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-17 16:45 (closed=8929) rc=0 [main edc7c793] ITR live update 2026-12-17 16:45 (closed=8929)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-17 16:45:33]  >> git push OK
+[2026-12-17 16:46:23]  .. itr_live_state.json publish hiccup (IncompleteRead(581232 bytes read, 56841 more expected)) - retrying
+[2026-12-17 16:46:40]  >> published itr_live_state.json (462410 bytes)
+[2026-12-17 16:46:46]  >> platform publish OK (1 file(s) updated, closed=8929)
+[2026-12-17 16:46:46] PAGES PUSH rc=0
+[2026-12-17 16:46:46] cycle OK closed=8929 open=1446 updated=2026-12-17 16:45:24
+[2026-12-17 16:48:46] reused the sync's always-open browser (port 9222)
+[2026-12-17 16:48:47] LOGGED IN
+[2026-12-17 16:49:24] pulled off=0 n=4000 accum=4000
+[2026-12-17 16:51:08] pulled off=4000 n=4000 accum=8000
+[2026-12-17 16:52:01] pulled off=8000 n=4000 accum=12000
+[2026-12-17 16:52:54] pulled off=12000 n=2097 accum=14097
+[2026-12-17 16:52:54] task index refreshed (6361 asset tags)
+[2026-12-17 16:52:55] updated dashboard_data.json itr_summary.live
+[2026-12-17 16:52:56]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-17 16:52:57]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-17 16:52 (closed=8929) rc=0 [main 80f942f4] ITR live update 2026-12-17 16:52 (closed=8929)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-17 16:53:04]  >> git push OK
+[2026-12-17 16:53:40]  >> published itr_live_state.json (462410 bytes)
+[2026-12-17 16:53:45]  >> platform publish OK (1 file(s) updated, closed=8929)
+[2026-12-17 16:53:45] PAGES PUSH rc=0
+[2026-12-17 16:53:45] cycle OK closed=8929 open=1446 updated=2026-12-17 16:52:55
+[2026-12-17 16:55:46] reused the sync's always-open browser (port 9222)
+[2026-12-17 16:55:46] LOGGED IN
+[2026-12-17 16:56:36] pulled off=0 n=4000 accum=4000
+[2026-12-17 16:57:20] pulled off=4000 n=4000 accum=8000
+[2026-12-17 16:58:10] pulled off=8000 n=4000 accum=12000
+[2026-12-17 16:58:48] pulled off=12000 n=2097 accum=14097
+[2026-12-17 16:58:48] task index refreshed (6361 asset tags)
+[2026-12-17 16:58:50] updated dashboard_data.json itr_summary.live
+[2026-12-17 16:58:57]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-17 16:58:59]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-17 16:58 (closed=8929) rc=0 [main 6be49a68] ITR live update 2026-12-17 16:58 (closed=8929)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-17 16:59:09]  >> git push OK
+[2026-12-17 16:59:18]  >> published itr_live_state.json (462410 bytes)
+[2026-12-17 16:59:25]  >> platform publish OK (1 file(s) updated, closed=8929)
+[2026-12-17 16:59:25] PAGES PUSH rc=0
+[2026-12-17 16:59:25] cycle OK closed=8929 open=1446 updated=2026-12-17 16:58:50
+[2026-12-17 17:01:44] reused the sync's always-open browser (port 9222)
+[2026-12-17 17:01:45] LOGGED IN
