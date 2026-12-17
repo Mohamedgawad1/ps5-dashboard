@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-17 17:06:40",
+  "updated": "2026-12-17 17:16:23",
   "total_tasks_ps5": 14097,
   "eit_total": 10375,
   "eit_by_discipline": {
@@ -9,18 +9,18 @@
     "E": 4679,
     "T": 1085
   },
-  "closed": 8932,
-  "open": 1443,
-  "today_closed": 12,
+  "closed": 8936,
+  "open": 1439,
+  "today_closed": 16,
   "closed_by_discipline": {
     "I": 4106,
     "E": 4295,
-    "T": 531
+    "T": 535
   },
   "open_by_discipline": {
     "E": 384,
     "I": 505,
-    "T": 554
+    "T": 550
   },
   "daily": [
     {
@@ -230,12 +230,12 @@
       "label": "2026-12-17",
       "E": 4,
       "I": 5,
-      "T": 3,
-      "Total": 12
+      "T": 7,
+      "Total": 16
     }
   ],
-  "closed_this_week": 71,
-  "closed_this_month": 452,
+  "closed_this_week": 75,
+  "closed_this_month": 456,
   "today_milestone": [
     {
       "milestone": "Milestone C",
@@ -1454,9 +1454,9 @@
       "sid": "PS5-08-85a",
       "name": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
       "total": 92,
-      "closed": 82,
-      "open": 10,
-      "pct": 89.1,
+      "closed": 86,
+      "open": 6,
+      "pct": 93.5,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
@@ -1466,7 +1466,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 82
+        "T": 86
       }
     },
     {
@@ -14993,14 +14993,14 @@
     "T-00621-3405": "Open",
     "T-00621-3406": "Closed",
     "T-00621-3407": "Closed",
-    "T-00621-3408": "Open",
+    "T-00621-3408": "Closed",
     "T-00621-3409": "Closed",
-    "T-00621-3410": "Open",
+    "T-00621-3410": "Closed",
     "T-00621-3411": "Closed",
-    "T-00621-3412": "Open",
+    "T-00621-3412": "Closed",
     "T-00621-3413": "Closed",
     "T-00621-3414": "Closed",
-    "T-00621-3415": "Open",
+    "T-00621-3415": "Closed",
     "T-00621-3416": "Open",
     "T-00621-3417": "Closed",
     "T-00621-3418": "Closed",
@@ -15610,6 +15610,42 @@
     "T-00240-1408": "Open"
   },
   "recent_closed": [
+    {
+      "tag": "PS5-08-85DC-0011-CJ01",
+      "task": "T-00621-3412",
+      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/17/2026 2:13:37 "
+    },
+    {
+      "tag": "PS5-08-85DC-0007-CJ01",
+      "task": "T-00621-3408",
+      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/17/2026 2:11:40 "
+    },
+    {
+      "tag": "PS5-08-85DC-0009-CJ01",
+      "task": "T-00621-3410",
+      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/17/2026 2:09:37 "
+    },
+    {
+      "tag": "PS5-08-85DC-0014-CJ01",
+      "task": "T-00621-3415",
+      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/17/2026 2:07:38 "
+    },
     {
       "tag": "PS5-08-01BT-1601-CR02",
       "task": "T-00621-2825",
@@ -16653,42 +16689,6 @@
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
       "approved": "12/10/2026 2:42:23 "
-    },
-    {
-      "tag": "",
-      "task": "T-00240-1345",
-      "system": "PS5-62-11 - CRO Generator Electrical Building Normal L&SP DB  - PS5-61-IG-0016",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/10/2026 2:42:04 "
-    },
-    {
-      "tag": "",
-      "task": "T-00031-1345",
-      "system": "PS5-62-11 - CRO Generator Electrical Building Normal L&SP DB  - PS5-61-IG-0016",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/10/2026 2:37:03 "
-    },
-    {
-      "tag": "",
-      "task": "T-00031-1344",
-      "system": "PS5-62-11 - CRO Generator Electrical Building Normal L&SP DB  - PS5-61-IG-0016",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/10/2026 2:35:03 "
-    },
-    {
-      "tag": "PS5-08-01LS-0720-CR01",
-      "task": "T-00621-2957",
-      "system": "PS5-08-01b - PAGA (Not required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/10/2026 2:26:43 "
     }
   ]
 }
