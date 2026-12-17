@@ -129298,3 +129298,53 @@ Call log:
 [2026-12-17 11:24:18]  >> platform publish OK (1 file(s) updated, closed=8929)
 [2026-12-17 11:24:18] PAGES PUSH rc=0
 [2026-12-17 11:24:18] cycle OK closed=8929 open=1446 updated=2026-12-17 11:23:53
+[2026-12-17 11:26:20] reused the sync's always-open browser (port 9222)
+[2026-12-17 11:26:20] LOGGED IN
+[2026-12-17 11:27:08] pulled off=0 n=4000 accum=4000
+[2026-12-17 11:27:47] pulled off=4000 n=4000 accum=8000
+[2026-12-17 11:28:11] pulled off=8000 n=4000 accum=12000
+[2026-12-17 11:28:31] pulled off=12000 n=2097 accum=14097
+[2026-12-17 11:28:31] task index refreshed (6361 asset tags)
+[2026-12-17 11:28:32] updated dashboard_data.json itr_summary.live
+[2026-12-17 11:28:35]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-17 11:28:35]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-17 11:28 (closed=8929) rc=0 [main a1d25bf8] ITR live update 2026-12-17 11:28 (closed=8929)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-17 11:28:42]  >> git push OK
+[2026-12-17 11:28:58]  >> published itr_live_state.json (462410 bytes)
+[2026-12-17 11:29:05]  >> platform publish OK (1 file(s) updated, closed=8929)
+[2026-12-17 11:29:05] PAGES PUSH rc=0
+[2026-12-17 11:29:05] cycle OK closed=8929 open=1446 updated=2026-12-17 11:28:32
+[2026-12-17 11:31:05] reused the sync's always-open browser (port 9222)
+[2026-12-17 11:31:05] LOGGED IN
+[2026-12-17 11:31:47] pulled off=0 n=4000 accum=4000
+[2026-12-17 11:32:28] pulled off=4000 n=4000 accum=8000
+[2026-12-17 11:33:03] pulled off=8000 n=4000 accum=12000
+[2026-12-17 11:33:22] pulled off=12000 n=2097 accum=14097
+[2026-12-17 11:33:22] task index refreshed (6361 asset tags)
+[2026-12-17 11:33:23] updated dashboard_data.json itr_summary.live
+[2026-12-17 11:33:24]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-17 11:33:24]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-17 11:33 (closed=8929) rc=0 [main f7c880f7] ITR live update 2026-12-17 11:33 (closed=8929)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-17 11:33:29]  >> git push OK
+[2026-12-17 11:34:08]  .. itr_live_state.json publish hiccup (IncompleteRead(454752 bytes read, 183321 more expected)) - retrying
+[2026-12-17 11:34:54]  .. itr_live_state.json publish hiccup (IncompleteRead(581013 bytes read, 57060 more expected)) - retrying
+[2026-12-17 11:35:24]  .. itr_live_state.json publish hiccup (IncompleteRead(327290 bytes read, 310783 more expected)) - retrying
+[2026-12-17 11:36:09]  !! publish itr_live_state.json failed: IncompleteRead(581840 bytes read, 56233 more expected)
+[2026-12-17 11:36:09] PAGES PUSH rc=1
+[2026-12-17 11:36:09] cycle OK closed=8929 open=1446 updated=2026-12-17 11:33:23
+[2026-12-17 11:38:09] reused the sync's always-open browser (port 9222)
+[2026-12-17 11:38:09] LOGGED IN
+[2026-12-17 11:38:33] pulled off=0 n=4000 accum=4000
+[2026-12-17 11:39:06] pulled off=4000 n=4000 accum=8000
+[2026-12-17 11:39:35] pulled off=8000 n=4000 accum=12000
+[2026-12-17 11:39:53] pulled off=12000 n=2097 accum=14097
+[2026-12-17 11:39:53] task index refreshed (6361 asset tags)
+[2026-12-17 11:39:53] updated dashboard_data.json itr_summary.live
+[2026-12-17 11:39:55]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-17 11:39:55]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-17 11:39 (closed=8929) rc=0 [main 07195768] ITR live update 2026-12-17 11:39 (closed=8929)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-17 11:40:01]  >> git push OK
+[2026-12-17 11:40:14]  >> published itr_live_state.json (462410 bytes)
+[2026-12-17 11:40:20]  >> platform publish OK (1 file(s) updated, closed=8929)
+[2026-12-17 11:40:20] PAGES PUSH rc=0
+[2026-12-17 11:40:20] cycle OK closed=8929 open=1446 updated=2026-12-17 11:39:53
