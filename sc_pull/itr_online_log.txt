@@ -130839,3 +130839,56 @@ Call log:
 [2026-12-18 11:23:20]  >> platform publish OK (1 file(s) updated, closed=8939)
 [2026-12-18 11:23:20] PAGES PUSH rc=0
 [2026-12-18 11:23:20] cycle OK closed=8939 open=1436 updated=2026-12-18 11:22:05
+[2026-12-18 11:25:22] reused the sync's always-open browser (port 9222)
+[2026-12-18 11:25:22] LOGGED IN
+[2026-12-18 11:26:23] pulled off=0 n=4000 accum=4000
+[2026-12-18 11:28:23] pulled off=4000 n=4000 accum=8000
+[2026-12-18 11:29:10] pulled off=8000 n=4000 accum=12000
+[2026-12-18 11:29:17] pulled off=12000 n=2097 accum=14097
+[2026-12-18 11:29:17] task index refreshed (6361 asset tags)
+[2026-12-18 11:29:18] updated dashboard_data.json itr_summary.live
+[2026-12-18 11:29:24]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-18 11:29:25]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-18 11:29 (closed=8939) rc=0 [main b83c3d07] ITR live update 2026-12-18 11:29 (closed=8939)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-18 11:29:35]  >> git push OK
+[2026-12-18 11:29:44]  >> published itr_live_state.json (462273 bytes)
+[2026-12-18 11:29:49]  >> platform publish OK (1 file(s) updated, closed=8939)
+[2026-12-18 11:29:49] PAGES PUSH rc=0
+[2026-12-18 11:29:49] cycle OK closed=8939 open=1436 updated=2026-12-18 11:29:18
+[2026-12-18 11:31:51] reused the sync's always-open browser (port 9222)
+[2026-12-18 11:31:51] LOGGED IN
+[2026-12-18 11:31:54] err off=0: [object Object]
+[2026-12-18 11:31:54] pull retry 2/3 - reloading Switchboard
+[2026-12-18 11:31:58] LOGGED IN
+[2026-12-18 11:32:24] pulled off=0 n=4000 accum=4000
+[2026-12-18 11:32:35] pulled off=4000 n=4000 accum=8000
+[2026-12-18 11:32:57] pulled off=8000 n=4000 accum=12000
+[2026-12-18 11:33:05] pulled off=12000 n=2097 accum=14097
+[2026-12-18 11:33:05] task index refreshed (6361 asset tags)
+[2026-12-18 11:33:06] updated dashboard_data.json itr_summary.live
+[2026-12-18 11:33:08]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-18 11:33:09]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-18 11:33 (closed=8939) rc=0 [main d70a40a4] ITR live update 2026-12-18 11:33 (closed=8939)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-18 11:33:16]  >> git push OK
+[2026-12-18 11:33:25]  >> published itr_live_state.json (462273 bytes)
+[2026-12-18 11:33:29]  >> platform publish OK (1 file(s) updated, closed=8939)
+[2026-12-18 11:33:29] PAGES PUSH rc=0
+[2026-12-18 11:33:29] cycle OK closed=8939 open=1436 updated=2026-12-18 11:33:06
+[2026-12-18 11:35:30] reused the sync's always-open browser (port 9222)
+[2026-12-18 11:35:30] LOGGED IN
+[2026-12-18 11:35:45] pulled off=0 n=4000 accum=4000
+[2026-12-18 11:36:00] pulled off=4000 n=4000 accum=8000
+[2026-12-18 11:36:19] pulled off=8000 n=4000 accum=12000
+[2026-12-18 11:36:32] pulled off=12000 n=2097 accum=14097
+[2026-12-18 11:36:32] task index refreshed (6361 asset tags)
+[2026-12-18 11:36:33] updated dashboard_data.json itr_summary.live
+[2026-12-18 11:36:35]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-18 11:36:35]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-18 11:36 (closed=8939) rc=0 [main cba078fb] ITR live update 2026-12-18 11:36 (closed=8939)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-18 11:36:42]  >> git push OK
+[2026-12-18 11:37:23]  .. itr_live_state.json publish hiccup (IncompleteRead(581485 bytes read, 56398 more expected)) - retrying
+[2026-12-18 11:37:55]  .. itr_live_state.json publish hiccup (IncompleteRead(460124 bytes read, 177759 more expected)) - retrying
+[2026-12-18 11:38:13]  >> published itr_live_state.json (462273 bytes)
+[2026-12-18 11:38:21]  >> platform publish OK (1 file(s) updated, closed=8939)
+[2026-12-18 11:38:21] PAGES PUSH rc=0
+[2026-12-18 11:38:21] cycle OK closed=8939 open=1436 updated=2026-12-18 11:36:33
