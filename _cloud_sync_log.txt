@@ -19065,3 +19065,21 @@
 2026-12-18 17:14:38 [done] build in 2568s
 2026-12-18 17:19:42 [trigger] state changed -> rebuilding downloads+pages
 2026-12-18 17:19:42 >> cloud->DPR
+2026-12-18 17:35:35 !! cloud->DPR FAILED (rc=1073807364)
+2026-12-18 17:35:36 >> local->DPR
+2026-12-18 17:35:39 !! local->DPR FAILED (rc=3221226091)
+2026-12-18 17:35:39 >> explorer rebuild
+2026-12-18 17:35:40    !! C:\Users\mylap\OneDrive\Desktop\dashboard\punch_itr_explorer.py:1201: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
+2026-12-18 17:35:40    !!   const doneI=s=>{s=String(s||'').trim();if(/to\s*be/i.test(s))return false;return /^comp/i.test(s)||/^closed$/i.test(s);};
+2026-12-18 17:35:40 !! explorer rebuild FAILED (rc=3221226091)
+2026-12-18 17:35:40 >> dashboard xlsm
+2026-12-18 17:35:40 !! dashboard xlsm FAILED (rc=3221226091)
+2026-12-18 17:35:40 >> platform full sync
+2026-12-18 17:35:41    >>> C:\Python315\python.exe rebuild_data.py
+2026-12-18 17:35:41    !! FAILED: ['C:\\Python315\\python.exe', 'rebuild_data.py'] exit 3221226091
+2026-12-18 17:35:41 !! platform full sync FAILED (rc=3221226091)
+2026-12-18 17:35:41 [done] build in 959s
+2026-12-18 20:42:20 ==================================================
+2026-12-18 20:42:20 cloud_auto_update started (interval 300s)
+2026-12-18 20:42:25 [trigger] state changed -> rebuilding downloads+pages
+2026-12-18 20:42:26 >> cloud->DPR
