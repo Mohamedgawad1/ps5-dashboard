@@ -130728,3 +130728,47 @@ Call log:
 [2026-12-18 10:38:21] post-login goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
 [2026-12-18 10:39:21] auto-login attempt 2 still not logged in
 [2026-12-18 10:39:24] ssologin click: no-btn
+[2026-12-18 10:40:04] post-login goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-18 10:41:05] auto-login attempt 3 still not logged in
+[2026-12-18 10:49:57] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-18 10:49:58] opened the one pull tab (none was open)
+[2026-12-18 10:49:58] reused the sync's always-open browser (port 9222)
+[2026-12-18 10:49:59] goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-18 10:50:45] session expired -> auto-login
+[2026-12-18 10:50:48] ssologin click: no-btn
+[2026-12-18 10:51:28] post-login goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-18 10:52:29] auto-login attempt 1 still not logged in
+[2026-12-18 10:52:32] ssologin click: no-btn
+[2026-12-18 10:53:12] post-login goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-18 10:54:12] LOGGED IN
+[2026-12-18 10:54:44] pulled off=0 n=4000 accum=4000
+[2026-12-18 10:55:13] pulled off=4000 n=4000 accum=8000
+[2026-12-18 10:55:33] pulled off=8000 n=4000 accum=12000
+[2026-12-18 10:55:37] pulled off=12000 n=2097 accum=14097
+[2026-12-18 10:55:37] task index refreshed (6361 asset tags)
+[2026-12-18 10:55:37] milestone_map: 290 subsystems
+[2026-12-18 10:55:38] updated dashboard_data.json itr_summary.live
+[2026-12-18 10:55:40]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-18 10:55:40]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-18 10:55 (closed=8939) rc=0 [main cc7bd39a] ITR live update 2026-12-18 10:55 (closed=8939)
+ 1 file changed, 39 insertions(+), 32 deletions(-)
+[2026-12-18 10:55:51]  >> git push OK
+[2026-12-18 10:55:57]  >> published itr_live_state.json (462273 bytes)
+[2026-12-18 10:56:02]  >> platform publish OK (1 file(s) updated, closed=8939)
+[2026-12-18 10:56:02] PAGES PUSH rc=0
+[2026-12-18 10:56:02] cycle OK closed=8939 open=1436 updated=2026-12-18 10:55:38
+[2026-12-18 10:58:03] reused the sync's always-open browser (port 9222)
+[2026-12-18 10:58:03] LOGGED IN
+[2026-12-18 10:58:14] pulled off=0 n=4000 accum=4000
+[2026-12-18 10:58:27] pulled off=4000 n=4000 accum=8000
+[2026-12-18 10:58:38] pulled off=8000 n=4000 accum=12000
+[2026-12-18 10:58:44] pulled off=12000 n=2097 accum=14097
+[2026-12-18 10:58:44] task index refreshed (6361 asset tags)
+[2026-12-18 10:58:45] updated dashboard_data.json itr_summary.live
+[2026-12-18 10:58:47]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-18 10:58:48]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-18 10:58 (closed=8939) rc=0 [main ed7cd7b4] ITR live update 2026-12-18 10:58 (closed=8939)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-18 10:58:54]  >> git push OK
+[2026-12-18 10:59:19]  >> published itr_live_state.json (462273 bytes)
+[2026-12-18 10:59:23]  >> platform publish OK (1 file(s) updated, closed=8939)
+[2026-12-18 10:59:23] PAGES PUSH rc=0
+[2026-12-18 10:59:23] cycle OK closed=8939 open=1436 updated=2026-12-18 10:58:45
