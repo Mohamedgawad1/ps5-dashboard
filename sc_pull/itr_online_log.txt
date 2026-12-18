@@ -130573,3 +130573,77 @@ Call log:
 [2026-12-18 08:59:46] LOGGED IN
 [2026-12-18 08:59:46] err off=0: [object Object]
 [2026-12-18 08:59:46] pull retry 3/3 - reloading Switchboard
+[2026-12-18 08:59:50] LOGGED IN
+[2026-12-18 08:59:50] err off=0: [object Object]
+[2026-12-18 08:59:50] cycle got no complete data (fail 3/3)
+[2026-12-18 08:59:50] !! 3 cycles in a row failed - exiting so the watchdog restarts a clean session
+[2026-12-18 08:59:58] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-18 08:59:58] reused the sync's always-open browser (port 9222)
+[2026-12-18 08:59:58] LOGGED IN
+[2026-12-18 08:59:58] err off=0: [object Object]
+[2026-12-18 08:59:58] pull retry 2/3 - reloading Switchboard
+[2026-12-18 09:00:02] LOGGED IN
+[2026-12-18 09:00:02] err off=0: [object Object]
+[2026-12-18 09:00:02] pull retry 3/3 - reloading Switchboard
+[2026-12-18 09:00:07] LOGGED IN
+[2026-12-18 09:00:07] err off=0: [object Object]
+[2026-12-18 09:00:07] cycle got no complete data (fail 1/3)
+[2026-12-18 09:02:07] reused the sync's always-open browser (port 9222)
+[2026-12-18 09:02:07] LOGGED IN
+[2026-12-18 09:02:07] err off=0: [object Object]
+[2026-12-18 09:02:07] pull retry 2/3 - reloading Switchboard
+[2026-12-18 09:02:11] LOGGED IN
+[2026-12-18 09:02:11] err off=0: [object Object]
+[2026-12-18 09:02:11] pull retry 3/3 - reloading Switchboard
+[2026-12-18 09:02:15] LOGGED IN
+[2026-12-18 09:02:15] err off=0: [object Object]
+[2026-12-18 09:02:15] cycle got no complete data (fail 2/3)
+[2026-12-18 09:04:15] reused the sync's always-open browser (port 9222)
+[2026-12-18 09:04:15] LOGGED IN
+[2026-12-18 09:04:15] err off=0: [object Object]
+[2026-12-18 09:04:15] pull retry 2/3 - reloading Switchboard
+[2026-12-18 09:04:19] LOGGED IN
+[2026-12-18 09:04:19] err off=0: [object Object]
+[2026-12-18 09:04:19] pull retry 3/3 - reloading Switchboard
+[2026-12-18 09:04:23] LOGGED IN
+[2026-12-18 09:04:23] err off=0: [object Object]
+[2026-12-18 09:04:23] cycle got no complete data (fail 3/3)
+[2026-12-18 09:04:23] !! 3 cycles in a row failed - exiting so the watchdog restarts a clean session
+[2026-12-18 09:04:31] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-18 09:04:31] reused the sync's always-open browser (port 9222)
+[2026-12-18 09:04:31] LOGGED IN
+[2026-12-18 09:04:31] err off=0: [object Object]
+[2026-12-18 09:04:31] pull retry 2/3 - reloading Switchboard
+[2026-12-18 09:04:36] LOGGED IN
+[2026-12-18 09:04:36] err off=0: [object Object]
+[2026-12-18 09:04:36] pull retry 3/3 - reloading Switchboard
+[2026-12-18 09:04:40] LOGGED IN
+[2026-12-18 09:04:40] err off=0: [object Object]
+[2026-12-18 09:04:40] cycle got no complete data (fail 1/3)
+[2026-12-18 09:06:40] reused the sync's always-open browser (port 9222)
+[2026-12-18 09:06:40] LOGGED IN
+[2026-12-18 09:06:40] err off=0: [object Object]
+[2026-12-18 09:06:40] pull retry 2/3 - reloading Switchboard
+[2026-12-18 09:06:44] LOGGED IN
+[2026-12-18 09:06:44] err off=0: [object Object]
+[2026-12-18 09:06:44] pull retry 3/3 - reloading Switchboard
+[2026-12-18 09:06:48] LOGGED IN
+[2026-12-18 09:06:48] err off=0: [object Object]
+[2026-12-18 09:06:48] cycle got no complete data (fail 2/3)
+[2026-12-18 09:08:48] opened the one pull tab (none was open)
+[2026-12-18 09:08:49] reused the sync's always-open browser (port 9222)
+[2026-12-18 09:08:49] goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-18 09:09:35] session expired -> auto-login
+[2026-12-18 09:09:38] ssologin click: no-btn
+[2026-12-18 09:10:19] post-login goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-18 09:11:19] auto-login attempt 1 still not logged in
+[2026-12-18 09:11:22] ssologin click: no-btn
+[2026-12-18 09:12:02] post-login goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-18 09:13:03] auto-login attempt 2 still not logged in
+[2026-12-18 09:13:06] ssologin click: no-btn
+[2026-12-18 09:13:46] post-login goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-18 09:14:46] auto-login attempt 3 still not logged in
+[2026-12-18 09:19:37] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-18 09:19:38] opened the one pull tab (none was open)
+[2026-12-18 09:19:38] reused the sync's always-open browser (port 9222)
+[2026-12-18 09:19:38] goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
