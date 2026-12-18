@@ -18612,3 +18612,13 @@
 2026-12-18 07:17:04 cloud_auto_update started (interval 300s)
 2026-12-18 07:17:07 [trigger] state changed -> rebuilding downloads+pages
 2026-12-18 07:17:11 >> cloud->DPR
+2026-12-18 07:32:41    [map]   col 9 expected 'WD STATUS' but found ['RECOVERY/ REVISED']
+2026-12-18 07:32:41    [map]   col 10 expected 'EIT' but found ['CPP 1', 'WD STATUS']
+2026-12-18 07:32:41    [map]   col 11 expected 'RFC' but found ['EIT']
+2026-12-18 07:32:41    [map]   col 13 expected 'WD STATUS' but found ['RFC SIGNED DATE']
+2026-12-18 07:32:41    [map] NOT writing RFC values - check the column map first
+2026-12-18 07:32:41    [sync] RFC PROGRESS column map unresolved - skipping the RFC sheet entirely (file left untouched)
+2026-12-18 07:32:41 >> local->DPR
+2026-12-18 07:48:55    [summery-sync] latest = PS-5 COMPLETIONS DPR SUMMARY -17-Dec-2026 (1).xlsx  (edits: 92596 cells / 0 notes)
+2026-12-18 07:48:55      [summery-sync] OK -> 66003 cells, 0 notes written, 15801 skipped (no matching column)
+2026-12-18 07:48:55 >> explorer rebuild
