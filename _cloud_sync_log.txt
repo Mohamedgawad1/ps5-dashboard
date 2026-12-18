@@ -18708,3 +18708,8 @@
 2026-12-18 09:19:20    !! push failed - the live platform was NOT updated
 2026-12-18 09:19:20 !! platform full sync FAILED (rc=1)
 2026-12-18 09:19:20 [done] build in 2373s
+2026-12-18 09:24:20 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-12-18 09:24:20 [trigger] state changed -> rebuilding downloads+pages
+2026-12-18 09:24:20 >> cloud->DPR
+2026-12-18 09:24:21    [cloud] download failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-12-18 09:24:21 >> local->DPR
