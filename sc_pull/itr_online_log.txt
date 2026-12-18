@@ -130122,3 +130122,75 @@ Call log:
 [2026-12-17 17:19:05]  !! publish itr_live_state.json failed: IncompleteRead(581232 bytes read, 56841 more expected)
 [2026-12-17 17:19:05] PAGES PUSH rc=1
 [2026-12-17 17:19:05] cycle OK closed=8936 open=1439 updated=2026-12-17 17:16:23
+[2026-12-17 17:21:06] reused the sync's always-open browser (port 9222)
+[2026-12-17 17:21:06] LOGGED IN
+[2026-12-17 17:21:52] pulled off=0 n=4000 accum=4000
+[2026-12-17 17:22:24] pulled off=4000 n=4000 accum=8000
+[2026-12-17 17:22:56] pulled off=8000 n=4000 accum=12000
+[2026-12-17 17:23:16] pulled off=12000 n=2097 accum=14097
+[2026-12-17 17:23:16] task index refreshed (6361 asset tags)
+[2026-12-17 17:23:17] updated dashboard_data.json itr_summary.live
+[2026-12-17 17:23:18]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-17 17:23:19]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-17 17:23 (closed=8936) rc=0 [main 32784ea8] ITR live update 2026-12-17 17:23 (closed=8936)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-17 17:23:27]  >> git push OK
+[2026-12-17 17:23:54]  >> published itr_live_state.json (462592 bytes)
+[2026-12-17 17:24:01]  >> platform publish OK (1 file(s) updated, closed=8936)
+[2026-12-17 17:24:01] PAGES PUSH rc=0
+[2026-12-17 17:24:01] cycle OK closed=8936 open=1439 updated=2026-12-17 17:23:17
+[2026-12-17 17:26:05] reused the sync's always-open browser (port 9222)
+[2026-12-17 17:26:06] LOGGED IN
+[2026-12-17 17:27:21] pulled off=0 n=4000 accum=4000
+[2026-12-17 17:27:55] pulled off=4000 n=4000 accum=8000
+[2026-12-17 17:28:34] pulled off=8000 n=4000 accum=12000
+[2026-12-17 17:28:51] pulled off=12000 n=2097 accum=14097
+[2026-12-17 17:28:53] task index refreshed (6361 asset tags)
+[2026-12-17 17:28:54] updated dashboard_data.json itr_summary.live
+[2026-12-17 17:28:55]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-17 17:28:55]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-17 17:28 (closed=8936) rc=0 [main 1abdb039] ITR live update 2026-12-17 17:28 (closed=8936)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-17 17:29:04]  >> git push OK
+[2026-12-17 17:29:12]  >> published itr_live_state.json (462592 bytes)
+[2026-12-17 17:29:18]  >> platform publish OK (1 file(s) updated, closed=8936)
+[2026-12-17 17:29:18] PAGES PUSH rc=0
+[2026-12-17 17:29:18] cycle OK closed=8936 open=1439 updated=2026-12-17 17:28:54
+[2026-12-17 17:31:24] closed frozen tab 276620E0 https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-17 17:31:24] pre-cycle cleanup: 1 wedged tab(s) closed
+[2026-12-17 17:31:53] opened the one pull tab (none was open)
+[2026-12-17 17:31:53] reused the sync's always-open browser (port 9222)
+[2026-12-17 17:31:54] LOGGED IN
+[2026-12-17 17:32:20] pulled off=0 n=4000 accum=4000
+[2026-12-18 07:17:30] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-18 07:17:36] no browser on 9222 - skipping this cycle (open SmartCloud and it resumes)
+[2026-12-18 07:17:37] no pull tab this cycle - retrying in 120s
+[2026-12-18 07:17:50] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-18 07:17:58] no browser on 9222 - skipping this cycle (open SmartCloud and it resumes)
+[2026-12-18 07:18:00] no pull tab this cycle - retrying in 120s
+[2026-12-18 07:19:07] opened the one pull tab (none was open)
+[2026-12-18 07:19:07] reused the sync's always-open browser (port 9222)
+[2026-12-18 07:20:03] session expired -> auto-login
+[2026-12-18 07:20:10] ssologin click: ok
+[2026-12-18 07:20:20] sso handoff -> verify password page
+[2026-12-18 07:20:23] verify submit: submitted
+[2026-12-18 07:22:10] auto-login attempt 1 still not logged in
+[2026-12-18 07:22:10] pull attempt 1 crashed: Page.wait_for_timeout: Target page, context or browser has been closed
+[2026-12-18 07:22:10] pull retry 2/3 - reloading Switchboard
+[2026-12-18 07:22:10] cycle got no complete data (fail 1/3)
+[2026-12-18 07:24:19] opened the one pull tab (none was open)
+[2026-12-18 07:24:20] reused the sync's always-open browser (port 9222)
+[2026-12-18 07:24:20] LOGGED IN
+[2026-12-18 07:24:57] pulled off=0 n=4000 accum=4000
+[2026-12-18 07:25:09] pulled off=4000 n=4000 accum=8000
+[2026-12-18 07:25:29] pulled off=8000 n=4000 accum=12000
+[2026-12-18 07:25:45] pulled off=12000 n=2097 accum=14097
+[2026-12-18 07:25:46] task index refreshed (6361 asset tags)
+[2026-12-18 07:25:46] milestone_map: 290 subsystems
+[2026-12-18 07:25:48] updated dashboard_data.json itr_summary.live
+[2026-12-18 07:26:02]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-18 07:26:03]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-18 07:26 (closed=8938) rc=0 [main 7c44b909] ITR live update 2026-12-18 07:26 (closed=8938)
+ 1 file changed, 46 insertions(+), 65 deletions(-)
+[2026-12-18 07:26:13]  >> git push OK
+[2026-12-18 07:26:20]  >> published itr_live_state.json (462144 bytes)
+[2026-12-18 07:26:24]  >> platform publish OK (1 file(s) updated, closed=8938)
+[2026-12-18 07:26:24] PAGES PUSH rc=0
+[2026-12-18 07:26:24] cycle OK closed=8938 open=1437 updated=2026-12-18 07:25:48
