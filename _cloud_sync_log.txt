@@ -18810,3 +18810,26 @@
 2026-12-18 11:17:57    [map] NOT writing RFC values - check the column map first
 2026-12-18 11:17:57    [sync] RFC PROGRESS column map unresolved - skipping the RFC sheet entirely (file left untouched)
 2026-12-18 11:17:57 >> local->DPR
+2026-12-18 11:42:47    [summery-sync] latest = PS-5 COMPLETIONS DPR SUMMARY -17-Dec-2026 (1).xlsx  (edits: 92645 cells / 0 notes)
+2026-12-18 11:42:47      [summery-sync] OK -> 66021 cells, 0 notes written, 15801 skipped (no matching column)
+2026-12-18 11:42:47 >> explorer rebuild
+2026-12-18 11:44:38      OV itr   : ovTasks_TestsPlanned_1369.xlsx -> 14101+9676 rows, 16775 updates
+2026-12-18 11:44:38      Punch rows: 5393 | ITR rows: 23777 | RFC: 273 | Miles: 292
+2026-12-18 11:44:38      Subsystems: 294 | max punch/sub: 197 | max itr/sub: 1153
+2026-12-18 11:44:38      Carry-over: 0 notes, 0 colored rows, 24797 pinned cells
+2026-12-18 11:44:38    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 SUBSYSTEM EXPLORER.xlsx
+2026-12-18 11:44:38    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\subsystem_explorer.html
+2026-12-18 11:44:38 >> dashboard xlsm
+2026-12-18 11:48:31    Source : C:\Users\mylap\Downloads\PS-5 COMPLETIONS DPR SUMMARY -17-Dec-2026 (1).xlsx
+2026-12-18 11:48:31      ITR rows 12 | Punch disc 10 | Miles 292 | Detail P 5393 | Detail I 23777 | RFC 273
+2026-12-18 11:48:31      Carry-over: dash 1 notes | detail 0 notes | 1 colored rows | 0 platform colors | 24861 pinned cells
+2026-12-18 11:48:31    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 DPR DASHBOARD.xlsm
+2026-12-18 11:48:31 >> platform full sync
+2026-12-18 11:56:24    >>> git commit / pull --rebase / push
+2026-12-18 11:56:24      committed the new build
+2026-12-18 11:56:24      rebased on origin/main
+2026-12-18 11:56:24      pushed to origin/main
+2026-12-18 11:56:24    
+2026-12-18 11:56:24    DONE - platform online + all downloads synced.
+2026-12-18 11:56:24 [mirror] PAGES -> _files
+2026-12-18 11:56:24 [done] build in 3552s
