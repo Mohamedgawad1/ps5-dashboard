@@ -18937,3 +18937,25 @@
 2026-12-18 14:13:46 [done] build in 0s (deferred)
 2026-12-18 14:17:46 [trigger] retrying postponed build
 2026-12-18 14:17:46 >> cloud->DPR
+2026-12-18 14:26:04    [map]   col 9 expected 'WD STATUS' but found ['RECOVERY/ REVISED']
+2026-12-18 14:26:04    [map]   col 10 expected 'EIT' but found ['CPP 1', 'WD STATUS']
+2026-12-18 14:26:04    [map]   col 11 expected 'RFC' but found ['EIT']
+2026-12-18 14:26:04    [map]   col 13 expected 'WD STATUS' but found ['RFC SIGNED DATE']
+2026-12-18 14:26:04    [map] NOT writing RFC values - check the column map first
+2026-12-18 14:26:04    [sync] RFC PROGRESS column map unresolved - skipping the RFC sheet entirely (file left untouched)
+2026-12-18 14:26:04 >> local->DPR
+2026-12-18 14:32:33    [summery-sync] latest = PS-5 COMPLETIONS DPR SUMMARY -18-Dec-2026.xlsx  (edits: 92874 cells / 0 notes)
+2026-12-18 14:32:33      [summery-sync] OK -> 66226 cells, 0 notes written, 15799 skipped (no matching column)
+2026-12-18 14:32:33 >> explorer rebuild
+2026-12-18 14:34:20      OV itr   : ovTasks_TestsPlanned_1369.xlsx -> 14101+9674 rows, 16747 updates
+2026-12-18 14:34:20      Punch rows: 5391 | ITR rows: 23775 | RFC: 273 | Miles: 292
+2026-12-18 14:34:20      Subsystems: 294 | max punch/sub: 197 | max itr/sub: 1153
+2026-12-18 14:34:20      Carry-over: 0 notes, 0 colored rows, 24861 pinned cells
+2026-12-18 14:34:20    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 SUBSYSTEM EXPLORER.xlsx
+2026-12-18 14:34:20    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\subsystem_explorer.html
+2026-12-18 14:34:20 >> dashboard xlsm
+2026-12-18 14:37:23    Source : C:\Users\mylap\Downloads\PS-5 COMPLETIONS DPR SUMMARY -18-Dec-2026.xlsx
+2026-12-18 14:37:23      ITR rows 12 | Punch disc 10 | Miles 292 | Detail P 5391 | Detail I 23775 | RFC 273
+2026-12-18 14:37:23      Carry-over: dash 1 notes | detail 0 notes | 1 colored rows | 0 platform colors | 24861 pinned cells
+2026-12-18 14:37:23    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 DPR DASHBOARD.xlsm
+2026-12-18 14:37:23 >> platform full sync
