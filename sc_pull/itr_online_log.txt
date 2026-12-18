@@ -130395,3 +130395,58 @@ Call log:
 [2026-12-18 08:12:49] ssologin click: no-btn
 [2026-12-18 08:13:30] post-login goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
 [2026-12-18 08:14:30] auto-login attempt 3 still not logged in
+[2026-12-18 08:23:32] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-18 08:23:42] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-18 08:23:43] opened the one pull tab (none was open)
+[2026-12-18 08:23:43] reused the sync's always-open browser (port 9222)
+[2026-12-18 08:23:43] goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-18 08:24:29] session expired -> auto-login
+[2026-12-18 08:24:32] ssologin click: no-btn
+[2026-12-18 08:25:12] post-login goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-18 08:26:13] auto-login attempt 1 still not logged in
+[2026-12-18 08:26:16] ssologin click: no-btn
+[2026-12-18 08:26:56] post-login goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-18 08:27:57] auto-login attempt 2 still not logged in
+[2026-12-18 08:28:00] ssologin click: no-btn
+[2026-12-18 08:28:40] post-login goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-18 08:29:40] auto-login attempt 3 still not logged in
+[2026-12-18 08:34:27] LOGGED IN
+[2026-12-18 08:34:51] pulled off=0 n=4000 accum=4000
+[2026-12-18 08:35:02] pulled off=4000 n=4000 accum=8000
+[2026-12-18 08:35:10] pulled off=8000 n=4000 accum=12000
+[2026-12-18 08:35:18] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-18 08:35:23] opened the one pull tab (none was open)
+[2026-12-18 08:35:23] reused the sync's always-open browser (port 9222)
+[2026-12-18 08:35:23] LOGGED IN
+[2026-12-18 08:35:32] pulled off=0 n=4000 accum=4000
+[2026-12-18 08:35:41] pulled off=4000 n=4000 accum=8000
+[2026-12-18 08:35:51] pulled off=8000 n=4000 accum=12000
+[2026-12-18 08:35:55] pulled off=12000 n=2097 accum=14097
+[2026-12-18 08:35:56] task index refreshed (6361 asset tags)
+[2026-12-18 08:35:56] milestone_map: 290 subsystems
+[2026-12-18 08:35:56] updated dashboard_data.json itr_summary.live
+[2026-12-18 08:35:58]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-18 08:35:59]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-18 08:35 (closed=8939) rc=0 [main e25be3c6] ITR live update 2026-12-18 08:35 (closed=8939)
+ 1 file changed, 23 insertions(+), 23 deletions(-)
+[2026-12-18 08:36:07]  >> git push OK
+[2026-12-18 08:36:15]  >> published itr_live_state.json (462143 bytes)
+[2026-12-18 08:36:20]  >> platform publish OK (1 file(s) updated, closed=8939)
+[2026-12-18 08:36:20] PAGES PUSH rc=0
+[2026-12-18 08:36:20] cycle OK closed=8939 open=1436 updated=2026-12-18 08:35:56
+[2026-12-18 08:38:27] opened the one pull tab (none was open)
+[2026-12-18 08:38:27] reused the sync's always-open browser (port 9222)
+[2026-12-18 08:38:27] LOGGED IN
+[2026-12-18 08:38:37] pulled off=0 n=4000 accum=4000
+[2026-12-18 08:38:56] pulled off=4000 n=4000 accum=8000
+[2026-12-18 08:39:15] pulled off=8000 n=4000 accum=12000
+[2026-12-18 08:39:26] pulled off=12000 n=2097 accum=14097
+[2026-12-18 08:39:26] task index refreshed (6361 asset tags)
+[2026-12-18 08:39:26] updated dashboard_data.json itr_summary.live
+[2026-12-18 08:39:28]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-18 08:39:28]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-18 08:39 (closed=8938) rc=0 [main 16dbcf67] ITR live update 2026-12-18 08:39 (closed=8938)
+ 1 file changed, 29 insertions(+), 29 deletions(-)
+[2026-12-18 08:39:34]  >> git push OK
+[2026-12-18 08:39:43]  >> published itr_live_state.json (462174 bytes)
+[2026-12-18 08:39:46]  >> platform publish OK (1 file(s) updated, closed=8938)
+[2026-12-18 08:39:46] PAGES PUSH rc=0
+[2026-12-18 08:39:46] cycle OK closed=8938 open=1437 updated=2026-12-18 08:39:26
