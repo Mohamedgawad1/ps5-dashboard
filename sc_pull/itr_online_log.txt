@@ -132507,3 +132507,100 @@ Call log:
 [2026-12-19 07:41:31]  >> platform publish OK (1 file(s) updated, closed=8954)
 [2026-12-19 07:41:31] PAGES PUSH rc=0
 [2026-12-19 07:41:31] cycle OK closed=8954 open=1421 updated=2026-12-19 07:41:14
+[2026-12-19 07:43:31] reused the sync's always-open browser (port 9222)
+[2026-12-19 07:43:31] LOGGED IN
+[2026-12-19 07:43:31] err off=0: [object Object]
+[2026-12-19 07:43:31] pull retry 2/3 - reloading Switchboard
+[2026-12-19 07:43:35] LOGGED IN
+[2026-12-19 07:43:35] err off=0: [object Object]
+[2026-12-19 07:43:35] pull retry 3/3 - reloading Switchboard
+[2026-12-19 07:43:39] LOGGED IN
+[2026-12-19 07:43:39] err off=0: [object Object]
+[2026-12-19 07:43:39] cycle got no complete data (fail 1/3)
+[2026-12-19 07:45:39] reused the sync's always-open browser (port 9222)
+[2026-12-19 07:45:40] LOGGED IN
+[2026-12-19 07:45:40] err off=0: [object Object]
+[2026-12-19 07:45:40] pull retry 2/3 - reloading Switchboard
+[2026-12-19 07:45:44] LOGGED IN
+[2026-12-19 07:45:44] err off=0: [object Object]
+[2026-12-19 07:45:44] pull retry 3/3 - reloading Switchboard
+[2026-12-19 07:45:48] LOGGED IN
+[2026-12-19 07:45:48] err off=0: [object Object]
+[2026-12-19 07:45:48] cycle got no complete data (fail 2/3)
+[2026-12-19 07:47:48] reused the sync's always-open browser (port 9222)
+[2026-12-19 07:47:48] LOGGED IN
+[2026-12-19 07:47:48] err off=0: [object Object]
+[2026-12-19 07:47:48] pull retry 2/3 - reloading Switchboard
+[2026-12-19 07:47:52] LOGGED IN
+[2026-12-19 07:47:52] err off=0: [object Object]
+[2026-12-19 07:47:52] pull retry 3/3 - reloading Switchboard
+[2026-12-19 07:47:56] LOGGED IN
+[2026-12-19 07:47:56] err off=0: [object Object]
+[2026-12-19 07:47:56] cycle got no complete data (fail 3/3)
+[2026-12-19 07:47:56] !! 3 cycles in a row failed - exiting so the watchdog restarts a clean session
+[2026-12-19 07:48:05] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-19 07:48:11] closed frozen tab 82D2B23D https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-19 07:48:11] pre-cycle cleanup: 1 wedged tab(s) closed
+[2026-12-19 07:48:12] reused the sync's always-open browser (port 9222)
+[2026-12-19 07:48:12] LOGGED IN
+[2026-12-19 07:48:12] err off=0: [object Object]
+[2026-12-19 07:48:12] pull retry 2/3 - reloading Switchboard
+[2026-12-19 07:48:16] LOGGED IN
+[2026-12-19 07:48:16] err off=0: [object Object]
+[2026-12-19 07:48:16] pull retry 3/3 - reloading Switchboard
+[2026-12-19 07:48:20] LOGGED IN
+[2026-12-19 07:48:20] err off=0: [object Object]
+[2026-12-19 07:48:20] cycle got no complete data (fail 1/3)
+[2026-12-19 07:50:20] reused the sync's always-open browser (port 9222)
+[2026-12-19 07:50:20] LOGGED IN
+[2026-12-19 07:50:20] err off=0: [object Object]
+[2026-12-19 07:50:20] pull retry 2/3 - reloading Switchboard
+[2026-12-19 07:50:24] LOGGED IN
+[2026-12-19 07:50:24] err off=0: [object Object]
+[2026-12-19 07:50:24] pull retry 3/3 - reloading Switchboard
+[2026-12-19 07:50:28] LOGGED IN
+[2026-12-19 07:50:28] err off=0: [object Object]
+[2026-12-19 07:50:28] cycle got no complete data (fail 2/3)
+[2026-12-19 07:52:29] reused the sync's always-open browser (port 9222)
+[2026-12-19 07:52:29] LOGGED IN
+[2026-12-19 07:52:41] pulled off=0 n=4000 accum=4000
+[2026-12-19 07:52:51] pulled off=4000 n=4000 accum=8000
+[2026-12-19 07:53:01] pulled off=8000 n=4000 accum=12000
+[2026-12-19 07:53:08] pulled off=12000 n=2097 accum=14097
+[2026-12-19 07:53:08] task index refreshed (6361 asset tags)
+[2026-12-19 07:53:08] milestone_map: 290 subsystems
+[2026-12-19 07:53:10] updated dashboard_data.json itr_summary.live
+[2026-12-19 07:53:15]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-19 07:53:16]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-19 07:53 (closed=8954) rc=0 [main 10ddd11a] ITR live update 2026-12-19 07:53 (closed=8954)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-19 07:53:22]  >> git push OK
+[2026-12-19 07:53:27]  >> published itr_live_state.json (462074 bytes)
+[2026-12-19 07:53:31]  >> platform publish OK (1 file(s) updated, closed=8954)
+[2026-12-19 07:53:31] PAGES PUSH rc=0
+[2026-12-19 07:53:31] cycle OK closed=8954 open=1421 updated=2026-12-19 07:53:09
+[2026-12-19 07:55:31] reused the sync's always-open browser (port 9222)
+[2026-12-19 07:55:31] LOGGED IN
+[2026-12-19 07:55:40] pulled off=0 n=4000 accum=4000
+[2026-12-19 07:55:49] pulled off=4000 n=4000 accum=8000
+[2026-12-19 07:55:59] pulled off=8000 n=4000 accum=12000
+[2026-12-19 07:56:05] pulled off=12000 n=2097 accum=14097
+[2026-12-19 07:56:05] task index refreshed (6361 asset tags)
+[2026-12-19 07:56:07] updated dashboard_data.json itr_summary.live
+[2026-12-19 07:56:09]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-19 07:56:10]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-19 07:56 (closed=8954) rc=0 [main 2fa1296e] ITR live update 2026-12-19 07:56 (closed=8954)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-19 07:56:17]  >> git push OK
+[2026-12-19 07:56:24]  >> published itr_live_state.json (462074 bytes)
+[2026-12-19 07:56:27]  >> platform publish OK (1 file(s) updated, closed=8954)
+[2026-12-19 07:56:27] PAGES PUSH rc=0
+[2026-12-19 07:56:27] cycle OK closed=8954 open=1421 updated=2026-12-19 07:56:07
+[2026-12-19 07:58:27] reused the sync's always-open browser (port 9222)
+[2026-12-19 07:58:27] LOGGED IN
+[2026-12-19 07:58:27] err off=0: [object Object]
+[2026-12-19 07:58:27] pull retry 2/3 - reloading Switchboard
+[2026-12-19 07:58:31] LOGGED IN
+[2026-12-19 07:58:31] err off=0: [object Object]
+[2026-12-19 07:58:31] pull retry 3/3 - reloading Switchboard
+[2026-12-19 07:58:35] LOGGED IN
+[2026-12-19 07:58:35] err off=0: [object Object]
+[2026-12-19 07:58:35] cycle got no complete data (fail 1/3)
