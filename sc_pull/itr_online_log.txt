@@ -134179,3 +134179,21 @@ Call log:
 [2026-12-19 15:18:30] ssologin click: ok
 [2026-12-19 15:18:40] sso handoff -> verify password page
 [2026-12-19 15:18:43] verify submit: submitted
+[2026-12-19 15:20:28] auto-login attempt 3 still not logged in
+[2026-12-19 15:28:05] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-19 15:28:20] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-19 15:28:24] opened the one pull tab (none was open)
+[2026-12-19 15:28:24] reused the sync's always-open browser (port 9222)
+[2026-12-19 15:29:13] session expired -> auto-login
+[2026-12-19 15:29:16] ssologin click: ok
+[2026-12-19 15:29:26] sso handoff -> verify password page
+[2026-12-19 15:29:29] verify submit: submitted
+[2026-12-19 15:31:16] auto-login attempt 1 still not logged in
+[2026-12-19 15:31:23] ssologin click: ok
+[2026-12-19 15:31:33] sso handoff -> verify password page
+[2026-12-19 15:31:35] verify submit: no-submit
+[2026-12-19 15:32:19] post-login goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-19 15:33:21] auto-login attempt 2 still not logged in
+[2026-12-19 15:33:24] ssologin click: no-btn
+[2026-12-19 15:34:04] post-login goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
+[2026-12-19 15:35:04] auto-login attempt 3 still not logged in
