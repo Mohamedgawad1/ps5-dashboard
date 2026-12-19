@@ -134197,3 +134197,25 @@ Call log:
 [2026-12-19 15:33:24] ssologin click: no-btn
 [2026-12-19 15:34:04] post-login goto err: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashbo
 [2026-12-19 15:35:04] auto-login attempt 3 still not logged in
+[2026-12-19 15:43:11] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-19 15:43:20] opened the one pull tab (none was open)
+[2026-12-19 15:43:20] reused the sync's always-open browser (port 9222)
+[2026-12-19 15:44:10] session expired -> auto-login
+[2026-12-19 15:44:14] ssologin click: ok
+[2026-12-19 15:46:14] auto-login attempt 1 still not logged in
+[2026-12-19 15:46:18] ssologin click: ok
+[2026-12-19 15:46:28] sso handoff -> verify password page
+[2026-12-19 15:46:31] verify submit: submitted
+[2026-12-19 15:48:17] auto-login attempt 2 still not logged in
+[2026-12-19 15:48:21] ssologin click: ok
+[2026-12-19 15:48:31] sso handoff -> verify password page
+[2026-12-19 15:48:34] verify submit: submitted
+[2026-12-19 15:50:19] auto-login attempt 3 still not logged in
+[2026-12-19 15:58:11] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-19 15:58:26] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-19 15:58:30] opened the one pull tab (none was open)
+[2026-12-19 15:58:30] reused the sync's always-open browser (port 9222)
+[2026-12-19 15:59:19] session expired -> auto-login
+[2026-12-19 15:59:25] ssologin click: ok
+[2026-12-19 15:59:35] sso handoff -> verify password page
+[2026-12-19 15:59:37] verify submit: submitted
