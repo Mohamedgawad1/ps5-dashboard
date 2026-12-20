@@ -136399,3 +136399,47 @@ Call log:
 [2026-12-20 16:18:48]  >> platform publish OK (1 file(s) updated, closed=8964)
 [2026-12-20 16:18:48] PAGES PUSH rc=0
 [2026-12-20 16:18:48] cycle OK closed=8964 open=1411 updated=2026-12-20 16:18:25
+[2026-12-20 16:20:48] reused the sync's always-open browser (port 9222)
+[2026-12-20 16:20:48] LOGGED IN
+[2026-12-20 16:22:07] pulled off=0 n=4000 accum=4000
+[2026-12-20 16:23:01] pulled off=4000 n=4000 accum=8000
+[2026-12-20 16:24:14] pulled off=8000 n=4000 accum=12000
+[2026-12-20 16:24:55] pulled off=12000 n=2097 accum=14097
+[2026-12-20 16:24:55] task index refreshed (6361 asset tags)
+[2026-12-20 16:24:56] updated dashboard_data.json itr_summary.live
+[2026-12-20 16:24:57]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-20 16:24:57]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-20 16:24 (closed=8964) rc=0 [main cf1092fe] ITR live update 2026-12-20 16:24 (closed=8964)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-20 16:25:04]  >> git push OK
+[2026-12-20 16:25:13]  >> published itr_live_state.json (462036 bytes)
+[2026-12-20 16:25:19]  >> platform publish OK (1 file(s) updated, closed=8964)
+[2026-12-20 16:25:19] PAGES PUSH rc=0
+[2026-12-20 16:25:19] cycle OK closed=8964 open=1411 updated=2026-12-20 16:24:56
+[2026-12-20 16:27:21] reused the sync's always-open browser (port 9222)
+[2026-12-20 16:27:21] LOGGED IN
+[2026-12-20 16:28:38] pulled off=0 n=4000 accum=4000
+[2026-12-20 16:29:51] pulled off=4000 n=4000 accum=8000
+[2026-12-20 16:31:17] pulled off=8000 n=4000 accum=12000
+[2026-12-20 16:31:50] pulled off=12000 n=2097 accum=14097
+[2026-12-20 16:31:52] task index refreshed (6361 asset tags)
+[2026-12-20 16:31:53] updated dashboard_data.json itr_summary.live
+[2026-12-20 16:31:57]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-20 16:31:57]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-20 16:31 (closed=8964) rc=0 [main c2c0cbfe] ITR live update 2026-12-20 16:31 (closed=8964)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-20 16:32:04]  >> git push OK
+[2026-12-20 16:32:11]  >> published itr_live_state.json (462036 bytes)
+[2026-12-20 16:32:20]  >> platform publish OK (1 file(s) updated, closed=8964)
+[2026-12-20 16:32:20] PAGES PUSH rc=0
+[2026-12-20 16:32:20] cycle OK closed=8964 open=1411 updated=2026-12-20 16:31:53
+[2026-12-20 16:34:26] target list err: timed out
+[2026-12-20 16:34:47] reuse failed: BrowserType.connect_over_cdp: Timeout 20000ms exceeded.
+Call log:
+  -  -> deep frozen-tab check
+[2026-12-20 16:34:57] closed pull tab (will reopen) 9B29ABAF https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-20 16:35:04] closed frozen tab 6265D09F https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-20 16:35:29] opened the one pull tab (none was open)
+[2026-12-20 16:35:29] reused the sync's always-open browser (port 9222)
+[2026-12-20 16:35:31] LOGGED IN
+[2026-12-20 16:37:16] pulled off=0 n=4000 accum=4000
+[2026-12-20 16:38:56] pulled off=4000 n=4000 accum=8000
+[2026-12-20 16:40:21] pulled off=8000 n=4000 accum=12000
