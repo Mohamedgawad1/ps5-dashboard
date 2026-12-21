@@ -19957,3 +19957,26 @@
 2026-12-20 17:08:02 [done] build in 2894s
 2026-12-20 17:13:05 [trigger] state changed -> rebuilding downloads+pages
 2026-12-20 17:13:05 >> cloud->DPR
+2026-12-20 17:30:13    [map]   col 9 expected 'WD STATUS' but found ['RECOVERY/ REVISED']
+2026-12-20 17:30:13    [map]   col 10 expected 'EIT' but found ['CPP 1', 'WD STATUS']
+2026-12-20 17:30:13    [map]   col 11 expected 'RFC' but found ['EIT']
+2026-12-20 17:30:13    [map]   col 13 expected 'WD STATUS' but found ['RFC SIGNED DATE']
+2026-12-20 17:30:13    [map] NOT writing RFC values - check the column map first
+2026-12-20 17:30:13    [sync] RFC PROGRESS column map unresolved - skipping the RFC sheet entirely (file left untouched)
+2026-12-20 17:30:13 >> local->DPR
+2026-12-20 17:37:09 !! local->DPR FAILED (rc=1073807364)
+2026-12-20 17:37:09 >> explorer rebuild
+2026-12-20 17:37:11    !! C:\Users\mylap\OneDrive\Desktop\dashboard\punch_itr_explorer.py:1201: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
+2026-12-20 17:37:11    !!   const doneI=s=>{s=String(s||'').trim();if(/to\s*be/i.test(s))return false;return /^comp/i.test(s)||/^closed$/i.test(s);};
+2026-12-20 17:37:11 !! explorer rebuild FAILED (rc=3221226091)
+2026-12-20 17:37:11 >> dashboard xlsm
+2026-12-20 17:37:12 !! dashboard xlsm FAILED (rc=3221226091)
+2026-12-20 17:37:12 >> platform full sync
+2026-12-20 17:37:12    >>> C:\Python315\python.exe rebuild_data.py
+2026-12-20 17:37:12    !! FAILED: ['C:\\Python315\\python.exe', 'rebuild_data.py'] exit 3221226091
+2026-12-20 17:37:12 !! platform full sync FAILED (rc=3221226091)
+2026-12-20 17:37:12 [done] build in 1448s
+2026-12-21 07:24:28 ==================================================
+2026-12-21 07:24:28 cloud_auto_update started (interval 300s)
+2026-12-21 07:24:29 [trigger] state changed -> rebuilding downloads+pages
+2026-12-21 07:24:29 >> cloud->DPR
