@@ -136714,3 +136714,42 @@ Call log:
 [2026-12-21 07:52:13]  >> platform publish OK (1 file(s) updated, closed=8971)
 [2026-12-21 07:52:13] PAGES PUSH rc=0
 [2026-12-21 07:52:13] cycle OK closed=8971 open=1404 updated=2026-12-21 07:51:41
+[2026-12-21 07:54:14] reused the sync's always-open browser (port 9222)
+[2026-12-21 07:54:14] LOGGED IN
+[2026-12-21 07:54:38] pulled off=0 n=4000 accum=4000
+[2026-12-21 07:55:03] pulled off=4000 n=4000 accum=8000
+[2026-12-21 07:55:22] pulled off=8000 n=4000 accum=12000
+[2026-12-21 07:55:36] pulled off=12000 n=2097 accum=14097
+[2026-12-21 07:55:37] task index refreshed (6361 asset tags)
+[2026-12-21 07:55:38] updated dashboard_data.json itr_summary.live
+[2026-12-21 07:55:42]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-21 07:55:43]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-21 07:55 (closed=8971) rc=0 [main 48f3ed8f] ITR live update 2026-12-21 07:55 (closed=8971)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-21 07:55:50]  >> git push OK
+[2026-12-21 07:55:55]  >> published itr_live_state.json (461965 bytes)
+[2026-12-21 07:55:59]  >> platform publish OK (1 file(s) updated, closed=8971)
+[2026-12-21 07:55:59] PAGES PUSH rc=0
+[2026-12-21 07:55:59] cycle OK closed=8971 open=1404 updated=2026-12-21 07:55:37
+[2026-12-21 07:58:01] reused the sync's always-open browser (port 9222)
+[2026-12-21 07:58:01] LOGGED IN
+[2026-12-21 07:58:22] pulled off=0 n=4000 accum=4000
+[2026-12-21 07:58:44] pulled off=4000 n=4000 accum=8000
+[2026-12-21 07:59:12] pulled off=8000 n=4000 accum=12000
+[2026-12-21 07:59:17] err off=12000: [object Object]
+[2026-12-21 07:59:17] pull retry 2/3 - reloading Switchboard
+[2026-12-21 07:59:22] LOGGED IN
+[2026-12-21 07:59:23] err off=0: [object Object]
+[2026-12-21 07:59:23] pull retry 3/3 - reloading Switchboard
+[2026-12-21 07:59:27] LOGGED IN
+[2026-12-21 07:59:27] err off=0: [object Object]
+[2026-12-21 07:59:27] cycle got no complete data (fail 1/3)
+[2026-12-21 08:01:28] reused the sync's always-open browser (port 9222)
+[2026-12-21 08:01:28] LOGGED IN
+[2026-12-21 08:01:28] err off=0: [object Object]
+[2026-12-21 08:01:28] pull retry 2/3 - reloading Switchboard
+[2026-12-21 08:01:32] LOGGED IN
+[2026-12-21 08:01:32] err off=0: [object Object]
+[2026-12-21 08:01:32] pull retry 3/3 - reloading Switchboard
+[2026-12-21 08:01:36] LOGGED IN
+[2026-12-21 08:01:36] err off=0: [object Object]
+[2026-12-21 08:01:36] cycle got no complete data (fail 2/3)
