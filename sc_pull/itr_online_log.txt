@@ -137734,3 +137734,57 @@ Call log:
 [2026-12-21 15:59:23]  >> platform publish OK (1 file(s) updated, closed=8971)
 [2026-12-21 15:59:23] PAGES PUSH rc=0
 [2026-12-21 15:59:23] cycle OK closed=8971 open=1404 updated=2026-12-21 15:58:43
+[2026-12-21 16:01:23] reused the sync's always-open browser (port 9222)
+[2026-12-21 16:01:23] LOGGED IN
+[2026-12-21 16:02:39] pulled off=0 n=4000 accum=4000
+[2026-12-21 16:03:54] pulled off=4000 n=4000 accum=8000
+[2026-12-21 16:05:07] pulled off=8000 n=4000 accum=12000
+[2026-12-21 16:05:44] pulled off=12000 n=2097 accum=14097
+[2026-12-21 16:05:44] task index refreshed (6361 asset tags)
+[2026-12-21 16:05:45] updated dashboard_data.json itr_summary.live
+[2026-12-21 16:05:45]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-21 16:05:46]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-21 16:05 (closed=8971) rc=0 [main 91e21f5d] ITR live update 2026-12-21 16:05 (closed=8971)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-21 16:05:52]  >> git push OK
+[2026-12-21 16:06:17]  >> published itr_live_state.json (461965 bytes)
+[2026-12-21 16:06:22]  >> platform publish OK (1 file(s) updated, closed=8971)
+[2026-12-21 16:06:22] PAGES PUSH rc=0
+[2026-12-21 16:06:22] cycle OK closed=8971 open=1404 updated=2026-12-21 16:05:45
+[2026-12-21 16:08:22] reused the sync's always-open browser (port 9222)
+[2026-12-21 16:08:22] LOGGED IN
+[2026-12-21 16:09:27] pulled off=0 n=4000 accum=4000
+[2026-12-21 16:10:43] pulled off=4000 n=4000 accum=8000
+[2026-12-21 16:11:53] pulled off=8000 n=4000 accum=12000
+[2026-12-21 16:12:37] pulled off=12000 n=2097 accum=14097
+[2026-12-21 16:12:37] task index refreshed (6361 asset tags)
+[2026-12-21 16:12:38] updated dashboard_data.json itr_summary.live
+[2026-12-21 16:12:39]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-21 16:12:39]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-21 16:12 (closed=8971) rc=0 [main 9651942a] ITR live update 2026-12-21 16:12 (closed=8971)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-21 16:12:47]  >> git push OK
+[2026-12-21 16:12:53]  >> published itr_live_state.json (461965 bytes)
+[2026-12-21 16:12:57]  >> platform publish OK (1 file(s) updated, closed=8971)
+[2026-12-21 16:12:57] PAGES PUSH rc=0
+[2026-12-21 16:12:57] cycle OK closed=8971 open=1404 updated=2026-12-21 16:12:37
+[2026-12-21 16:53:30] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-21 16:53:31] reused the sync's always-open browser (port 9222)
+[2026-12-21 16:53:31] LOGGED IN
+[2026-12-21 16:53:33] err off=0: [object Object]
+[2026-12-21 16:53:33] pull retry 2/3 - reloading Switchboard
+[2026-12-21 16:53:37] goto err: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDa
+[2026-12-21 16:53:53] LOGGED IN
+[2026-12-21 16:54:55] pulled off=0 n=4000 accum=4000
+[2026-12-21 16:56:04] pulled off=4000 n=4000 accum=8000
+[2026-12-21 16:56:17] pulled off=8000 n=4000 accum=12000
+[2026-12-21 16:56:26] pulled off=12000 n=2097 accum=14097
+[2026-12-21 16:56:26] task index refreshed (6361 asset tags)
+[2026-12-21 16:56:26] milestone_map: 290 subsystems
+[2026-12-21 16:56:27] updated dashboard_data.json itr_summary.live
+[2026-12-21 16:56:28]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-21 16:56:28]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-21 16:56 (closed=8971) rc=0 [main 40d1aa08] ITR live update 2026-12-21 16:56 (closed=8971)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-21 16:56:34]  >> git push OK
+[2026-12-21 16:56:44]  >> published itr_live_state.json (461965 bytes)
+[2026-12-21 16:56:51]  >> platform publish OK (1 file(s) updated, closed=8971)
+[2026-12-21 16:56:51] PAGES PUSH rc=0
+[2026-12-21 16:56:51] cycle OK closed=8971 open=1404 updated=2026-12-21 16:56:27
