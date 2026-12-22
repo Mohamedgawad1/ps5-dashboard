@@ -139819,3 +139819,51 @@ Call log:
 [2026-12-22 15:58:57] reused the sync's always-open browser (port 9222)
 [2026-12-22 15:58:57] LOGGED IN
 [2026-12-22 16:00:00] pulled off=0 n=4000 accum=4000
+[2026-12-22 16:01:13] pulled off=4000 n=4000 accum=8000
+[2026-12-22 16:02:26] pulled off=8000 n=4000 accum=12000
+[2026-12-22 16:03:00] pulled off=12000 n=2103 accum=14103
+[2026-12-22 16:03:00] task index refreshed (6361 asset tags)
+[2026-12-22 16:03:01] updated dashboard_data.json itr_summary.live
+[2026-12-22 16:03:02]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-22 16:03:02]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-22 16:03 (closed=8971) rc=0 [main b323e6c3] ITR live update 2026-12-22 16:03 (closed=8971)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-22 16:03:09]  >> git push OK
+[2026-12-22 16:03:26]  >> published itr_live_state.json (462143 bytes)
+[2026-12-22 16:03:30]  >> platform publish OK (1 file(s) updated, closed=8971)
+[2026-12-22 16:03:30] PAGES PUSH rc=0
+[2026-12-22 16:03:30] cycle OK closed=8971 open=1410 updated=2026-12-22 16:03:01
+[2026-12-22 16:05:30] reused the sync's always-open browser (port 9222)
+[2026-12-22 16:05:30] LOGGED IN
+[2026-12-22 16:06:49] pulled off=0 n=4000 accum=4000
+[2026-12-22 16:08:08] pulled off=4000 n=4000 accum=8000
+[2026-12-22 16:09:24] pulled off=8000 n=4000 accum=12000
+[2026-12-22 16:09:58] pulled off=12000 n=2103 accum=14103
+[2026-12-22 16:09:59] task index refreshed (6361 asset tags)
+[2026-12-22 16:09:59] updated dashboard_data.json itr_summary.live
+[2026-12-22 16:10:00]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-22 16:10:00]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-22 16:10 (closed=8971) rc=0 [main 1eb16feb] ITR live update 2026-12-22 16:10 (closed=8971)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-22 16:10:07]  >> git push OK
+[2026-12-22 16:10:50]  .. itr_live_state.json publish hiccup (<urlopen error [WinError 10054] An existing connection was forcibly closed by th) - retrying
+[2026-12-22 16:11:01]  >> published itr_live_state.json (462143 bytes)
+[2026-12-22 16:11:05]  >> platform publish OK (1 file(s) updated, closed=8971)
+[2026-12-22 16:11:05] PAGES PUSH rc=0
+[2026-12-22 16:11:05] cycle OK closed=8971 open=1410 updated=2026-12-22 16:09:59
+[2026-12-22 16:13:34] reused the sync's always-open browser (port 9222)
+[2026-12-22 16:13:34] LOGGED IN
+[2026-12-22 16:14:31] pulled off=0 n=4000 accum=4000
+[2026-12-22 16:15:37] pulled off=4000 n=4000 accum=8000
+[2026-12-22 16:16:38] pulled off=8000 n=4000 accum=12000
+[2026-12-22 16:17:09] pulled off=12000 n=2103 accum=14103
+[2026-12-22 16:17:09] task index refreshed (6361 asset tags)
+[2026-12-22 16:17:10] updated dashboard_data.json itr_summary.live
+[2026-12-22 16:17:11]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-22 16:17:11]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-22 16:17 (closed=8971) rc=0 [main 705a7a12] ITR live update 2026-12-22 16:17 (closed=8971)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-22 16:17:18]  >> git push OK
+[2026-12-22 16:17:57]  .. itr_live_state.json publish hiccup (IncompleteRead(581197 bytes read, 56508 more expected)) - retrying
+[2026-12-22 16:18:28]  .. itr_live_state.json publish hiccup (IncompleteRead(581041 bytes read, 56664 more expected)) - retrying
+[2026-12-22 16:18:41]  >> published itr_live_state.json (462143 bytes)
+[2026-12-22 16:19:03]  >> platform publish OK (1 file(s) updated, closed=8971)
+[2026-12-22 16:19:03] PAGES PUSH rc=0
+[2026-12-22 16:19:03] cycle OK closed=8971 open=1410 updated=2026-12-22 16:17:10
