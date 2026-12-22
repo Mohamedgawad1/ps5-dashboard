@@ -20226,3 +20226,29 @@
 2026-12-21 17:17:51 [trigger] retrying postponed build
 2026-12-21 17:17:51 [defer] "PS-5 COMPLETIONS DPR SUMMARY -21-Dec-2026.xlsx" is open in Excel - build postponed (retry next cycle)
 2026-12-21 17:17:51 [done] build in 0s (deferred)
+2026-12-21 17:21:52 [trigger] retrying postponed build
+2026-12-21 17:21:52 [defer] "PS-5 COMPLETIONS DPR SUMMARY -21-Dec-2026.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-12-21 17:21:52 [done] build in 0s (deferred)
+2026-12-21 17:25:52 [trigger] retrying postponed build
+2026-12-21 17:25:52 [defer] "PS-5 COMPLETIONS DPR SUMMARY -21-Dec-2026.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-12-21 17:25:52 [done] build in 0s (deferred)
+2026-12-21 17:29:53 [trigger] retrying postponed build
+2026-12-21 17:29:53 [defer] "PS-5 COMPLETIONS DPR SUMMARY -21-Dec-2026.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-12-21 17:29:53 [done] build in 0s (deferred)
+2026-12-21 17:33:53 [trigger] retrying postponed build
+2026-12-21 17:33:54 [defer] "PS-5 COMPLETIONS DPR SUMMARY -21-Dec-2026.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-12-21 17:33:54 [done] build in 0s (deferred)
+2026-12-21 17:37:54 [trigger] retrying postponed build
+2026-12-21 17:37:54 [defer] "PS-5 COMPLETIONS DPR SUMMARY -21-Dec-2026.xlsx" is open in Excel - build postponed (retry next cycle)
+2026-12-21 17:37:54 [done] build in 0s (deferred)
+2026-12-22 07:24:03 ==================================================
+2026-12-22 07:24:03 cloud_auto_update started (interval 300s)
+2026-12-22 07:24:04 [trigger] state changed -> rebuilding downloads+pages
+2026-12-22 07:24:04 >> cloud->DPR
+2026-12-22 07:35:07    [map]   col 9 expected 'WD STATUS' but found ['RECOVERY/ REVISED']
+2026-12-22 07:35:07    [map]   col 10 expected 'EIT' but found ['CPP 1', 'WD STATUS']
+2026-12-22 07:35:07    [map]   col 11 expected 'RFC' but found ['EIT']
+2026-12-22 07:35:07    [map]   col 13 expected 'WD STATUS' but found ['RFC SIGNED DATE']
+2026-12-22 07:35:07    [map] NOT writing RFC values - check the column map first
+2026-12-22 07:35:07    [sync] RFC PROGRESS column map unresolved - skipping the RFC sheet entirely (file left untouched)
+2026-12-22 07:35:07 >> local->DPR
