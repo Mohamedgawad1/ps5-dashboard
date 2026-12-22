@@ -139477,3 +139477,54 @@ Call log:
 [2026-12-22 13:40:00] reused the sync's always-open browser (port 9222)
 [2026-12-22 13:40:00] LOGGED IN
 [2026-12-22 13:40:13] pulled off=0 n=4000 accum=4000
+[2026-12-22 13:40:35] pulled off=4000 n=4000 accum=8000
+[2026-12-22 13:40:58] pulled off=8000 n=4000 accum=12000
+[2026-12-22 13:41:39] pulled off=12000 n=2103 accum=14103
+[2026-12-22 13:41:39] task index refreshed (6361 asset tags)
+[2026-12-22 13:41:40] updated dashboard_data.json itr_summary.live
+[2026-12-22 13:41:41]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-22 13:41:41]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-22 13:41 (closed=8971) rc=0 [main 115d30c5] ITR live update 2026-12-22 13:41 (closed=8971)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-22 13:41:47]  >> git push OK
+[2026-12-22 13:42:24]  .. itr_live_state.json publish hiccup (IncompleteRead(581121 bytes read, 56584 more expected)) - retrying
+[2026-12-22 13:42:45]  .. itr_live_state.json publish hiccup (IncompleteRead(584416 bytes read, 53289 more expected)) - retrying
+[2026-12-22 13:43:15]  .. itr_live_state.json publish hiccup (<urlopen error [WinError 10054] An existing connection was forcibly closed by th) - retrying
+[2026-12-22 13:43:30]  >> published itr_live_state.json (462143 bytes)
+[2026-12-22 13:43:35]  >> platform publish OK (1 file(s) updated, closed=8971)
+[2026-12-22 13:43:35] PAGES PUSH rc=0
+[2026-12-22 13:43:35] cycle OK closed=8971 open=1410 updated=2026-12-22 13:41:40
+[2026-12-22 13:45:36] reused the sync's always-open browser (port 9222)
+[2026-12-22 13:45:36] LOGGED IN
+[2026-12-22 13:46:42] pulled off=0 n=4000 accum=4000
+[2026-12-22 13:48:05] pulled off=4000 n=4000 accum=8000
+[2026-12-22 13:49:25] pulled off=8000 n=4000 accum=12000
+[2026-12-22 13:50:01] pulled off=12000 n=2103 accum=14103
+[2026-12-22 13:50:01] task index refreshed (6361 asset tags)
+[2026-12-22 13:50:02] updated dashboard_data.json itr_summary.live
+[2026-12-22 13:50:03]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-22 13:50:04]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-22 13:50 (closed=8971) rc=0 [main fbdce1a7] ITR live update 2026-12-22 13:50 (closed=8971)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-22 13:50:11]  >> git push OK
+[2026-12-22 13:50:32]  .. itr_live_state.json publish hiccup (IncompleteRead(580695 bytes read, 57010 more expected)) - retrying
+[2026-12-22 13:50:44]  >> published itr_live_state.json (462143 bytes)
+[2026-12-22 13:50:55]  >> platform publish OK (1 file(s) updated, closed=8971)
+[2026-12-22 13:50:55] PAGES PUSH rc=0
+[2026-12-22 13:50:55] cycle OK closed=8971 open=1410 updated=2026-12-22 13:50:02
+[2026-12-22 13:52:56] reused the sync's always-open browser (port 9222)
+[2026-12-22 13:52:56] LOGGED IN
+[2026-12-22 13:54:19] pulled off=0 n=4000 accum=4000
+[2026-12-22 13:55:30] pulled off=4000 n=4000 accum=8000
+[2026-12-22 13:56:42] pulled off=8000 n=4000 accum=12000
+[2026-12-22 13:57:14] pulled off=12000 n=2103 accum=14103
+[2026-12-22 13:57:14] task index refreshed (6361 asset tags)
+[2026-12-22 13:57:15] updated dashboard_data.json itr_summary.live
+[2026-12-22 13:57:16]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-22 13:57:16]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-22 13:57 (closed=8971) rc=0 [main bcc01ff4] ITR live update 2026-12-22 13:57 (closed=8971)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-22 13:57:22]  >> git push OK
+[2026-12-22 13:57:28]  >> published itr_live_state.json (462143 bytes)
+[2026-12-22 13:57:35]  >> platform publish OK (1 file(s) updated, closed=8971)
+[2026-12-22 13:57:35] PAGES PUSH rc=0
+[2026-12-22 13:57:35] cycle OK closed=8971 open=1410 updated=2026-12-22 13:57:15
+[2026-12-22 13:59:35] reused the sync's always-open browser (port 9222)
+[2026-12-22 13:59:35] LOGGED IN
