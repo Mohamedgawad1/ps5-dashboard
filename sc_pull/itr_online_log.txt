@@ -139657,3 +139657,28 @@ Call log:
 [2026-12-22 14:39:23]  >> platform publish OK (1 file(s) updated, closed=8971)
 [2026-12-22 14:39:23] PAGES PUSH rc=0
 [2026-12-22 14:39:23] cycle OK closed=8971 open=1410 updated=2026-12-22 14:38:12
+[2026-12-22 14:50:28] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-22 14:50:45] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-22 14:50:49] closed pull tab (will reopen) 73739EBA https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-22 14:50:49] pre-cycle cleanup: 1 wedged tab(s) closed
+[2026-12-22 14:50:59] opened the one pull tab (none was open)
+[2026-12-22 14:50:59] reused the sync's always-open browser (port 9222)
+[2026-12-22 14:50:59] LOGGED IN
+[2026-12-22 14:52:18] pulled off=0 n=4000 accum=4000
+[2026-12-22 14:53:36] pulled off=4000 n=4000 accum=8000
+[2026-12-22 14:54:50] pulled off=8000 n=4000 accum=12000
+[2026-12-22 14:55:35] pulled off=12000 n=2103 accum=14103
+[2026-12-22 14:55:35] task index refreshed (6361 asset tags)
+[2026-12-22 14:55:35] milestone_map: 290 subsystems
+[2026-12-22 14:55:36] updated dashboard_data.json itr_summary.live
+[2026-12-22 14:55:37]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-22 14:55:38]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-22 14:55 (closed=8971) rc=0 [main 1d40571b] ITR live update 2026-12-22 14:55 (closed=8971)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-22 14:55:47]  >> git push OK
+[2026-12-22 14:56:05]  >> published itr_live_state.json (462143 bytes)
+[2026-12-22 14:56:10]  >> platform publish OK (1 file(s) updated, closed=8971)
+[2026-12-22 14:56:10] PAGES PUSH rc=0
+[2026-12-22 14:56:10] cycle OK closed=8971 open=1410 updated=2026-12-22 14:55:36
+[2026-12-22 14:58:10] reused the sync's always-open browser (port 9222)
+[2026-12-22 14:58:10] LOGGED IN
+[2026-12-22 14:59:27] pulled off=0 n=4000 accum=4000
