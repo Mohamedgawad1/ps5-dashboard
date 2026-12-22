@@ -139951,3 +139951,54 @@ Call log:
 [2026-12-22 16:59:15]  !! publish itr_live_state.json failed: IncompleteRead(581905 bytes read, 55800 more expected)
 [2026-12-22 16:59:15] PAGES PUSH rc=1
 [2026-12-22 16:59:15] cycle OK closed=8974 open=1407 updated=2026-12-22 16:56:39
+[2026-12-22 17:01:17] reused the sync's always-open browser (port 9222)
+[2026-12-22 17:01:17] LOGGED IN
+[2026-12-22 17:02:37] pulled off=0 n=4000 accum=4000
+[2026-12-22 17:04:05] pulled off=4000 n=4000 accum=8000
+[2026-12-22 17:05:27] pulled off=8000 n=4000 accum=12000
+[2026-12-22 17:06:04] pulled off=12000 n=2103 accum=14103
+[2026-12-22 17:06:04] task index refreshed (6361 asset tags)
+[2026-12-22 17:06:05] updated dashboard_data.json itr_summary.live
+[2026-12-22 17:06:07]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-22 17:06:07]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-22 17:06 (closed=8978) rc=0 [main e3566769] ITR live update 2026-12-22 17:06 (closed=8978)
+ 1 file changed, 72 insertions(+), 72 deletions(-)
+[2026-12-22 17:06:17]  >> git push OK
+[2026-12-22 17:07:08]  >> published itr_live_state.json (462204 bytes)
+[2026-12-22 17:07:14]  >> platform publish OK (1 file(s) updated, closed=8978)
+[2026-12-22 17:07:14] PAGES PUSH rc=0
+[2026-12-22 17:07:14] cycle OK closed=8978 open=1403 updated=2026-12-22 17:06:05
+[2026-12-22 17:09:15] reused the sync's always-open browser (port 9222)
+[2026-12-22 17:09:15] LOGGED IN
+[2026-12-22 17:10:35] pulled off=0 n=4000 accum=4000
+[2026-12-22 17:12:07] pulled off=4000 n=4000 accum=8000
+[2026-12-22 17:12:08] call err off=8000: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+[2026-12-22 17:12:08] pull retry 2/3 - reloading Switchboard
+[2026-12-22 17:12:19] LOGGED IN
+[2026-12-22 17:12:28] pulled off=0 n=4000 accum=4000
+[2026-12-22 17:12:42] pulled off=4000 n=4000 accum=8000
+[2026-12-22 17:12:52] pulled off=8000 n=4000 accum=12000
+[2026-12-22 17:13:03] pulled off=12000 n=2103 accum=14103
+[2026-12-22 17:13:03] task index refreshed (6361 asset tags)
+[2026-12-22 17:13:04] updated dashboard_data.json itr_summary.live
+[2026-12-22 17:13:12]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-22 17:13:13]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-22 17:13 (closed=8978) rc=0 [main 473bc588] ITR live update 2026-12-22 17:13 (closed=8978)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-22 17:13:22]  >> git push OK
+[2026-12-22 17:13:28]  >> published itr_live_state.json (462204 bytes)
+[2026-12-22 17:13:35]  >> platform publish OK (1 file(s) updated, closed=8978)
+[2026-12-22 17:13:35] PAGES PUSH rc=0
+[2026-12-22 17:13:35] cycle OK closed=8978 open=1403 updated=2026-12-22 17:13:04
+[2026-12-22 19:54:48] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-22 19:55:05] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-22 19:55:14] target list err: timed out
+[2026-12-22 19:55:23] reused the sync's always-open browser (port 9222)
+[2026-12-22 19:56:16] session expired -> auto-login
+[2026-12-22 19:56:45] pull attempt 1 crashed: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+[2026-12-22 19:56:45] pull retry 2/3 - reloading Switchboard
+[2026-12-22 19:56:57] goto err: Page.goto: net::ERR_NETWORK_CHANGED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboar
+[2026-12-22 19:57:47] session expired -> auto-login
+[2026-12-22 19:57:55] ssologin click: ok
+[2026-12-22 19:58:05] sso handoff -> verify password page
+[2026-12-22 19:58:09] verify submit: submitted
+[2026-12-22 20:00:09] auto-login attempt 1 still not logged in
+[2026-12-22 20:00:15] ssologin click: no-btn
