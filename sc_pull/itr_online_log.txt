@@ -139009,3 +139009,34 @@ Call log:
 [2026-12-22 11:40:03]  >> platform publish OK (1 file(s) updated, closed=8971)
 [2026-12-22 11:40:03] PAGES PUSH rc=0
 [2026-12-22 11:40:03] cycle OK closed=8971 open=1410 updated=2026-12-22 11:38:31
+[2026-12-22 11:42:07] closed frozen tab AA2BFA62 https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-22 11:42:07] pre-cycle cleanup: 1 wedged tab(s) closed
+[2026-12-22 11:42:08] reused the sync's always-open browser (port 9222)
+[2026-12-22 11:42:08] LOGGED IN
+[2026-12-22 11:57:03] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-22 11:57:06] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-22 11:57:11] closed pull tab (will reopen) E2723F6B https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-22 11:57:11] pre-cycle cleanup: 1 wedged tab(s) closed
+[2026-12-22 11:57:16] opened the one pull tab (none was open)
+[2026-12-22 11:57:16] reused the sync's always-open browser (port 9222)
+[2026-12-22 11:57:16] LOGGED IN
+[2026-12-22 11:57:26] pulled off=0 n=4000 accum=4000
+[2026-12-22 11:57:36] pulled off=4000 n=4000 accum=8000
+[2026-12-22 11:57:44] pulled off=8000 n=4000 accum=12000
+[2026-12-22 11:57:50] pulled off=12000 n=2103 accum=14103
+[2026-12-22 11:57:50] task index refreshed (6361 asset tags)
+[2026-12-22 11:57:50] milestone_map: 290 subsystems
+[2026-12-22 11:57:51] updated dashboard_data.json itr_summary.live
+[2026-12-22 11:57:52]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-22 11:57:53]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-22 11:57 (closed=8971) rc=0 [main dade0a2d] ITR live update 2026-12-22 11:57 (closed=8971)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-22 11:57:58]  >> git push OK
+[2026-12-22 11:58:04]  >> published itr_live_state.json (462143 bytes)
+[2026-12-22 11:58:09]  >> platform publish OK (1 file(s) updated, closed=8971)
+[2026-12-22 11:58:09] PAGES PUSH rc=0
+[2026-12-22 11:58:09] cycle OK closed=8971 open=1410 updated=2026-12-22 11:57:51
+[2026-12-22 12:00:10] reused the sync's always-open browser (port 9222)
+[2026-12-22 12:00:10] LOGGED IN
+[2026-12-22 12:00:19] pulled off=0 n=4000 accum=4000
+[2026-12-22 12:00:27] pulled off=4000 n=4000 accum=8000
+[2026-12-22 12:00:36] pulled off=8000 n=4000 accum=12000
