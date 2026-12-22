@@ -20472,3 +20472,26 @@
 2026-12-22 12:46:27 >> cloud->DPR
 2026-12-22 12:46:29    [cloud] download failed: <urlopen error [Errno 11001] getaddrinfo failed>
 2026-12-22 12:46:29 >> local->DPR
+2026-12-22 13:02:58    [summery-sync] latest = PS-5 COMPLETIONS DPR SUMMARY -21-Dec-2026.xlsx  (edits: 93142 cells / 0 notes)
+2026-12-22 13:02:58      [summery-sync] OK -> 66462 cells, 0 notes written, 15818 skipped (no matching column)
+2026-12-22 13:02:58 >> explorer rebuild
+2026-12-22 13:04:41      OV itr   : ovTasks_TestsPlanned_1369.xlsx -> 14101+9679 rows, 16787 updates
+2026-12-22 13:04:41      Punch rows: 5408 | ITR rows: 23780 | RFC: 273 | Miles: 292
+2026-12-22 13:04:41      Subsystems: 294 | max punch/sub: 197 | max itr/sub: 1153
+2026-12-22 13:04:41      Carry-over: 0 notes, 0 colored rows, 24869 pinned cells
+2026-12-22 13:04:41    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 SUBSYSTEM EXPLORER.xlsx
+2026-12-22 13:04:41    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\subsystem_explorer.html
+2026-12-22 13:04:41 >> dashboard xlsm
+2026-12-22 13:08:05    Source : C:\Users\mylap\Downloads\PS-5 COMPLETIONS DPR SUMMARY -21-Dec-2026.xlsx
+2026-12-22 13:08:05      ITR rows 12 | Punch disc 10 | Miles 292 | Detail P 5408 | Detail I 23780 | RFC 273
+2026-12-22 13:08:05      Carry-over: dash 1 notes | detail 0 notes | 1 colored rows | 0 platform colors | 24869 pinned cells
+2026-12-22 13:08:05    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 DPR DASHBOARD.xlsm
+2026-12-22 13:08:05 >> platform full sync
+2026-12-22 13:19:38    >>> git commit / pull --rebase / push
+2026-12-22 13:19:38      committed the new build
+2026-12-22 13:19:38      rebased on origin/main
+2026-12-22 13:19:38      pushed to origin/main
+2026-12-22 13:19:38    
+2026-12-22 13:19:38    DONE - platform online + all downloads synced.
+2026-12-22 13:19:38 [mirror] PAGES -> _files
+2026-12-22 13:19:38 [done] build in 1991s
