@@ -20737,3 +20737,18 @@
 2026-12-23 09:47:10 >> cloud->DPR
 2026-12-23 10:17:11 !! cloud->DPR crashed: Command '['C:\\Python315\\python.exe', 'C:\\Users\\mylap\\OneDrive\\Desktop\\PS5-COMPLETION-PLATFORM\\sync_cloud_to_excel.py', '--force']' timed out after 1800 seconds
 2026-12-23 10:17:11 >> local->DPR
+2026-12-23 10:42:57    [summery-sync] latest = PS-5 COMPLETIONS DPR SUMMARY -22-Dec-2026.xlsx  (edits: 93521 cells / 0 notes)
+2026-12-23 10:42:57      [summery-sync] OK -> 66504 cells, 0 notes written, 15818 skipped (no matching column)
+2026-12-23 10:42:57 >> explorer rebuild
+2026-12-23 10:45:37      OV itr   : ovTasks_TestsPlanned_1369.xlsx -> 14101+9685 rows, 16811 updates
+2026-12-23 10:45:37      Punch rows: 5408 | ITR rows: 23786 | RFC: 273 | Miles: 292
+2026-12-23 10:45:37      Subsystems: 294 | max punch/sub: 197 | max itr/sub: 1153
+2026-12-23 10:45:37      Carry-over: 0 notes, 0 colored rows, 24884 pinned cells
+2026-12-23 10:45:37    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 SUBSYSTEM EXPLORER.xlsx
+2026-12-23 10:45:37    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\subsystem_explorer.html
+2026-12-23 10:45:37 >> dashboard xlsm
+2026-12-23 10:49:43    Source : C:\Users\mylap\Downloads\PS-5 COMPLETIONS DPR SUMMARY -22-Dec-2026.xlsx
+2026-12-23 10:49:43      ITR rows 12 | Punch disc 10 | Miles 292 | Detail P 5408 | Detail I 23786 | RFC 273
+2026-12-23 10:49:43      Carry-over: dash 1 notes | detail 0 notes | 1 colored rows | 0 platform colors | 24884 pinned cells
+2026-12-23 10:49:43    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 DPR DASHBOARD.xlsm
+2026-12-23 10:49:43 >> platform full sync
