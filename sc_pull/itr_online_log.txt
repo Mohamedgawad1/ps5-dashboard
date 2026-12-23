@@ -141788,3 +141788,90 @@ Call log:
 [2026-12-23 16:59:50]  !! publish itr_live_state.json failed: <urlopen error [Errno 11001] getaddrinfo failed>
 [2026-12-23 16:59:50] PAGES PUSH rc=1
 [2026-12-23 16:59:50] cycle OK closed=8978 open=1403 updated=2026-12-23 16:58:04
+[2026-12-23 17:01:51] reused the sync's always-open browser (port 9222)
+[2026-12-23 17:01:51] LOGGED IN
+[2026-12-23 17:01:51] err off=0: [object Object]
+[2026-12-23 17:01:51] pull retry 2/3 - reloading Switchboard
+[2026-12-23 17:01:55] LOGGED IN
+[2026-12-23 17:01:55] err off=0: [object Object]
+[2026-12-23 17:01:55] pull retry 3/3 - reloading Switchboard
+[2026-12-23 17:01:59] LOGGED IN
+[2026-12-23 17:01:59] err off=0: [object Object]
+[2026-12-23 17:01:59] cycle got no complete data (fail 1/3)
+[2026-12-23 17:04:00] reused the sync's always-open browser (port 9222)
+[2026-12-23 17:04:00] LOGGED IN
+[2026-12-23 17:04:17] pulled off=0 n=4000 accum=4000
+[2026-12-23 17:04:26] pulled off=4000 n=4000 accum=8000
+[2026-12-23 17:04:36] pulled off=8000 n=4000 accum=12000
+[2026-12-23 17:04:42] pulled off=12000 n=2103 accum=14103
+[2026-12-23 17:04:42] task index refreshed (6361 asset tags)
+[2026-12-23 17:04:43] updated dashboard_data.json itr_summary.live
+[2026-12-23 17:04:45]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-23 17:04:46]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-23 17:04 (closed=8978) rc=0 [main 081fc5af] ITR live update 2026-12-23 17:04 (closed=8978)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-23 17:04:56]  >> git push OK
+[2026-12-23 17:05:15]  .. itr_live_state.json publish hiccup (IncompleteRead(580913 bytes read, 56686 more expected)) - retrying
+[2026-12-23 17:05:26]  >> published itr_live_state.json (462066 bytes)
+[2026-12-23 17:05:33]  >> platform publish OK (1 file(s) updated, closed=8978)
+[2026-12-23 17:05:33] PAGES PUSH rc=0
+[2026-12-23 17:05:33] cycle OK closed=8978 open=1403 updated=2026-12-23 17:04:43
+[2026-12-23 17:07:37] reused the sync's always-open browser (port 9222)
+[2026-12-23 17:07:37] LOGGED IN
+[2026-12-23 17:07:56] pulled off=0 n=4000 accum=4000
+[2026-12-23 17:08:28] pulled off=4000 n=4000 accum=8000
+[2026-12-23 17:08:45] pulled off=8000 n=4000 accum=12000
+[2026-12-23 17:08:52] pulled off=12000 n=2103 accum=14103
+[2026-12-23 17:08:56] task index refreshed (6361 asset tags)
+[2026-12-23 17:08:58] updated dashboard_data.json itr_summary.live
+[2026-12-23 17:09:00]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-23 17:09:01]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-23 17:09 (closed=8978) rc=0 [main d46a2f8b] ITR live update 2026-12-23 17:09 (closed=8978)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-23 17:09:11]  >> git push OK
+[2026-12-23 17:09:35]  >> published itr_live_state.json (462066 bytes)
+[2026-12-23 17:09:41]  >> platform publish OK (1 file(s) updated, closed=8978)
+[2026-12-23 17:09:41] PAGES PUSH rc=0
+[2026-12-23 17:09:41] cycle OK closed=8978 open=1403 updated=2026-12-23 17:08:57
+[2026-12-23 17:11:43] reused the sync's always-open browser (port 9222)
+[2026-12-23 17:11:43] LOGGED IN
+[2026-12-23 17:11:58] pulled off=0 n=4000 accum=4000
+[2026-12-23 17:12:15] pulled off=4000 n=4000 accum=8000
+[2026-12-23 17:12:33] pulled off=8000 n=4000 accum=12000
+[2026-12-23 17:12:40] pulled off=12000 n=2103 accum=14103
+[2026-12-23 17:12:40] task index refreshed (6361 asset tags)
+[2026-12-23 17:12:41] updated dashboard_data.json itr_summary.live
+[2026-12-23 17:12:42]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-23 17:12:43]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-23 17:12 (closed=8978) rc=0 [main 26ec9050] ITR live update 2026-12-23 17:12 (closed=8978)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-23 17:12:49]  >> git push OK
+[2026-12-23 17:12:58]  >> published itr_live_state.json (462066 bytes)
+[2026-12-23 17:13:04]  >> platform publish OK (1 file(s) updated, closed=8978)
+[2026-12-23 17:13:04] PAGES PUSH rc=0
+[2026-12-23 17:13:04] cycle OK closed=8978 open=1403 updated=2026-12-23 17:12:41
+[2026-12-23 17:15:06] reused the sync's always-open browser (port 9222)
+[2026-12-23 17:15:06] LOGGED IN
+[2026-12-23 17:15:27] pulled off=0 n=4000 accum=4000
+[2026-12-23 17:15:38] pulled off=4000 n=4000 accum=8000
+[2026-12-23 17:16:05] pulled off=8000 n=4000 accum=12000
+[2026-12-23 17:16:11] pulled off=12000 n=2103 accum=14103
+[2026-12-23 17:16:11] task index refreshed (6361 asset tags)
+[2026-12-23 17:16:12] updated dashboard_data.json itr_summary.live
+[2026-12-23 17:16:17]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-23 17:16:17]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-23 17:16 (closed=8978) rc=0 [main 9a465909] ITR live update 2026-12-23 17:16 (closed=8978)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-23 17:16:31]  !! push failed: ['send-pack: unexpected disconnect while reading sideband packet', 'fatal: the remote end hung up unexpectedly', 'Everything up-to-date']
+[2026-12-23 17:16:31]  .. itr_live_state.json publish hiccup (<urlopen error [Errno 11001] getaddrinfo failed>) - retrying
+[2026-12-23 17:16:34]  .. itr_live_state.json publish hiccup (<urlopen error [Errno 11001] getaddrinfo failed>) - retrying
+[2026-12-23 17:16:40]  .. itr_live_state.json publish hiccup (<urlopen error [Errno 11001] getaddrinfo failed>) - retrying
+[2026-12-23 17:16:49]  !! publish itr_live_state.json failed: <urlopen error [Errno 11001] getaddrinfo failed>
+[2026-12-23 17:16:49] PAGES PUSH rc=1
+[2026-12-23 17:16:49] cycle OK closed=8978 open=1403 updated=2026-12-23 17:16:12
+[2026-12-23 17:18:51] reused the sync's always-open browser (port 9222)
+[2026-12-23 17:18:51] LOGGED IN
+[2026-12-23 17:18:51] err off=0: [object Object]
+[2026-12-23 17:18:51] pull retry 2/3 - reloading Switchboard
+[2026-12-23 17:18:55] LOGGED IN
+[2026-12-23 17:18:55] err off=0: [object Object]
+[2026-12-23 17:18:55] pull retry 3/3 - reloading Switchboard
+[2026-12-23 17:18:59] LOGGED IN
+[2026-12-23 17:18:59] err off=0: [object Object]
+[2026-12-23 17:19:00] cycle got no complete data (fail 1/3)
