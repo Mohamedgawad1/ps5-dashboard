@@ -140940,3 +140940,57 @@ Call log:
 [2026-12-23 11:11:25] LOGGED IN
 [2026-12-23 11:11:39] pulled off=0 n=4000 accum=4000
 [2026-12-23 11:11:50] pulled off=4000 n=4000 accum=8000
+[2026-12-23 11:26:25] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-23 11:26:30] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-23 11:26:35] closed pull tab (will reopen) 477EABBA https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-23 11:26:35] pre-cycle cleanup: 1 wedged tab(s) closed
+[2026-12-23 11:26:41] opened the one pull tab (none was open)
+[2026-12-23 11:26:41] reused the sync's always-open browser (port 9222)
+[2026-12-23 11:26:42] LOGGED IN
+[2026-12-23 11:27:34] pulled off=0 n=4000 accum=4000
+[2026-12-23 11:28:10] pulled off=4000 n=4000 accum=8000
+[2026-12-23 11:28:54] pulled off=8000 n=4000 accum=12000
+[2026-12-23 11:29:10] pulled off=12000 n=2103 accum=14103
+[2026-12-23 11:29:10] task index refreshed (6361 asset tags)
+[2026-12-23 11:29:10] milestone_map: 290 subsystems
+[2026-12-23 11:29:11] updated dashboard_data.json itr_summary.live
+[2026-12-23 11:29:12]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-23 11:29:13]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-23 11:29 (closed=8978) rc=0 [main 3ac38631] ITR live update 2026-12-23 11:29 (closed=8978)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-23 11:29:18]  >> git push OK
+[2026-12-23 11:29:26]  >> published itr_live_state.json (462066 bytes)
+[2026-12-23 11:29:30]  >> platform publish OK (1 file(s) updated, closed=8978)
+[2026-12-23 11:29:30] PAGES PUSH rc=0
+[2026-12-23 11:29:30] cycle OK closed=8978 open=1403 updated=2026-12-23 11:29:11
+[2026-12-23 11:31:30] reused the sync's always-open browser (port 9222)
+[2026-12-23 11:31:30] LOGGED IN
+[2026-12-23 11:32:20] pulled off=0 n=4000 accum=4000
+[2026-12-23 11:33:11] pulled off=4000 n=4000 accum=8000
+[2026-12-23 11:34:09] pulled off=8000 n=4000 accum=12000
+[2026-12-23 11:34:35] pulled off=12000 n=2103 accum=14103
+[2026-12-23 11:34:35] task index refreshed (6361 asset tags)
+[2026-12-23 11:34:36] updated dashboard_data.json itr_summary.live
+[2026-12-23 11:34:37]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-23 11:34:37]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-23 11:34 (closed=8978) rc=0 [main a6f6b862] ITR live update 2026-12-23 11:34 (closed=8978)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-23 11:34:42]  >> git push OK
+[2026-12-23 11:34:49]  >> published itr_live_state.json (462066 bytes)
+[2026-12-23 11:34:53]  >> platform publish OK (1 file(s) updated, closed=8978)
+[2026-12-23 11:34:53] PAGES PUSH rc=0
+[2026-12-23 11:34:53] cycle OK closed=8978 open=1403 updated=2026-12-23 11:34:36
+[2026-12-23 11:36:53] reused the sync's always-open browser (port 9222)
+[2026-12-23 11:36:53] LOGGED IN
+[2026-12-23 11:37:39] pulled off=0 n=4000 accum=4000
+[2026-12-23 11:38:36] pulled off=4000 n=4000 accum=8000
+[2026-12-23 11:39:25] pulled off=8000 n=4000 accum=12000
+[2026-12-23 11:39:49] pulled off=12000 n=2103 accum=14103
+[2026-12-23 11:39:50] task index refreshed (6361 asset tags)
+[2026-12-23 11:39:51] updated dashboard_data.json itr_summary.live
+[2026-12-23 11:39:52]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-23 11:39:53]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-23 11:39 (closed=8978) rc=0 [main 7eb8a0ed] ITR live update 2026-12-23 11:39 (closed=8978)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-23 11:39:58]  >> git push OK
+[2026-12-23 11:40:04]  >> published itr_live_state.json (462066 bytes)
+[2026-12-23 11:40:08]  >> platform publish OK (1 file(s) updated, closed=8978)
+[2026-12-23 11:40:08] PAGES PUSH rc=0
+[2026-12-23 11:40:08] cycle OK closed=8978 open=1403 updated=2026-12-23 11:39:50
