@@ -140994,3 +140994,56 @@ Call log:
 [2026-12-23 11:40:08]  >> platform publish OK (1 file(s) updated, closed=8978)
 [2026-12-23 11:40:08] PAGES PUSH rc=0
 [2026-12-23 11:40:08] cycle OK closed=8978 open=1403 updated=2026-12-23 11:39:50
+[2026-12-23 11:42:08] reused the sync's always-open browser (port 9222)
+[2026-12-23 11:42:08] LOGGED IN
+[2026-12-23 11:42:56] pulled off=0 n=4000 accum=4000
+[2026-12-23 11:43:50] pulled off=4000 n=4000 accum=8000
+[2026-12-23 11:44:32] pulled off=8000 n=4000 accum=12000
+[2026-12-23 11:45:06] pulled off=12000 n=2103 accum=14103
+[2026-12-23 11:45:06] task index refreshed (6361 asset tags)
+[2026-12-23 11:45:07] updated dashboard_data.json itr_summary.live
+[2026-12-23 11:45:08]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-23 11:45:08]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-23 11:45 (closed=8978) rc=0 [main fcd2ae9a] ITR live update 2026-12-23 11:45 (closed=8978)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-23 11:45:14]  >> git push OK
+[2026-12-23 11:45:20]  >> published itr_live_state.json (462066 bytes)
+[2026-12-23 11:45:24]  >> platform publish OK (1 file(s) updated, closed=8978)
+[2026-12-23 11:45:24] PAGES PUSH rc=0
+[2026-12-23 11:45:24] cycle OK closed=8978 open=1403 updated=2026-12-23 11:45:07
+[2026-12-23 11:47:25] reused the sync's always-open browser (port 9222)
+[2026-12-23 11:47:25] LOGGED IN
+[2026-12-23 11:48:17] pulled off=0 n=4000 accum=4000
+[2026-12-23 11:49:04] pulled off=4000 n=4000 accum=8000
+[2026-12-23 11:49:53] pulled off=8000 n=4000 accum=12000
+[2026-12-23 11:50:26] pulled off=12000 n=2103 accum=14103
+[2026-12-23 11:50:26] task index refreshed (6361 asset tags)
+[2026-12-23 11:50:27] updated dashboard_data.json itr_summary.live
+[2026-12-23 11:50:28]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-23 11:50:28]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-23 11:50 (closed=8978) rc=0 [main 228c44ab] ITR live update 2026-12-23 11:50 (closed=8978)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-23 11:50:33]  >> git push OK
+[2026-12-23 11:51:01]  .. itr_live_state.json publish hiccup (IncompleteRead(581497 bytes read, 56102 more expected)) - retrying
+[2026-12-23 11:51:20]  >> published itr_live_state.json (462066 bytes)
+[2026-12-23 11:51:24]  >> platform publish OK (1 file(s) updated, closed=8978)
+[2026-12-23 11:51:24] PAGES PUSH rc=0
+[2026-12-23 11:51:24] cycle OK closed=8978 open=1403 updated=2026-12-23 11:50:27
+[2026-12-23 11:53:25] reused the sync's always-open browser (port 9222)
+[2026-12-23 11:53:25] LOGGED IN
+[2026-12-23 11:54:17] pulled off=0 n=4000 accum=4000
+[2026-12-23 11:55:20] pulled off=4000 n=4000 accum=8000
+[2026-12-23 11:56:14] pulled off=8000 n=4000 accum=12000
+[2026-12-23 11:56:43] pulled off=12000 n=2103 accum=14103
+[2026-12-23 11:56:43] task index refreshed (6361 asset tags)
+[2026-12-23 11:56:44] updated dashboard_data.json itr_summary.live
+[2026-12-23 11:56:44]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-23 11:56:45]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-23 11:56 (closed=8978) rc=0 [main 058628c4] ITR live update 2026-12-23 11:56 (closed=8978)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-23 11:56:50]  >> git push OK
+[2026-12-23 11:57:06]  .. itr_live_state.json publish hiccup (IncompleteRead(583070 bytes read, 54529 more expected)) - retrying
+[2026-12-23 11:57:16]  >> published itr_live_state.json (462066 bytes)
+[2026-12-23 11:57:21]  >> platform publish OK (1 file(s) updated, closed=8978)
+[2026-12-23 11:57:21] PAGES PUSH rc=0
+[2026-12-23 11:57:21] cycle OK closed=8978 open=1403 updated=2026-12-23 11:56:44
+[2026-12-23 11:59:21] reused the sync's always-open browser (port 9222)
+[2026-12-23 11:59:21] LOGGED IN
+[2026-12-23 12:00:16] pulled off=0 n=4000 accum=4000
