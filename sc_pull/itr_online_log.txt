@@ -142986,3 +142986,61 @@ Call log:
 [2026-12-24 11:58:49]  >> platform publish OK (1 file(s) updated, closed=8984)
 [2026-12-24 11:58:49] PAGES PUSH rc=0
 [2026-12-24 11:58:49] cycle OK closed=8984 open=1397 updated=2026-12-24 11:57:49
+[2026-12-24 12:00:53] closed frozen tab 4522FC98 https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-24 12:00:53] pre-cycle cleanup: 1 wedged tab(s) closed
+[2026-12-24 12:00:54] reused the sync's always-open browser (port 9222)
+[2026-12-24 12:00:54] LOGGED IN
+[2026-12-24 12:01:46] pulled off=0 n=4000 accum=4000
+[2026-12-24 12:02:00] pulled off=4000 n=4000 accum=8000
+[2026-12-24 12:02:19] pulled off=8000 n=4000 accum=12000
+[2026-12-24 12:02:39] pulled off=12000 n=2103 accum=14103
+[2026-12-24 12:02:39] task index refreshed (6361 asset tags)
+[2026-12-24 12:02:40] updated dashboard_data.json itr_summary.live
+[2026-12-24 12:02:41]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-24 12:02:42]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-24 12:02 (closed=8984) rc=0 [main 8d7c2df5] ITR live update 2026-12-24 12:02 (closed=8984)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-24 12:02:48]  >> git push OK
+[2026-12-24 12:03:05]  .. itr_live_state.json publish hiccup (IncompleteRead(582081 bytes read, 55588 more expected)) - retrying
+[2026-12-24 12:03:14]  >> published itr_live_state.json (462116 bytes)
+[2026-12-24 12:03:22]  >> platform publish OK (1 file(s) updated, closed=8984)
+[2026-12-24 12:03:22] PAGES PUSH rc=0
+[2026-12-24 12:03:22] cycle OK closed=8984 open=1397 updated=2026-12-24 12:02:40
+[2026-12-24 12:05:22] reused the sync's always-open browser (port 9222)
+[2026-12-24 12:05:23] LOGGED IN
+[2026-12-24 12:06:09] pulled off=0 n=4000 accum=4000
+[2026-12-24 12:06:58] pulled off=4000 n=4000 accum=8000
+[2026-12-24 12:07:56] pulled off=8000 n=4000 accum=12000
+[2026-12-24 12:08:24] pulled off=12000 n=2103 accum=14103
+[2026-12-24 12:08:25] task index refreshed (6361 asset tags)
+[2026-12-24 12:08:26] updated dashboard_data.json itr_summary.live
+[2026-12-24 12:08:28]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-24 12:08:30]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-24 12:08 (closed=8984) rc=0 [main 916d95f0] ITR live update 2026-12-24 12:08 (closed=8984)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-24 12:08:38]  >> git push OK
+[2026-12-24 12:08:59]  .. itr_live_state.json publish hiccup (IncompleteRead(381093 bytes read, 256576 more expected)) - retrying
+[2026-12-24 12:09:26]  .. itr_live_state.json publish hiccup (IncompleteRead(581685 bytes read, 55984 more expected)) - retrying
+[2026-12-24 12:09:38]  >> published itr_live_state.json (462116 bytes)
+[2026-12-24 12:09:44]  >> platform publish OK (1 file(s) updated, closed=8984)
+[2026-12-24 12:09:44] PAGES PUSH rc=0
+[2026-12-24 12:09:44] cycle OK closed=8984 open=1397 updated=2026-12-24 12:08:26
+[2026-12-24 12:11:59] reused the sync's always-open browser (port 9222)
+[2026-12-24 12:11:59] LOGGED IN
+[2026-12-24 12:12:56] pulled off=0 n=4000 accum=4000
+[2026-12-24 12:13:54] pulled off=4000 n=4000 accum=8000
+[2026-12-24 12:14:53] pulled off=8000 n=4000 accum=12000
+[2026-12-24 12:15:22] pulled off=12000 n=2103 accum=14103
+[2026-12-24 12:15:23] task index refreshed (6361 asset tags)
+[2026-12-24 12:15:23] updated dashboard_data.json itr_summary.live
+[2026-12-24 12:15:24]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-24 12:15:24]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-24 12:15 (closed=8984) rc=0 [main ea3bb631] ITR live update 2026-12-24 12:15 (closed=8984)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-24 12:15:32]  >> git push OK
+[2026-12-24 12:15:41]  >> published itr_live_state.json (462116 bytes)
+[2026-12-24 12:15:46]  >> platform publish OK (1 file(s) updated, closed=8984)
+[2026-12-24 12:15:46] PAGES PUSH rc=0
+[2026-12-24 12:15:46] cycle OK closed=8984 open=1397 updated=2026-12-24 12:15:23
+[2026-12-24 12:17:46] reused the sync's always-open browser (port 9222)
+[2026-12-24 12:17:46] LOGGED IN
+[2026-12-24 12:18:54] pulled off=0 n=4000 accum=4000
+[2026-12-24 12:19:48] pulled off=4000 n=4000 accum=8000
+[2026-12-24 12:20:55] pulled off=8000 n=4000 accum=12000
