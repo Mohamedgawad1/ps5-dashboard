@@ -141875,3 +141875,113 @@ Call log:
 [2026-12-23 17:18:59] LOGGED IN
 [2026-12-23 17:18:59] err off=0: [object Object]
 [2026-12-23 17:19:00] cycle got no complete data (fail 1/3)
+[2026-12-23 17:21:01] reused the sync's always-open browser (port 9222)
+[2026-12-23 17:21:01] LOGGED IN
+[2026-12-23 17:21:01] err off=0: [object Object]
+[2026-12-23 17:21:01] pull retry 2/3 - reloading Switchboard
+[2026-12-23 17:21:05] LOGGED IN
+[2026-12-23 17:21:05] err off=0: [object Object]
+[2026-12-23 17:21:05] pull retry 3/3 - reloading Switchboard
+[2026-12-23 17:21:09] LOGGED IN
+[2026-12-23 17:21:09] err off=0: [object Object]
+[2026-12-23 17:21:09] cycle got no complete data (fail 2/3)
+[2026-12-23 17:23:13] reused the sync's always-open browser (port 9222)
+[2026-12-23 17:23:13] LOGGED IN
+[2026-12-23 17:23:13] err off=0: [object Object]
+[2026-12-23 17:23:13] pull retry 2/3 - reloading Switchboard
+[2026-12-23 17:23:17] LOGGED IN
+[2026-12-23 17:23:17] err off=0: [object Object]
+[2026-12-23 17:23:17] pull retry 3/3 - reloading Switchboard
+[2026-12-23 17:23:21] LOGGED IN
+[2026-12-23 17:23:21] err off=0: [object Object]
+[2026-12-23 17:23:21] cycle got no complete data (fail 3/3)
+[2026-12-23 17:23:21] !! 3 cycles in a row failed - exiting so the watchdog restarts a clean session
+[2026-12-23 17:23:33] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-23 17:23:34] reused the sync's always-open browser (port 9222)
+[2026-12-23 17:23:34] LOGGED IN
+[2026-12-23 17:23:34] err off=0: [object Object]
+[2026-12-23 17:23:34] pull retry 2/3 - reloading Switchboard
+[2026-12-23 17:23:38] LOGGED IN
+[2026-12-23 17:23:38] err off=0: [object Object]
+[2026-12-23 17:23:38] pull retry 3/3 - reloading Switchboard
+[2026-12-23 17:23:42] LOGGED IN
+[2026-12-23 17:23:42] err off=0: [object Object]
+[2026-12-23 17:23:42] cycle got no complete data (fail 1/3)
+[2026-12-23 17:25:44] reused the sync's always-open browser (port 9222)
+[2026-12-23 17:25:44] LOGGED IN
+[2026-12-23 17:26:00] pulled off=0 n=4000 accum=4000
+[2026-12-23 17:26:10] pulled off=4000 n=4000 accum=8000
+[2026-12-23 17:26:22] pulled off=8000 n=4000 accum=12000
+[2026-12-23 17:26:29] pulled off=12000 n=2103 accum=14103
+[2026-12-23 17:26:29] task index refreshed (6361 asset tags)
+[2026-12-23 17:26:29] milestone_map: 290 subsystems
+[2026-12-23 17:26:30] updated dashboard_data.json itr_summary.live
+[2026-12-23 17:26:32]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-23 17:26:33]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-23 17:26 (closed=8978) rc=0 [main fe09db29] ITR live update 2026-12-23 17:26 (closed=8978)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-23 17:26:45]  >> git push OK
+[2026-12-23 17:27:11]  .. itr_live_state.json publish hiccup (IncompleteRead(329975 bytes read, 307624 more expected)) - retrying
+[2026-12-23 17:27:34]  >> published itr_live_state.json (462066 bytes)
+[2026-12-23 17:27:39]  >> platform publish OK (1 file(s) updated, closed=8978)
+[2026-12-23 17:27:39] PAGES PUSH rc=0
+[2026-12-23 17:27:39] cycle OK closed=8978 open=1403 updated=2026-12-23 17:26:30
+[2026-12-23 17:29:42] reused the sync's always-open browser (port 9222)
+[2026-12-23 17:29:42] LOGGED IN
+[2026-12-23 17:29:52] pulled off=0 n=4000 accum=4000
+[2026-12-23 17:30:04] pulled off=4000 n=4000 accum=8000
+[2026-12-23 17:31:12] pulled off=8000 n=4000 accum=12000
+[2026-12-23 17:31:50] pulled off=12000 n=2103 accum=14103
+[2026-12-23 17:31:50] task index refreshed (6361 asset tags)
+[2026-12-23 17:31:51] updated dashboard_data.json itr_summary.live
+[2026-12-23 17:31:52]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-23 17:31:52]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-23 17:31 (closed=8979) rc=0 [main 614890fe] ITR live update 2026-12-23 17:31 (closed=8979)
+ 1 file changed, 24 insertions(+), 24 deletions(-)
+[2026-12-23 17:32:00]  >> git push OK
+[2026-12-23 17:32:31]  >> published itr_live_state.json (462082 bytes)
+[2026-12-23 17:32:36]  >> platform publish OK (1 file(s) updated, closed=8979)
+[2026-12-23 17:32:36] PAGES PUSH rc=0
+[2026-12-23 17:32:36] cycle OK closed=8979 open=1402 updated=2026-12-23 17:31:51
+[2026-12-23 17:34:37] reused the sync's always-open browser (port 9222)
+[2026-12-23 17:34:37] LOGGED IN
+[2026-12-23 17:34:51] pulled off=0 n=4000 accum=4000
+[2026-12-23 17:35:05] pulled off=4000 n=4000 accum=8000
+[2026-12-23 17:36:10] pulled off=8000 n=4000 accum=12000
+[2026-12-23 17:36:47] pulled off=12000 n=2103 accum=14103
+[2026-12-23 17:36:47] task index refreshed (6361 asset tags)
+[2026-12-23 17:36:48] updated dashboard_data.json itr_summary.live
+[2026-12-23 17:36:50]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-23 17:36:50]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-23 17:36 (closed=8982) rc=0 [main 83b4421c] ITR live update 2026-12-23 17:36 (closed=8982)
+ 1 file changed, 52 insertions(+), 52 deletions(-)
+[2026-12-23 17:36:56]  >> git push OK
+[2026-12-23 17:37:18]  .. itr_live_state.json publish hiccup (IncompleteRead(580917 bytes read, 56706 more expected)) - retrying
+[2026-12-23 17:37:28]  >> published itr_live_state.json (462126 bytes)
+[2026-12-23 17:37:34]  >> platform publish OK (1 file(s) updated, closed=8982)
+[2026-12-23 17:37:34] PAGES PUSH rc=0
+[2026-12-23 17:37:34] cycle OK closed=8982 open=1399 updated=2026-12-23 17:36:48
+[2026-12-23 19:49:16] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-23 19:49:18] no browser on 9222 - skipping this cycle (open SmartCloud and it resumes)
+[2026-12-23 19:49:18] no pull tab this cycle - retrying in 120s
+[2026-12-23 19:49:36] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-23 19:49:36] no browser on 9222 - skipping this cycle (open SmartCloud and it resumes)
+[2026-12-23 19:49:36] no pull tab this cycle - retrying in 120s
+[2026-12-23 19:50:37] no browser on 9222 - skipping this cycle (open SmartCloud and it resumes)
+[2026-12-23 19:50:37] no pull tab this cycle - retrying in 120s
+[2026-12-24 07:28:28] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-24 07:28:33] opened the one pull tab (none was open)
+[2026-12-24 07:28:33] reused the sync's always-open browser (port 9222)
+[2026-12-24 07:29:22] session expired -> auto-login
+[2026-12-24 07:29:29] ssologin click: ok
+[2026-12-24 07:29:39] sso handoff -> verify password page
+[2026-12-24 07:29:42] verify submit: submitted
+[2026-12-24 07:35:31] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-24 07:35:32] no browser on 9222 - skipping this cycle (open SmartCloud and it resumes)
+[2026-12-24 07:35:32] no pull tab this cycle - retrying in 120s
+[2026-12-24 07:35:47] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-24 07:35:47] no browser on 9222 - skipping this cycle (open SmartCloud and it resumes)
+[2026-12-24 07:35:47] no pull tab this cycle - retrying in 120s
+[2026-12-24 07:37:13] opened the one pull tab (none was open)
+[2026-12-24 07:37:13] reused the sync's always-open browser (port 9222)
+[2026-12-24 07:38:01] session expired -> auto-login
+[2026-12-24 07:38:01] pull attempt 1 crashed: Page.wait_for_timeout: Target page, context or browser has been closed
+[2026-12-24 07:38:01] pull retry 2/3 - reloading Switchboard
+[2026-12-24 07:38:01] cycle got no complete data (fail 1/3)
