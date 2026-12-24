@@ -143953,3 +143953,34 @@ Call log:
 [2026-12-24 16:58:40]  >> platform publish OK (1 file(s) updated, closed=8986)
 [2026-12-24 16:58:40] PAGES PUSH rc=0
 [2026-12-24 16:58:40] cycle OK closed=8986 open=1395 updated=2026-12-24 16:58:06
+[2026-12-24 17:00:44] closed frozen tab 71067ADF https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-24 17:00:44] pre-cycle cleanup: 1 wedged tab(s) closed
+[2026-12-24 17:00:45] reused the sync's always-open browser (port 9222)
+[2026-12-24 17:00:45] LOGGED IN
+[2026-12-24 17:01:14] pulled off=0 n=4000 accum=4000
+[2026-12-24 17:01:42] pulled off=4000 n=4000 accum=8000
+[2026-12-24 17:02:40] pulled off=8000 n=4000 accum=12000
+[2026-12-24 17:15:40] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-24 17:15:54] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-24 17:15:58] closed pull tab (will reopen) CB390AD8 https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-24 17:15:58] pre-cycle cleanup: 1 wedged tab(s) closed
+[2026-12-24 17:16:05] opened the one pull tab (none was open)
+[2026-12-24 17:16:05] reused the sync's always-open browser (port 9222)
+[2026-12-24 17:16:05] LOGGED IN
+[2026-12-24 17:16:33] pulled off=0 n=4000 accum=4000
+[2026-12-24 17:17:12] pulled off=4000 n=4000 accum=8000
+[2026-12-24 17:17:51] pulled off=8000 n=4000 accum=12000
+[2026-12-24 17:18:13] pulled off=12000 n=2103 accum=14103
+[2026-12-24 17:18:13] task index refreshed (6361 asset tags)
+[2026-12-24 17:18:13] milestone_map: 290 subsystems
+[2026-12-24 17:18:14] updated dashboard_data.json itr_summary.live
+[2026-12-24 17:18:17]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-24 17:18:17]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-24 17:18 (closed=8988) rc=0 [main 806704e6] ITR live update 2026-12-24 17:18 (closed=8988)
+ 1 file changed, 45 insertions(+), 39 deletions(-)
+[2026-12-24 17:18:25]  >> git push OK
+[2026-12-24 17:18:34]  >> published itr_live_state.json (462371 bytes)
+[2026-12-24 17:18:39]  >> platform publish OK (1 file(s) updated, closed=8988)
+[2026-12-24 17:18:39] PAGES PUSH rc=0
+[2026-12-24 17:18:39] cycle OK closed=8988 open=1393 updated=2026-12-24 17:18:14
+[2026-12-24 17:20:39] reused the sync's always-open browser (port 9222)
+[2026-12-24 17:20:39] LOGGED IN
