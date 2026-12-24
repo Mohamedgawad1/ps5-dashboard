@@ -142169,3 +142169,31 @@ Call log:
 [2026-12-24 08:18:18]  >> platform publish OK (1 file(s) updated, closed=8984)
 [2026-12-24 08:18:18] PAGES PUSH rc=0
 [2026-12-24 08:18:18] cycle OK closed=8984 open=1397 updated=2026-12-24 08:17:58
+[2026-12-24 08:20:18] reused the sync's always-open browser (port 9222)
+[2026-12-24 08:20:18] LOGGED IN
+[2026-12-24 08:20:32] pulled off=0 n=4000 accum=4000
+[2026-12-24 08:20:51] pulled off=4000 n=4000 accum=8000
+[2026-12-24 08:21:05] pulled off=8000 n=4000 accum=12000
+[2026-12-24 08:21:16] pulled off=12000 n=2103 accum=14103
+[2026-12-24 08:21:16] task index refreshed (6361 asset tags)
+[2026-12-24 08:21:17] updated dashboard_data.json itr_summary.live
+[2026-12-24 08:21:18]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-24 08:21:19]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-24 08:21 (closed=8984) rc=0 [main 6d98f731] ITR live update 2026-12-24 08:21 (closed=8984)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-24 08:21:25]  >> git push OK
+[2026-12-24 08:21:33]  >> published itr_live_state.json (462116 bytes)
+[2026-12-24 08:21:36]  >> platform publish OK (1 file(s) updated, closed=8984)
+[2026-12-24 08:21:36] PAGES PUSH rc=0
+[2026-12-24 08:21:36] cycle OK closed=8984 open=1397 updated=2026-12-24 08:21:16
+[2026-12-24 08:39:25] closed frozen tab C65AAD0D https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-24 08:39:25] pre-cycle cleanup: 1 wedged tab(s) closed
+[2026-12-24 08:39:25] reused the sync's always-open browser (port 9222)
+[2026-12-24 08:39:25] LOGGED IN
+[2026-12-24 08:39:25] err off=0: [object Object]
+[2026-12-24 08:39:25] pull retry 2/3 - reloading Switchboard
+[2026-12-24 08:39:30] LOGGED IN
+[2026-12-24 08:39:30] err off=0: [object Object]
+[2026-12-24 08:39:30] pull retry 3/3 - reloading Switchboard
+[2026-12-24 08:39:34] LOGGED IN
+[2026-12-24 08:39:34] err off=0: [object Object]
+[2026-12-24 08:39:34] cycle got no complete data (fail 1/3)
