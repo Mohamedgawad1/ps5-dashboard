@@ -145961,3 +145961,22 @@ Call log:
 [2026-12-25 15:36:54] LOGGED IN
 [2026-12-25 15:37:09] pulled off=0 n=4000 accum=4000
 [2026-12-25 15:37:35] pulled off=4000 n=4000 accum=8000
+[2026-12-25 15:51:54] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-25 15:51:58] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-25 15:52:02] closed pull tab (will reopen) FB95EFCB https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-25 15:52:02] pre-cycle cleanup: 1 wedged tab(s) closed
+[2026-12-25 15:52:07] opened the one pull tab (none was open)
+[2026-12-25 15:52:07] reused the sync's always-open browser (port 9222)
+[2026-12-25 15:52:55] session expired -> auto-login
+[2026-12-25 15:52:59] ssologin click: ok
+[2026-12-25 15:53:09] sso handoff -> verify password page
+[2026-12-25 15:53:12] verify submit: submitted
+[2026-12-25 15:54:57] auto-login attempt 1 still not logged in
+[2026-12-25 15:55:03] ssologin click: ok
+[2026-12-25 15:55:13] sso handoff -> verify password page
+[2026-12-25 15:55:15] verify submit: submitted
+[2026-12-25 15:57:01] auto-login attempt 2 still not logged in
+[2026-12-25 15:57:05] ssologin click: ok
+[2026-12-25 15:57:15] sso handoff -> verify password page
+[2026-12-25 15:57:18] verify submit: submitted
+[2026-12-25 15:59:02] auto-login attempt 3 still not logged in
