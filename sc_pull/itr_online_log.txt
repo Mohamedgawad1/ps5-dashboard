@@ -146289,3 +146289,39 @@ Call log:
 [2026-12-26 07:19:13] no pull tab this cycle - retrying in 120s
 [2026-12-26 07:20:15] no browser on 9222 - skipping this cycle (open SmartCloud and it resumes)
 [2026-12-26 07:20:15] no pull tab this cycle - retrying in 120s
+[2026-12-26 07:21:16] no browser on 9222 - skipping this cycle (open SmartCloud and it resumes)
+[2026-12-26 07:21:19] no pull tab this cycle - retrying in 120s
+[2026-12-26 07:22:25] opened the one pull tab (none was open)
+[2026-12-26 07:22:25] reused the sync's always-open browser (port 9222)
+[2026-12-26 07:23:13] session expired -> auto-login
+[2026-12-26 07:23:18] ssologin click: ok
+[2026-12-26 07:23:28] sso handoff -> verify password page
+[2026-12-26 07:23:31] verify submit: submitted
+[2026-12-26 07:25:15] auto-login attempt 1 still not logged in
+[2026-12-26 07:25:19] ssologin click: ok
+[2026-12-26 07:25:29] sso handoff -> verify password page
+[2026-12-26 07:25:31] verify submit: submitted
+[2026-12-26 07:25:44] pull attempt 1 crashed: Page.wait_for_timeout: Target page, context or browser has been closed
+[2026-12-26 07:25:44] pull retry 2/3 - reloading Switchboard
+[2026-12-26 07:25:44] cycle got no complete data (fail 1/3)
+[2026-12-26 07:27:51] opened the one pull tab (none was open)
+[2026-12-26 07:27:51] reused the sync's always-open browser (port 9222)
+[2026-12-26 07:27:52] LOGGED IN
+[2026-12-26 07:28:09] pulled off=0 n=4000 accum=4000
+[2026-12-26 07:28:24] pulled off=4000 n=4000 accum=8000
+[2026-12-26 07:28:36] pulled off=8000 n=4000 accum=12000
+[2026-12-26 07:28:44] pulled off=12000 n=2103 accum=14103
+[2026-12-26 07:28:44] task index refreshed (6361 asset tags)
+[2026-12-26 07:28:44] milestone_map: 290 subsystems
+[2026-12-26 07:28:45] updated dashboard_data.json itr_summary.live
+[2026-12-26 07:28:48]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-26 07:28:49]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-26 07:28 (closed=8993) rc=0 [main 6b14a308] ITR live update 2026-12-26 07:28 (closed=8993)
+ 6 files changed, 84 insertions(+), 20 deletions(-)
+[2026-12-26 07:29:00]  >> git push OK
+[2026-12-26 07:29:06]  >> published itr_live_state.json (462038 bytes)
+[2026-12-26 07:29:11]  >> platform publish OK (1 file(s) updated, closed=8993)
+[2026-12-26 07:29:11] PAGES PUSH rc=0
+[2026-12-26 07:29:11] cycle OK closed=8993 open=1388 updated=2026-12-26 07:28:45
+[2026-12-26 07:31:11] reused the sync's always-open browser (port 9222)
+[2026-12-26 07:31:11] LOGGED IN
+[2026-12-26 07:31:21] pulled off=0 n=4000 accum=4000
