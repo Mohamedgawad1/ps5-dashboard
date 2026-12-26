@@ -148419,3 +148419,97 @@ Call log:
 [2026-12-26 15:26:33] LOGGED IN
 [2026-12-26 15:26:33] err off=0: [object Object]
 [2026-12-26 15:26:33] cycle got no complete data (fail 2/3)
+[2026-12-26 15:28:34] reused the sync's always-open browser (port 9222)
+[2026-12-26 15:28:34] LOGGED IN
+[2026-12-26 15:28:34] err off=0: [object Object]
+[2026-12-26 15:28:34] pull retry 2/3 - reloading Switchboard
+[2026-12-26 15:28:38] LOGGED IN
+[2026-12-26 15:28:38] err off=0: [object Object]
+[2026-12-26 15:28:38] pull retry 3/3 - reloading Switchboard
+[2026-12-26 15:28:42] LOGGED IN
+[2026-12-26 15:28:42] err off=0: [object Object]
+[2026-12-26 15:28:42] cycle got no complete data (fail 3/3)
+[2026-12-26 15:28:42] !! 3 cycles in a row failed - exiting so the watchdog restarts a clean session
+[2026-12-26 15:28:47] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-26 15:29:08] reuse failed: BrowserType.connect_over_cdp: Timeout 20000ms exceeded.
+Call log:
+  -  -> deep frozen-tab check
+[2026-12-26 15:29:13] closed frozen tab 3D9FDF57 https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/EditForm.aspx?ID=2
+[2026-12-26 15:29:33] reuse failed after cleanup: BrowserType.connect_over_cdp: Timeout 20000ms exceeded.
+Call log:
+  -  -> will retry next cycle
+[2026-12-26 15:29:35] LOOP ERR: BrowserType.connect_over_cdp: Timeout 20000ms exceeded.
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+  - <ws connecting> ws://127.0.0.1:9222/devtools/browser/3950f1 (fail 1/3)
+[2026-12-26 15:30:39] closed frozen tab 7E70B977 https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-26 15:30:43] closed frozen tab CC6406F4 https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-26 15:30:43] pre-cycle cleanup: 2 wedged tab(s) closed
+[2026-12-26 15:30:43] reused the sync's always-open browser (port 9222)
+[2026-12-26 15:30:43] LOGGED IN
+[2026-12-26 15:30:43] err off=0: [object Object]
+[2026-12-26 15:30:43] pull retry 2/3 - reloading Switchboard
+[2026-12-26 15:30:48] LOGGED IN
+[2026-12-26 15:30:48] err off=0: [object Object]
+[2026-12-26 15:30:48] pull retry 3/3 - reloading Switchboard
+[2026-12-26 15:30:52] LOGGED IN
+[2026-12-26 15:30:52] err off=0: [object Object]
+[2026-12-26 15:30:52] cycle got no complete data (fail 2/3)
+[2026-12-26 15:32:52] reused the sync's always-open browser (port 9222)
+[2026-12-26 15:32:52] LOGGED IN
+[2026-12-26 15:32:52] err off=0: [object Object]
+[2026-12-26 15:32:52] pull retry 2/3 - reloading Switchboard
+[2026-12-26 15:32:56] LOGGED IN
+[2026-12-26 15:32:56] err off=0: [object Object]
+[2026-12-26 15:32:56] pull retry 3/3 - reloading Switchboard
+[2026-12-26 15:33:00] LOGGED IN
+[2026-12-26 15:33:00] err off=0: [object Object]
+[2026-12-26 15:33:00] cycle got no complete data (fail 3/3)
+[2026-12-26 15:33:00] !! 3 cycles in a row failed - exiting so the watchdog restarts a clean session
+[2026-12-26 15:33:06] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-26 15:33:07] reused the sync's always-open browser (port 9222)
+[2026-12-26 15:33:07] LOGGED IN
+[2026-12-26 15:33:07] err off=0: [object Object]
+[2026-12-26 15:33:07] pull retry 2/3 - reloading Switchboard
+[2026-12-26 15:33:11] LOGGED IN
+[2026-12-26 15:33:11] err off=0: [object Object]
+[2026-12-26 15:33:11] pull retry 3/3 - reloading Switchboard
+[2026-12-26 15:33:15] LOGGED IN
+[2026-12-26 15:33:15] err off=0: [object Object]
+[2026-12-26 15:33:15] cycle got no complete data (fail 1/3)
+[2026-12-26 15:35:15] reused the sync's always-open browser (port 9222)
+[2026-12-26 15:35:15] LOGGED IN
+[2026-12-26 15:35:15] err off=0: [object Object]
+[2026-12-26 15:35:15] pull retry 2/3 - reloading Switchboard
+[2026-12-26 15:35:19] LOGGED IN
+[2026-12-26 15:35:19] err off=0: [object Object]
+[2026-12-26 15:35:19] pull retry 3/3 - reloading Switchboard
+[2026-12-26 15:35:23] LOGGED IN
+[2026-12-26 15:35:23] err off=0: [object Object]
+[2026-12-26 15:35:23] cycle got no complete data (fail 2/3)
+[2026-12-26 15:37:24] reused the sync's always-open browser (port 9222)
+[2026-12-26 15:37:24] LOGGED IN
+[2026-12-26 15:37:24] err off=0: [object Object]
+[2026-12-26 15:37:24] pull retry 2/3 - reloading Switchboard
+[2026-12-26 15:37:28] LOGGED IN
+[2026-12-26 15:37:28] err off=0: [object Object]
+[2026-12-26 15:37:28] pull retry 3/3 - reloading Switchboard
+[2026-12-26 15:37:32] LOGGED IN
+[2026-12-26 15:37:32] err off=0: [object Object]
+[2026-12-26 15:37:32] cycle got no complete data (fail 3/3)
+[2026-12-26 15:37:32] !! 3 cycles in a row failed - exiting so the watchdog restarts a clean session
+[2026-12-26 15:37:37] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-26 15:37:38] reused the sync's always-open browser (port 9222)
+[2026-12-26 15:37:38] LOGGED IN
+[2026-12-26 15:37:38] err off=0: [object Object]
+[2026-12-26 15:37:38] pull retry 2/3 - reloading Switchboard
+[2026-12-26 15:37:42] LOGGED IN
+[2026-12-26 15:37:42] err off=0: [object Object]
+[2026-12-26 15:37:42] pull retry 3/3 - reloading Switchboard
+[2026-12-26 15:37:46] LOGGED IN
+[2026-12-26 15:37:46] err off=0: [object Object]
+[2026-12-26 15:37:46] cycle got no complete data (fail 1/3)
+[2026-12-26 15:39:46] reused the sync's always-open browser (port 9222)
+[2026-12-26 15:39:46] LOGGED IN
+[2026-12-26 15:39:46] err off=0: [object Object]
+[2026-12-26 15:39:46] pull retry 2/3 - reloading Switchboard
