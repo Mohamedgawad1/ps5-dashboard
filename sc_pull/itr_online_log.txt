@@ -150865,3 +150865,85 @@ Call log:
 [2026-12-28 17:19:20]  >> platform publish OK (1 file(s) updated, closed=8998)
 [2026-12-28 17:19:20] PAGES PUSH rc=0
 [2026-12-28 17:19:20] cycle OK closed=8998 open=1383 updated=2026-12-28 17:18:58
+[2026-12-28 17:21:21] reused the sync's always-open browser (port 9222)
+[2026-12-28 17:21:21] LOGGED IN
+[2026-12-28 17:21:31] pulled off=0 n=4000 accum=4000
+[2026-12-28 17:21:39] pulled off=4000 n=4000 accum=8000
+[2026-12-28 17:21:47] pulled off=8000 n=4000 accum=12000
+[2026-12-28 17:21:51] pulled off=12000 n=2103 accum=14103
+[2026-12-28 17:21:51] task index refreshed (6361 asset tags)
+[2026-12-28 17:21:52] updated dashboard_data.json itr_summary.live
+[2026-12-28 17:21:53]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-28 17:21:54]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-28 17:21 (closed=8998) rc=0 [main d9a12ac6] ITR live update 2026-12-28 17:21 (closed=8998)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-28 17:22:57]  !! push failed: ["fatal: unable to access 'https://github.com/Mohamedgawad1/ps5-dashboard.git/': Operation too slow. Less than 1000 bytes/sec transferred the last 60 seconds"]
+[2026-12-28 17:23:58]  .. itr_live_state.json publish hiccup (<urlopen error _ssl.c:1059: The handshake operation timed out>) - retrying
+[2026-12-28 17:24:13]  >> published itr_live_state.json (462145 bytes)
+[2026-12-28 17:24:18]  >> platform publish OK (1 file(s) updated, closed=8998)
+[2026-12-28 17:24:18] PAGES PUSH rc=0
+[2026-12-28 17:24:18] cycle OK closed=8998 open=1383 updated=2026-12-28 17:21:52
+[2026-12-28 17:26:18] reused the sync's always-open browser (port 9222)
+[2026-12-28 17:26:18] LOGGED IN
+[2026-12-28 17:26:28] pulled off=0 n=4000 accum=4000
+[2026-12-28 17:26:42] pulled off=4000 n=4000 accum=8000
+[2026-12-28 17:26:50] pulled off=8000 n=4000 accum=12000
+[2026-12-28 17:26:54] pulled off=12000 n=2103 accum=14103
+[2026-12-28 17:26:54] task index refreshed (6361 asset tags)
+[2026-12-28 17:26:55] updated dashboard_data.json itr_summary.live
+[2026-12-28 17:26:56]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-28 17:26:56]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-28 17:26 (closed=8998) rc=0 [main 83abc30d] ITR live update 2026-12-28 17:26 (closed=8998)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-28 17:27:03]  >> git push OK
+[2026-12-28 17:27:12]  >> published itr_live_state.json (462145 bytes)
+[2026-12-28 17:27:16]  >> platform publish OK (1 file(s) updated, closed=8998)
+[2026-12-28 17:27:16] PAGES PUSH rc=0
+[2026-12-28 17:27:16] cycle OK closed=8998 open=1383 updated=2026-12-28 17:26:55
+[2026-12-28 17:29:16] reused the sync's always-open browser (port 9222)
+[2026-12-28 17:29:16] LOGGED IN
+[2026-12-28 17:29:24] pulled off=0 n=4000 accum=4000
+[2026-12-28 17:29:32] pulled off=4000 n=4000 accum=8000
+[2026-12-28 17:29:40] pulled off=8000 n=4000 accum=12000
+[2026-12-28 17:29:45] pulled off=12000 n=2103 accum=14103
+[2026-12-28 17:29:45] task index refreshed (6361 asset tags)
+[2026-12-28 17:29:46] updated dashboard_data.json itr_summary.live
+[2026-12-28 17:29:50]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-28 17:29:50]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-28 17:29 (closed=8998) rc=0 [main 9ae58604] ITR live update 2026-12-28 17:29 (closed=8998)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-28 17:29:56]  >> git push OK
+[2026-12-28 17:30:04]  >> published itr_live_state.json (462145 bytes)
+[2026-12-28 17:30:08]  >> platform publish OK (1 file(s) updated, closed=8998)
+[2026-12-28 17:30:08] PAGES PUSH rc=0
+[2026-12-28 17:30:08] cycle OK closed=8998 open=1383 updated=2026-12-28 17:29:46
+[2026-12-28 17:32:08] reused the sync's always-open browser (port 9222)
+[2026-12-28 17:32:08] LOGGED IN
+[2026-12-28 17:32:18] pulled off=0 n=4000 accum=4000
+[2026-12-28 17:32:25] pulled off=4000 n=4000 accum=8000
+[2026-12-28 17:32:33] pulled off=8000 n=4000 accum=12000
+[2026-12-28 17:32:37] pulled off=12000 n=2103 accum=14103
+[2026-12-28 17:32:37] task index refreshed (6361 asset tags)
+[2026-12-28 17:32:38] updated dashboard_data.json itr_summary.live
+[2026-12-28 17:32:39]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-28 17:32:39]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-28 17:32 (closed=8998) rc=0 [main 48c0d2c1] ITR live update 2026-12-28 17:32 (closed=8998)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-28 17:32:45]  >> git push OK
+[2026-12-28 17:34:48]  .. itr_live_state.json publish hiccup (The read operation timed out) - retrying
+[2026-12-28 17:34:57]  >> published itr_live_state.json (462145 bytes)
+[2026-12-28 17:35:01]  >> platform publish OK (1 file(s) updated, closed=8998)
+[2026-12-28 17:35:01] PAGES PUSH rc=0
+[2026-12-28 17:35:01] cycle OK closed=8998 open=1383 updated=2026-12-28 17:32:38
+[2026-12-28 17:37:01] reused the sync's always-open browser (port 9222)
+[2026-12-28 17:37:01] LOGGED IN
+[2026-12-28 17:37:27] pulled off=0 n=4000 accum=4000
+[2026-12-28 17:38:09] pulled off=4000 n=4000 accum=8000
+[2026-12-28 17:39:01] pulled off=8000 n=4000 accum=12000
+[2026-12-28 17:39:16] pulled off=12000 n=2103 accum=14103
+[2026-12-28 17:39:16] task index refreshed (6361 asset tags)
+[2026-12-28 17:39:16] updated dashboard_data.json itr_summary.live
+[2026-12-28 17:39:17]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-28 17:39:18]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-28 17:39 (closed=8998) rc=0 [main 5825d807] ITR live update 2026-12-28 17:39 (closed=8998)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-28 17:39:27]  >> git push OK
+[2026-12-28 17:39:40]  >> published itr_live_state.json (462145 bytes)
+[2026-12-28 17:39:46]  >> platform publish OK (1 file(s) updated, closed=8998)
+[2026-12-28 17:39:46] PAGES PUSH rc=0
+[2026-12-28 17:39:46] cycle OK closed=8998 open=1383 updated=2026-12-28 17:39:16
