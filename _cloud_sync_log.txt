@@ -21600,3 +21600,8 @@
 2026-12-28 09:06:20 [mirror] PAGES -> _files
 2026-12-28 09:06:20 [done] build in 2685s
 2026-12-28 16:04:12 [warn] cloud fetch failed: The read operation timed out
+2026-12-28 18:04:40 ==================================================
+2026-12-28 18:04:40 cloud_auto_update started (interval 300s)
+2026-12-28 18:04:40 [warn] cloud fetch failed: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-12-28 18:09:41 [trigger] state changed -> rebuilding downloads+pages
+2026-12-28 18:09:41 >> cloud->DPR
