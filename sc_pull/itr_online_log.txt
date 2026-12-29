@@ -152326,3 +152326,36 @@ Call log:
 [2026-12-29 15:38:22] verify submit: submitted
 [2026-12-29 15:40:14] auto-login attempt 1 still not logged in
 [2026-12-29 15:40:23] ssologin click: ok
+[2026-12-29 15:42:11] auto-login attempt 2 still not logged in
+[2026-12-29 15:42:17] ssologin click: ok
+[2026-12-29 15:42:27] sso handoff -> verify password page
+[2026-12-29 15:42:29] verify submit: submitted
+[2026-12-29 15:44:36] auto-login attempt 3 still not logged in
+[2026-12-29 15:49:28] LOGGED IN
+[2026-12-29 15:50:45] pulled off=0 n=4000 accum=4000
+[2026-12-29 15:51:50] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-29 15:51:53] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-29 15:51:57] closed frozen tab DF4BF975 https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-29 15:51:57] pre-cycle cleanup: 1 wedged tab(s) closed
+[2026-12-29 15:52:02] opened the one pull tab (none was open)
+[2026-12-29 15:52:02] reused the sync's always-open browser (port 9222)
+[2026-12-29 15:52:02] LOGGED IN
+[2026-12-29 15:52:15] pulled off=0 n=4000 accum=4000
+[2026-12-29 15:52:39] pulled off=4000 n=4000 accum=8000
+[2026-12-29 15:53:12] pulled off=8000 n=4000 accum=12000
+[2026-12-29 15:53:31] pulled off=12000 n=2103 accum=14103
+[2026-12-29 15:53:31] task index refreshed (6361 asset tags)
+[2026-12-29 15:53:31] milestone_map: 290 subsystems
+[2026-12-29 15:53:32] updated dashboard_data.json itr_summary.live
+[2026-12-29 15:53:33]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-29 15:53:33]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-29 15:53 (closed=9000) rc=0 [main 06530c10] ITR live update 2026-12-29 15:53 (closed=9000)
+ 1 file changed, 25 insertions(+), 25 deletions(-)
+[2026-12-29 15:53:45]  >> git push OK
+[2026-12-29 15:53:57]  >> published itr_live_state.json (462263 bytes)
+[2026-12-29 15:54:04]  >> platform publish OK (1 file(s) updated, closed=9000)
+[2026-12-29 15:54:04] PAGES PUSH rc=0
+[2026-12-29 15:54:04] cycle OK closed=9000 open=1381 updated=2026-12-29 15:53:32
+[2026-12-29 15:56:14] reused the sync's always-open browser (port 9222)
+[2026-12-29 15:56:14] LOGGED IN
+[2026-12-29 15:57:58] pulled off=0 n=4000 accum=4000
+[2026-12-29 15:59:22] pulled off=4000 n=4000 accum=8000
