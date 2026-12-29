@@ -413,19 +413,56 @@ def _best_tag_form(tag):
     return candidates[1] if candidates[1] != tag else tag
 
 
+def _expand_short_tags(tags):
+    """PDF tag lists often omit the trailing '-CR01'/'-CC01' suffix that SmartCloud
+    uses (e.g. 'PS5-08-01LS-0501' on the form vs 'PS5-08-01LS-0501-CR01' on the
+    platform). Expand each short tag against the live task index, preferring the
+    suffix shared by the majority of tags in the same RFI."""
+    try:
+        idx = task_index()
+    except Exception:
+        idx = {}
+    if not idx or not tags:
+        return tags
+    candidates = {}
+    votes = {}
+    for t in tags:
+        if t in idx:
+            candidates[t] = [t]
+            continue
+        hits = sorted(k for k in idx if k.startswith(t + "-"))
+        candidates[t] = hits
+        for k in hits:
+            suf = k[len(t):]
+            votes[suf] = votes.get(suf, 0) + 1
+    common = max(votes, key=votes.get) if votes else None
+    out = []
+    for t in tags:
+        hits = candidates.get(t, [])
+        if t in idx:
+            out.append(t)
+        elif hits:
+            preferred = t + common if common and (t + common) in hits else None
+            out.append(preferred or hits[0])
+        else:
+            out.append(t)
+    return out
+
+
 def _complete_short_tags(tags):
     """A tag cut at the line break can lose its numeric segment: 'PS5-85BT-1904-CJ01'.
-    The rest of the list still carries it, so borrow it from the majority."""
+    The rest of the list still carries it, so borrow it from the majority. Tags
+    missing their trailing '-CR01'/'-CC01' suffix are expanded from the live index."""
     full = [t for t in tags if re.match(r"^[A-Z0-9]+-\d{2}-", t)]
     if not full:
-        return tags
+        return _expand_short_tags([_best_tag_form(t) for t in tags])
     seg = re.match(r"^[A-Z0-9]+-(\d{2})-", full[0]).group(1)
     out = []
     for t in tags:
         if re.match(r"^[A-Z0-9]+-[A-Z]{2,4}-", t):
             t = re.sub(r"^([A-Z0-9]+)-", r"\1-%s-" % seg, t)
         out.append(t)
-    return [_best_tag_form(t) for t in out]
+    return _expand_short_tags([_best_tag_form(t) for t in out])
 
 
 def read_pdf(path):
