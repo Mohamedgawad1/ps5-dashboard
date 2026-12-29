@@ -21639,3 +21639,28 @@
 2026-12-29 07:47:04    [map] NOT writing RFC values - check the column map first
 2026-12-29 07:47:04    [sync] RFC PROGRESS column map unresolved - skipping the RFC sheet entirely (file left untouched)
 2026-12-29 07:47:04 >> local->DPR
+2026-12-29 08:04:30    [summery-sync] latest = PS-5 COMPLETIONS DPR SUMMARY -28-Dec-2026.xlsx  (edits: 94113 cells / 0 notes)
+2026-12-29 08:04:30      [summery-sync] OK -> 67000 cells, 0 notes written, 15853 skipped (no matching column)
+2026-12-29 08:04:30 >> explorer rebuild
+2026-12-29 08:06:02      OV itr   : ovTasks_TestsPlanned_1369.xlsx -> 14103+9679 rows, 16835 updates
+2026-12-29 08:06:02      Punch rows: 5421 | ITR rows: 23782 | RFC: 254 | Miles: 292
+2026-12-29 08:06:02      Subsystems: 294 | max punch/sub: 197 | max itr/sub: 1153
+2026-12-29 08:06:02      Carry-over: 0 notes, 0 colored rows, 24965 pinned cells
+2026-12-29 08:06:02    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 SUBSYSTEM EXPLORER.xlsx
+2026-12-29 08:06:02    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\subsystem_explorer.html
+2026-12-29 08:06:02 >> dashboard xlsm
+2026-12-29 08:08:37    Source : C:\Users\mylap\Downloads\PS-5 COMPLETIONS DPR SUMMARY -28-Dec-2026.xlsx
+2026-12-29 08:08:37      ITR rows 12 | Punch disc 10 | Miles 292 | Detail P 5421 | Detail I 23782 | RFC 254
+2026-12-29 08:08:37      Carry-over: dash 1 notes | detail 0 notes | 1 colored rows | 0 platform colors | 24966 pinned cells
+2026-12-29 08:08:37    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 DPR DASHBOARD.xlsm
+2026-12-29 08:08:37 >> platform full sync
+2026-12-29 08:14:38    >>> git commit / pull --rebase / push
+2026-12-29 08:14:38      committed the new build
+2026-12-29 08:14:38      rebased on origin/main
+2026-12-29 08:14:38      pushed to origin/main
+2026-12-29 08:14:38    
+2026-12-29 08:14:38    DONE - platform online + all downloads synced.
+2026-12-29 08:14:38 [mirror] PAGES -> _files
+2026-12-29 08:14:38 [done] build in 3442s
+2026-12-29 08:19:38 [trigger] state changed -> rebuilding downloads+pages
+2026-12-29 08:19:38 >> cloud->DPR
