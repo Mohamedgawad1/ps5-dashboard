@@ -151927,3 +151927,49 @@ Call log:
 [2026-12-29 11:19:32]  >> platform publish OK (1 file(s) updated, closed=8998)
 [2026-12-29 11:19:32] PAGES PUSH rc=0
 [2026-12-29 11:19:32] cycle OK closed=8998 open=1383 updated=2026-12-29 11:19:07
+[2026-12-29 11:21:32] reused the sync's always-open browser (port 9222)
+[2026-12-29 11:21:32] LOGGED IN
+[2026-12-29 11:22:41] pulled off=0 n=4000 accum=4000
+[2026-12-29 11:23:49] pulled off=4000 n=4000 accum=8000
+[2026-12-29 11:24:52] pulled off=8000 n=4000 accum=12000
+[2026-12-29 11:25:24] pulled off=12000 n=2103 accum=14103
+[2026-12-29 11:25:24] task index refreshed (6361 asset tags)
+[2026-12-29 11:25:25] updated dashboard_data.json itr_summary.live
+[2026-12-29 11:25:25]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-29 11:25:26]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-29 11:25 (closed=8998) rc=0 [main 6d588dc0] ITR live update 2026-12-29 11:25 (closed=8998)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-29 11:25:31]  >> git push OK
+[2026-12-29 11:26:03]  .. itr_live_state.json publish hiccup (IncompleteRead(581121 bytes read, 56588 more expected)) - retrying
+[2026-12-29 11:26:11]  >> published itr_live_state.json (462145 bytes)
+[2026-12-29 11:26:15]  >> platform publish OK (1 file(s) updated, closed=8998)
+[2026-12-29 11:26:15] PAGES PUSH rc=0
+[2026-12-29 11:26:15] cycle OK closed=8998 open=1383 updated=2026-12-29 11:25:25
+[2026-12-29 11:28:16] reused the sync's always-open browser (port 9222)
+[2026-12-29 11:28:16] LOGGED IN
+[2026-12-29 11:29:19] pulled off=0 n=4000 accum=4000
+[2026-12-29 11:30:23] pulled off=4000 n=4000 accum=8000
+[2026-12-29 11:31:40] pulled off=8000 n=4000 accum=12000
+[2026-12-29 11:32:40] pulled off=12000 n=2103 accum=14103
+[2026-12-29 11:32:40] task index refreshed (6361 asset tags)
+[2026-12-29 11:32:41] updated dashboard_data.json itr_summary.live
+[2026-12-29 11:32:42]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-29 11:32:42]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-29 11:32 (closed=8998) rc=0 [main aec459ed] ITR live update 2026-12-29 11:32 (closed=8998)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-29 11:32:48]  >> git push OK
+[2026-12-29 11:33:20]  .. itr_live_state.json publish hiccup (IncompleteRead(581177 bytes read, 56532 more expected)) - retrying
+[2026-12-29 11:33:29]  >> published itr_live_state.json (462145 bytes)
+[2026-12-29 11:33:35]  >> platform publish OK (1 file(s) updated, closed=8998)
+[2026-12-29 11:33:35] PAGES PUSH rc=0
+[2026-12-29 11:33:35] cycle OK closed=8998 open=1383 updated=2026-12-29 11:32:41
+[2026-12-29 11:35:35] reused the sync's always-open browser (port 9222)
+[2026-12-29 11:35:35] LOGGED IN
+[2026-12-29 11:36:46] pulled off=0 n=4000 accum=4000
+[2026-12-29 11:37:56] pulled off=4000 n=4000 accum=8000
+[2026-12-29 11:39:10] pulled off=8000 n=4000 accum=12000
+[2026-12-29 11:39:55] pulled off=12000 n=2103 accum=14103
+[2026-12-29 11:39:55] task index refreshed (6361 asset tags)
+[2026-12-29 11:39:56] updated dashboard_data.json itr_summary.live
+[2026-12-29 11:39:56]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-29 11:39:57]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-29 11:39 (closed=8998) rc=0 [main 5dd09e7b] ITR live update 2026-12-29 11:39 (closed=8998)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-29 11:40:03]  >> git push OK
