@@ -151408,3 +151408,35 @@ Call log:
 [2026-12-29 08:37:48] cycle OK closed=8998 open=1383 updated=2026-12-29 08:37:27
 [2026-12-29 08:39:48] reused the sync's always-open browser (port 9222)
 [2026-12-29 08:39:48] LOGGED IN
+[2026-12-29 08:40:27] pulled off=0 n=4000 accum=4000
+[2026-12-29 08:40:56] pulled off=4000 n=4000 accum=8000
+[2026-12-29 08:41:24] pulled off=8000 n=4000 accum=12000
+[2026-12-29 08:41:39] pulled off=12000 n=2103 accum=14103
+[2026-12-29 08:41:39] task index refreshed (6361 asset tags)
+[2026-12-29 08:41:40] updated dashboard_data.json itr_summary.live
+[2026-12-29 08:41:42]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-29 08:41:43]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-29 08:41 (closed=8998) rc=0 [main 892ae671] ITR live update 2026-12-29 08:41 (closed=8998)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-29 08:41:50]  >> git push OK
+[2026-12-29 08:41:55]  >> published itr_live_state.json (462145 bytes)
+[2026-12-29 08:41:59]  >> platform publish OK (1 file(s) updated, closed=8998)
+[2026-12-29 08:41:59] PAGES PUSH rc=0
+[2026-12-29 08:41:59] cycle OK closed=8998 open=1383 updated=2026-12-29 08:41:40
+[2026-12-29 08:43:59] reused the sync's always-open browser (port 9222)
+[2026-12-29 08:43:59] LOGGED IN
+[2026-12-29 08:44:27] pulled off=0 n=4000 accum=4000
+[2026-12-29 08:44:46] pulled off=4000 n=4000 accum=8000
+[2026-12-29 08:45:01] pulled off=8000 n=4000 accum=12000
+[2026-12-29 08:45:06] pulled off=12000 n=2103 accum=14103
+[2026-12-29 08:45:06] task index refreshed (6361 asset tags)
+[2026-12-29 08:45:08] updated dashboard_data.json itr_summary.live
+[2026-12-29 08:45:10]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-29 08:45:10]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-29 08:45 (closed=8998) rc=0 [main 193d2a1e] ITR live update 2026-12-29 08:45 (closed=8998)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-29 08:45:20]  >> git push OK
+[2026-12-29 08:45:26]  >> published itr_live_state.json (462145 bytes)
+[2026-12-29 08:45:30]  >> platform publish OK (1 file(s) updated, closed=8998)
+[2026-12-29 08:45:30] PAGES PUSH rc=0
+[2026-12-29 08:45:30] cycle OK closed=8998 open=1383 updated=2026-12-29 08:45:07
+[2026-12-29 08:47:32] reused the sync's always-open browser (port 9222)
+[2026-12-29 08:47:32] LOGGED IN
