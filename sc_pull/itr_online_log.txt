@@ -154084,3 +154084,20 @@ Call log:
 [2026-12-30 15:35:59] sso handoff -> verify password page
 [2026-12-30 15:36:02] verify submit: submitted
 [2026-12-30 15:37:49] auto-login attempt 3 still not logged in
+[2026-12-30 15:45:34] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-30 15:45:49] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-30 15:45:54] opened the one pull tab (none was open)
+[2026-12-30 15:45:54] reused the sync's always-open browser (port 9222)
+[2026-12-30 15:46:47] session expired -> auto-login
+[2026-12-30 15:46:56] ssologin click: ok
+[2026-12-30 15:47:06] sso handoff -> verify password page
+[2026-12-30 15:47:08] verify submit: submitted
+[2026-12-30 15:48:53] auto-login attempt 1 still not logged in
+[2026-12-30 15:48:59] ssologin click: ok
+[2026-12-30 15:49:09] sso handoff -> verify password page
+[2026-12-30 15:49:11] verify submit: submitted
+[2026-12-30 15:50:56] auto-login attempt 2 still not logged in
+[2026-12-30 15:51:02] ssologin click: ok
+[2026-12-30 15:51:12] sso handoff -> verify password page
+[2026-12-30 15:51:14] verify submit: submitted
+[2026-12-30 15:53:01] auto-login attempt 3 still not logged in
