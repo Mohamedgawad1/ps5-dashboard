@@ -153995,3 +153995,42 @@ Call log:
 [2026-12-30 14:28:15] cycle OK closed=9000 open=1381 updated=2026-12-30 14:27:24
 [2026-12-30 14:30:16] reused the sync's always-open browser (port 9222)
 [2026-12-30 14:30:17] LOGGED IN
+[2026-12-30 14:45:15] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-30 14:45:22] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-30 14:45:27] closed pull tab (will reopen) D536A963 https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-30 14:45:27] pre-cycle cleanup: 1 wedged tab(s) closed
+[2026-12-30 14:45:38] opened the one pull tab (none was open)
+[2026-12-30 14:45:38] reused the sync's always-open browser (port 9222)
+[2026-12-30 14:45:38] LOGGED IN
+[2026-12-30 14:46:57] pulled off=0 n=4000 accum=4000
+[2026-12-30 14:48:21] pulled off=4000 n=4000 accum=8000
+[2026-12-30 14:49:40] pulled off=8000 n=4000 accum=12000
+[2026-12-30 14:50:22] pulled off=12000 n=2103 accum=14103
+[2026-12-30 14:50:23] task index refreshed (6361 asset tags)
+[2026-12-30 14:50:23] milestone_map: 290 subsystems
+[2026-12-30 14:50:24] updated dashboard_data.json itr_summary.live
+[2026-12-30 14:50:25]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-30 14:50:25]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-30 14:50 (closed=9000) rc=0 [main 8cf5b85b] ITR live update 2026-12-30 14:50 (closed=9000)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-30 14:50:31]  >> git push OK
+[2026-12-30 14:50:39]  >> published itr_live_state.json (462131 bytes)
+[2026-12-30 14:50:44]  >> platform publish OK (1 file(s) updated, closed=9000)
+[2026-12-30 14:50:44] PAGES PUSH rc=0
+[2026-12-30 14:50:44] cycle OK closed=9000 open=1381 updated=2026-12-30 14:50:23
+[2026-12-30 14:52:44] reused the sync's always-open browser (port 9222)
+[2026-12-30 14:52:44] LOGGED IN
+[2026-12-30 14:52:46] call err off=0: Page.evaluate: Execution context was destroyed, most likely because of a navigation.
+[2026-12-30 14:52:46] pull retry 2/3 - reloading Switchboard
+[2026-12-30 14:53:38] session expired -> auto-login
+[2026-12-30 14:53:44] ssologin click: ok
+[2026-12-30 14:53:54] sso handoff -> verify password page
+[2026-12-30 14:53:56] verify submit: submitted
+[2026-12-30 14:55:42] auto-login attempt 1 still not logged in
+[2026-12-30 14:55:47] ssologin click: ok
+[2026-12-30 14:55:57] sso handoff -> verify password page
+[2026-12-30 14:56:00] verify submit: submitted
+[2026-12-30 14:57:49] auto-login attempt 2 still not logged in
+[2026-12-30 14:57:54] ssologin click: ok
+[2026-12-30 14:58:04] sso handoff -> verify password page
+[2026-12-30 14:58:06] verify submit: submitted
+[2026-12-30 14:59:56] auto-login attempt 3 still not logged in
