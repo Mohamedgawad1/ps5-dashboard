@@ -154165,3 +154165,30 @@ Call log:
 [2026-12-30 16:51:18] sso handoff -> verify password page
 [2026-12-30 16:51:20] verify submit: submitted
 [2026-12-30 16:53:09] auto-login attempt 3 still not logged in
+[2026-12-30 17:00:54] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-30 17:00:56] opened the one pull tab (none was open)
+[2026-12-30 17:00:56] reused the sync's always-open browser (port 9222)
+[2026-12-30 17:01:45] session expired -> auto-login
+[2026-12-30 17:01:51] ssologin click: ok
+[2026-12-30 17:02:01] sso handoff -> verify password page
+[2026-12-30 17:02:03] verify submit: submitted
+[2026-12-30 17:03:49] auto-login attempt 1 still not logged in
+[2026-12-30 17:03:53] ssologin click: ok
+[2026-12-30 17:04:03] sso handoff -> verify password page
+[2026-12-30 17:04:05] verify submit: submitted
+[2026-12-30 17:05:50] auto-login attempt 2 still not logged in
+[2026-12-30 17:05:55] ssologin click: ok
+[2026-12-30 17:06:05] sso handoff -> verify password page
+[2026-12-30 17:06:07] verify submit: submitted
+[2026-12-30 17:07:52] auto-login attempt 3 still not logged in
+[2026-12-30 17:15:54] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-30 17:16:09] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-30 17:16:12] opened the one pull tab (none was open)
+[2026-12-30 17:16:12] reused the sync's always-open browser (port 9222)
+[2026-12-30 17:17:01] session expired -> auto-login
+[2026-12-30 17:17:05] ssologin click: ok
+[2026-12-30 17:17:15] sso handoff -> verify password page
+[2026-12-30 17:17:17] verify submit: submitted
+[2026-12-30 17:18:10] post-login goto err: Page.goto: net::ERR_NETWORK_CHANGED at https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboar
+[2026-12-30 17:19:10] auto-login attempt 1 still not logged in
+[2026-12-30 17:19:13] ssologin click: no-btn
