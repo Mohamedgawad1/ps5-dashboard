@@ -152600,3 +152600,57 @@ Call log:
 [2026-12-29 17:19:49]  >> platform publish OK (1 file(s) updated, closed=9000)
 [2026-12-29 17:19:49] PAGES PUSH rc=0
 [2026-12-29 17:19:49] cycle OK closed=9000 open=1381 updated=2026-12-29 17:17:43
+[2026-12-29 17:21:50] reused the sync's always-open browser (port 9222)
+[2026-12-29 17:21:50] LOGGED IN
+[2026-12-29 17:22:59] pulled off=0 n=4000 accum=4000
+[2026-12-29 17:24:07] pulled off=4000 n=4000 accum=8000
+[2026-12-29 17:25:07] pulled off=8000 n=4000 accum=12000
+[2026-12-29 17:25:49] pulled off=12000 n=2103 accum=14103
+[2026-12-29 17:25:49] task index refreshed (6361 asset tags)
+[2026-12-29 17:25:50] updated dashboard_data.json itr_summary.live
+[2026-12-29 17:25:52]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-29 17:25:52]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-29 17:25 (closed=9000) rc=0 [main 57dcf180] ITR live update 2026-12-29 17:25 (closed=9000)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-29 17:25:57]  >> git push OK
+[2026-12-29 17:26:11]  >> published itr_live_state.json (462263 bytes)
+[2026-12-29 17:26:15]  >> platform publish OK (1 file(s) updated, closed=9000)
+[2026-12-29 17:26:15] PAGES PUSH rc=0
+[2026-12-29 17:26:15] cycle OK closed=9000 open=1381 updated=2026-12-29 17:25:50
+[2026-12-29 17:28:15] reused the sync's always-open browser (port 9222)
+[2026-12-29 17:28:15] LOGGED IN
+[2026-12-29 17:29:18] pulled off=0 n=4000 accum=4000
+[2026-12-29 17:30:23] pulled off=4000 n=4000 accum=8000
+[2026-12-29 17:31:23] pulled off=8000 n=4000 accum=12000
+[2026-12-29 17:31:54] pulled off=12000 n=2103 accum=14103
+[2026-12-29 17:31:54] task index refreshed (6361 asset tags)
+[2026-12-29 17:31:55] updated dashboard_data.json itr_summary.live
+[2026-12-29 17:31:56]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-29 17:31:56]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-29 17:31 (closed=9000) rc=0 [main 718e1f67] ITR live update 2026-12-29 17:31 (closed=9000)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-29 17:32:03]  >> git push OK
+[2026-12-29 17:32:11]  >> published itr_live_state.json (462263 bytes)
+[2026-12-29 17:32:15]  >> platform publish OK (1 file(s) updated, closed=9000)
+[2026-12-29 17:32:15] PAGES PUSH rc=0
+[2026-12-29 17:32:15] cycle OK closed=9000 open=1381 updated=2026-12-29 17:31:55
+[2026-12-29 17:34:15] reused the sync's always-open browser (port 9222)
+[2026-12-29 17:34:15] LOGGED IN
+[2026-12-29 17:35:23] pulled off=0 n=4000 accum=4000
+[2026-12-29 17:36:17] pulled off=4000 n=4000 accum=8000
+[2026-12-29 17:37:25] pulled off=8000 n=4000 accum=12000
+[2026-12-29 17:38:04] pulled off=12000 n=2103 accum=14103
+[2026-12-29 17:38:05] task index refreshed (6361 asset tags)
+[2026-12-29 17:38:06] updated dashboard_data.json itr_summary.live
+[2026-12-29 17:38:09]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-29 17:38:10]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-29 17:38 (closed=9000) rc=0 [main 0aedb1c3] ITR live update 2026-12-29 17:38 (closed=9000)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-29 17:38:17]  >> git push OK
+[2026-12-29 17:38:24]  >> published itr_live_state.json (462263 bytes)
+[2026-12-29 17:38:29]  >> platform publish OK (1 file(s) updated, closed=9000)
+[2026-12-29 17:38:29] PAGES PUSH rc=0
+[2026-12-29 17:38:29] cycle OK closed=9000 open=1381 updated=2026-12-29 17:38:06
+[2026-12-30 07:18:35] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-30 07:18:35] no browser on 9222 - skipping this cycle (open SmartCloud and it resumes)
+[2026-12-30 07:18:35] no pull tab this cycle - retrying in 120s
+[2026-12-30 07:18:54] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-30 07:18:55] no browser on 9222 - skipping this cycle (open SmartCloud and it resumes)
+[2026-12-30 07:18:55] no pull tab this cycle - retrying in 120s
