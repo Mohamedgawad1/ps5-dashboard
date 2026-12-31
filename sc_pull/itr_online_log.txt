@@ -155434,3 +155434,56 @@ Call log:
 [2026-12-31 11:58:06]  >> platform publish OK (1 file(s) updated, closed=9010)
 [2026-12-31 11:58:06] PAGES PUSH rc=0
 [2026-12-31 11:58:06] cycle OK closed=9010 open=1371 updated=2026-12-31 11:57:42
+[2026-12-31 12:00:07] reused the sync's always-open browser (port 9222)
+[2026-12-31 12:00:07] LOGGED IN
+[2026-12-31 12:01:07] pulled off=0 n=4000 accum=4000
+[2026-12-31 12:02:04] pulled off=4000 n=4000 accum=8000
+[2026-12-31 12:02:54] pulled off=8000 n=4000 accum=12000
+[2026-12-31 12:03:23] pulled off=12000 n=2103 accum=14103
+[2026-12-31 12:03:23] task index refreshed (6361 asset tags)
+[2026-12-31 12:03:23] updated dashboard_data.json itr_summary.live
+[2026-12-31 12:03:24]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-31 12:03:25]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-31 12:03 (closed=9012) rc=0 [main ef2ee9dd] ITR live update 2026-12-31 12:03 (closed=9012)
+ 1 file changed, 34 insertions(+), 34 deletions(-)
+[2026-12-31 12:03:31]  >> git push OK
+[2026-12-31 12:03:56]  .. itr_live_state.json publish hiccup (IncompleteRead(581094 bytes read, 56801 more expected)) - retrying
+[2026-12-31 12:04:08]  >> published itr_live_state.json (462341 bytes)
+[2026-12-31 12:04:14]  >> platform publish OK (1 file(s) updated, closed=9012)
+[2026-12-31 12:04:14] PAGES PUSH rc=0
+[2026-12-31 12:04:14] cycle OK closed=9012 open=1369 updated=2026-12-31 12:03:23
+[2026-12-31 12:06:15] reused the sync's always-open browser (port 9222)
+[2026-12-31 12:06:15] LOGGED IN
+[2026-12-31 12:07:13] pulled off=0 n=4000 accum=4000
+[2026-12-31 12:07:57] pulled off=4000 n=4000 accum=8000
+[2026-12-31 12:08:50] pulled off=8000 n=4000 accum=12000
+[2026-12-31 12:09:16] pulled off=12000 n=2103 accum=14103
+[2026-12-31 12:09:17] task index refreshed (6361 asset tags)
+[2026-12-31 12:09:17] updated dashboard_data.json itr_summary.live
+[2026-12-31 12:09:18]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-31 12:09:19]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-31 12:09 (closed=9012) rc=0 [main 651b5621] ITR live update 2026-12-31 12:09 (closed=9012)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-31 12:09:25]  >> git push OK
+[2026-12-31 12:09:45]  >> published itr_live_state.json (462341 bytes)
+[2026-12-31 12:09:49]  >> platform publish OK (1 file(s) updated, closed=9012)
+[2026-12-31 12:09:49] PAGES PUSH rc=0
+[2026-12-31 12:09:49] cycle OK closed=9012 open=1369 updated=2026-12-31 12:09:17
+[2026-12-31 12:11:49] reused the sync's always-open browser (port 9222)
+[2026-12-31 12:11:49] LOGGED IN
+[2026-12-31 12:12:42] pulled off=0 n=4000 accum=4000
+[2026-12-31 12:13:45] pulled off=4000 n=4000 accum=8000
+[2026-12-31 12:14:47] pulled off=8000 n=4000 accum=12000
+[2026-12-31 12:15:16] pulled off=12000 n=2103 accum=14103
+[2026-12-31 12:15:16] task index refreshed (6361 asset tags)
+[2026-12-31 12:15:18] updated dashboard_data.json itr_summary.live
+[2026-12-31 12:15:21]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-31 12:15:22]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-31 12:15 (closed=9012) rc=0 [main 2b1b9a6b] ITR live update 2026-12-31 12:15 (closed=9012)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-31 12:15:29]  >> git push OK
+[2026-12-31 12:15:58]  >> published itr_live_state.json (462341 bytes)
+[2026-12-31 12:16:02]  >> platform publish OK (1 file(s) updated, closed=9012)
+[2026-12-31 12:16:02] PAGES PUSH rc=0
+[2026-12-31 12:16:02] cycle OK closed=9012 open=1369 updated=2026-12-31 12:15:18
+[2026-12-31 12:18:02] reused the sync's always-open browser (port 9222)
+[2026-12-31 12:18:02] LOGGED IN
+[2026-12-31 12:19:04] pulled off=0 n=4000 accum=4000
+[2026-12-31 12:19:52] pulled off=4000 n=4000 accum=8000
