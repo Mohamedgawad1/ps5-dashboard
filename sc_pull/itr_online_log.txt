@@ -155220,3 +155220,60 @@ Call log:
 [2026-12-31 10:48:44] cycle OK closed=9010 open=1371 updated=2026-12-31 10:48:25
 [2026-12-31 10:50:44] reused the sync's always-open browser (port 9222)
 [2026-12-31 10:50:44] LOGGED IN
+[2026-12-31 11:05:44] !! cycle exceeded 900s - exiting so the watchdog restarts a clean session
+[2026-12-31 11:05:58] LOOP READY (interval 120s, keep_open=True, cycle max 900s)
+[2026-12-31 11:06:02] closed pull tab (will reopen) 9110D398 https://wly04-sc.intergraphsmartcloud.com/ISC/Tools/vDashboardsUsers/S
+[2026-12-31 11:06:02] pre-cycle cleanup: 1 wedged tab(s) closed
+[2026-12-31 11:06:07] opened the one pull tab (none was open)
+[2026-12-31 11:06:07] reused the sync's always-open browser (port 9222)
+[2026-12-31 11:06:07] LOGGED IN
+[2026-12-31 11:06:21] pulled off=0 n=4000 accum=4000
+[2026-12-31 11:06:30] pulled off=4000 n=4000 accum=8000
+[2026-12-31 11:06:38] pulled off=8000 n=4000 accum=12000
+[2026-12-31 11:06:43] pulled off=12000 n=2103 accum=14103
+[2026-12-31 11:06:43] task index refreshed (6361 asset tags)
+[2026-12-31 11:06:43] milestone_map: 290 subsystems
+[2026-12-31 11:06:43] updated dashboard_data.json itr_summary.live
+[2026-12-31 11:06:44]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-31 11:06:44]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-31 11:06 (closed=9010) rc=0 [main 1348a655] ITR live update 2026-12-31 11:06 (closed=9010)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-31 11:06:51]  >> git push OK
+[2026-12-31 11:07:02]  >> published itr_live_state.json (462282 bytes)
+[2026-12-31 11:07:05]  >> platform publish OK (1 file(s) updated, closed=9010)
+[2026-12-31 11:07:05] PAGES PUSH rc=0
+[2026-12-31 11:07:05] cycle OK closed=9010 open=1371 updated=2026-12-31 11:06:43
+[2026-12-31 11:09:06] reused the sync's always-open browser (port 9222)
+[2026-12-31 11:09:06] LOGGED IN
+[2026-12-31 11:09:30] pulled off=0 n=4000 accum=4000
+[2026-12-31 11:10:02] pulled off=4000 n=4000 accum=8000
+[2026-12-31 11:10:39] pulled off=8000 n=4000 accum=12000
+[2026-12-31 11:10:50] pulled off=12000 n=2103 accum=14103
+[2026-12-31 11:10:50] task index refreshed (6361 asset tags)
+[2026-12-31 11:10:50] updated dashboard_data.json itr_summary.live
+[2026-12-31 11:10:51]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-31 11:10:51]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-31 11:10 (closed=9010) rc=0 [main c991e6a2] ITR live update 2026-12-31 11:10 (closed=9010)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-31 11:10:57]  >> git push OK
+[2026-12-31 11:11:23]  >> published itr_live_state.json (462282 bytes)
+[2026-12-31 11:11:26]  >> platform publish OK (1 file(s) updated, closed=9010)
+[2026-12-31 11:11:26] PAGES PUSH rc=0
+[2026-12-31 11:11:26] cycle OK closed=9010 open=1371 updated=2026-12-31 11:10:50
+[2026-12-31 11:13:26] reused the sync's always-open browser (port 9222)
+[2026-12-31 11:13:26] LOGGED IN
+[2026-12-31 11:14:15] pulled off=0 n=4000 accum=4000
+[2026-12-31 11:15:00] pulled off=4000 n=4000 accum=8000
+[2026-12-31 11:15:53] pulled off=8000 n=4000 accum=12000
+[2026-12-31 11:16:19] pulled off=12000 n=2103 accum=14103
+[2026-12-31 11:16:19] task index refreshed (6361 asset tags)
+[2026-12-31 11:16:19] updated dashboard_data.json itr_summary.live
+[2026-12-31 11:16:20]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-31 11:16:20]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-31 11:16 (closed=9010) rc=0 [main bfc68397] ITR live update 2026-12-31 11:16 (closed=9010)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-31 11:16:26]  >> git push OK
+[2026-12-31 11:16:36]  >> published itr_live_state.json (462282 bytes)
+[2026-12-31 11:16:40]  >> platform publish OK (1 file(s) updated, closed=9010)
+[2026-12-31 11:16:40] PAGES PUSH rc=0
+[2026-12-31 11:16:40] cycle OK closed=9010 open=1371 updated=2026-12-31 11:16:19
+[2026-12-31 11:18:40] reused the sync's always-open browser (port 9222)
+[2026-12-31 11:18:40] LOGGED IN
+[2026-12-31 11:19:28] pulled off=0 n=4000 accum=4000
