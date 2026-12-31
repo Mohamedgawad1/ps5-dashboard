@@ -154945,3 +154945,83 @@ Call log:
 [2026-12-31 09:38:56] pulled off=0 n=4000 accum=4000
 [2026-12-31 09:39:24] pulled off=4000 n=4000 accum=8000
 [2026-12-31 09:39:55] pulled off=8000 n=4000 accum=12000
+[2026-12-31 09:40:12] pulled off=12000 n=2103 accum=14103
+[2026-12-31 09:40:12] task index refreshed (6361 asset tags)
+[2026-12-31 09:40:13] updated dashboard_data.json itr_summary.live
+[2026-12-31 09:40:15]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-31 09:40:15]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-31 09:40 (closed=9010) rc=0 [main 2921fa5f] ITR live update 2026-12-31 09:40 (closed=9010)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-31 09:40:22]  >> pull --rebase (attempt 1)
+[2026-12-31 09:40:22]  !! rebase failed: error: cannot pull with rebase: You have unstaged changes. | error: Please commit or stash them.
+[2026-12-31 09:40:32]  >> published itr_live_state.json (462282 bytes)
+[2026-12-31 09:40:36]  >> platform publish OK (1 file(s) updated, closed=9010)
+[2026-12-31 09:40:36] PAGES PUSH rc=0
+[2026-12-31 09:40:36] cycle OK closed=9010 open=1371 updated=2026-12-31 09:40:13
+[2026-12-31 09:42:36] reused the sync's always-open browser (port 9222)
+[2026-12-31 09:42:36] LOGGED IN
+[2026-12-31 09:43:12] pulled off=0 n=4000 accum=4000
+[2026-12-31 09:43:50] pulled off=4000 n=4000 accum=8000
+[2026-12-31 09:44:15] pulled off=8000 n=4000 accum=12000
+[2026-12-31 09:44:26] pulled off=12000 n=2103 accum=14103
+[2026-12-31 09:44:26] task index refreshed (6361 asset tags)
+[2026-12-31 09:44:27] updated dashboard_data.json itr_summary.live
+[2026-12-31 09:44:28]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-31 09:44:28]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-31 09:44 (closed=9010) rc=0 [main 5512ad1c] ITR live update 2026-12-31 09:44 (closed=9010)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-31 09:44:35]  >> git push OK
+[2026-12-31 09:44:47]  >> published itr_live_state.json (462282 bytes)
+[2026-12-31 09:44:53]  >> platform publish OK (1 file(s) updated, closed=9010)
+[2026-12-31 09:44:53] PAGES PUSH rc=0
+[2026-12-31 09:44:53] cycle OK closed=9010 open=1371 updated=2026-12-31 09:44:27
+[2026-12-31 09:46:53] reused the sync's always-open browser (port 9222)
+[2026-12-31 09:46:53] LOGGED IN
+[2026-12-31 09:47:21] pulled off=0 n=4000 accum=4000
+[2026-12-31 09:47:42] pulled off=4000 n=4000 accum=8000
+[2026-12-31 09:48:12] pulled off=8000 n=4000 accum=12000
+[2026-12-31 09:48:22] pulled off=12000 n=2103 accum=14103
+[2026-12-31 09:48:22] task index refreshed (6361 asset tags)
+[2026-12-31 09:48:23] updated dashboard_data.json itr_summary.live
+[2026-12-31 09:48:24]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-31 09:48:24]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-31 09:48 (closed=9010) rc=0 [main d059e445] ITR live update 2026-12-31 09:48 (closed=9010)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-31 09:48:31]  >> git push OK
+[2026-12-31 09:48:47]  >> published itr_live_state.json (462282 bytes)
+[2026-12-31 09:48:52]  >> platform publish OK (1 file(s) updated, closed=9010)
+[2026-12-31 09:48:52] PAGES PUSH rc=0
+[2026-12-31 09:48:52] cycle OK closed=9010 open=1371 updated=2026-12-31 09:48:23
+[2026-12-31 09:50:52] reused the sync's always-open browser (port 9222)
+[2026-12-31 09:50:52] LOGGED IN
+[2026-12-31 09:51:31] pulled off=0 n=4000 accum=4000
+[2026-12-31 09:51:58] pulled off=4000 n=4000 accum=8000
+[2026-12-31 09:52:15] pulled off=8000 n=4000 accum=12000
+[2026-12-31 09:52:31] pulled off=12000 n=2103 accum=14103
+[2026-12-31 09:52:31] task index refreshed (6361 asset tags)
+[2026-12-31 09:52:32] updated dashboard_data.json itr_summary.live
+[2026-12-31 09:52:33]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-31 09:52:33]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-31 09:52 (closed=9010) rc=0 [main 9c2c38ff] ITR live update 2026-12-31 09:52 (closed=9010)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-31 09:52:38]  >> git push OK
+[2026-12-31 09:52:45]  >> published itr_live_state.json (462282 bytes)
+[2026-12-31 09:52:50]  >> platform publish OK (1 file(s) updated, closed=9010)
+[2026-12-31 09:52:50] PAGES PUSH rc=0
+[2026-12-31 09:52:50] cycle OK closed=9010 open=1371 updated=2026-12-31 09:52:32
+[2026-12-31 09:54:50] reused the sync's always-open browser (port 9222)
+[2026-12-31 09:54:50] LOGGED IN
+[2026-12-31 09:55:20] pulled off=0 n=4000 accum=4000
+[2026-12-31 09:55:47] pulled off=4000 n=4000 accum=8000
+[2026-12-31 09:56:18] pulled off=8000 n=4000 accum=12000
+[2026-12-31 09:56:27] pulled off=12000 n=2103 accum=14103
+[2026-12-31 09:56:27] task index refreshed (6361 asset tags)
+[2026-12-31 09:56:27] updated dashboard_data.json itr_summary.live
+[2026-12-31 09:56:28]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2026-12-31 09:56:29]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2026-12-31 09:56 (closed=9010) rc=0 [main 14b4c974] ITR live update 2026-12-31 09:56 (closed=9010)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2026-12-31 09:56:36]  >> git push OK
+[2026-12-31 09:56:42]  >> published itr_live_state.json (462282 bytes)
+[2026-12-31 09:56:46]  >> platform publish OK (1 file(s) updated, closed=9010)
+[2026-12-31 09:56:46] PAGES PUSH rc=0
+[2026-12-31 09:56:46] cycle OK closed=9010 open=1371 updated=2026-12-31 09:56:27
+[2026-12-31 09:58:47] reused the sync's always-open browser (port 9222)
+[2026-12-31 09:58:47] LOGGED IN
+[2026-12-31 09:59:17] pulled off=0 n=4000 accum=4000
+[2026-12-31 10:00:01] pulled off=4000 n=4000 accum=8000

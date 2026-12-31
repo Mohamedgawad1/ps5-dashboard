@@ -21904,3 +21904,26 @@
 2026-12-31 09:28:29    [map] NOT writing RFC values - check the column map first
 2026-12-31 09:28:29    [sync] RFC PROGRESS column map unresolved - skipping the RFC sheet entirely (file left untouched)
 2026-12-31 09:28:29 >> local->DPR
+2026-12-31 09:42:50    [summery-sync] latest = PS-5 COMPLETIONS DPR SUMMARY -29-Dec-2026.xlsx  (edits: 113584 cells / 0 notes)
+2026-12-31 09:42:50      [summery-sync] OK -> 67081 cells, 0 notes written, 15853 skipped (no matching column)
+2026-12-31 09:42:50 >> explorer rebuild
+2026-12-31 09:44:45      OV itr   : ovTasks_TestsPlanned_1369.xlsx -> 14103+9691 rows, 16860 updates
+2026-12-31 09:44:45      Punch rows: 5441 | ITR rows: 23794 | RFC: 273 | Miles: 292
+2026-12-31 09:44:45      Subsystems: 294 | max punch/sub: 197 | max itr/sub: 1153
+2026-12-31 09:44:45      Carry-over: 0 notes, 0 colored rows, 29262 pinned cells
+2026-12-31 09:44:45    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 SUBSYSTEM EXPLORER.xlsx
+2026-12-31 09:44:45    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\subsystem_explorer.html
+2026-12-31 09:44:45 >> dashboard xlsm
+2026-12-31 09:47:33    Source : C:\Users\mylap\Downloads\PS-5 COMPLETIONS DPR SUMMARY -29-Dec-2026.xlsx
+2026-12-31 09:47:33      ITR rows 12 | Punch disc 10 | Miles 292 | Detail P 5441 | Detail I 23794 | RFC 273
+2026-12-31 09:47:33      Carry-over: dash 1 notes | detail 0 notes | 1 colored rows | 0 platform colors | 29262 pinned cells
+2026-12-31 09:47:33    DONE -> C:\Users\mylap\Downloads\PS5 - CPP AGI Completion Progress Dashboard_files\PS5 DPR DASHBOARD.xlsm
+2026-12-31 09:47:33 >> platform full sync
+2026-12-31 09:55:19    >>> git commit / pull --rebase / push
+2026-12-31 09:55:19      committed the new build
+2026-12-31 09:55:19      rebased on origin/main
+2026-12-31 09:55:19      pushed to origin/main
+2026-12-31 09:55:19    
+2026-12-31 09:55:19    DONE - platform online + all downloads synced.
+2026-12-31 09:55:19 [mirror] PAGES -> _files
+2026-12-31 09:55:19 [done] build in 2613s
