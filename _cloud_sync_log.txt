@@ -21940,3 +21940,20 @@
 2027-01-01 07:53:29    [map] NOT writing RFC values - check the column map first
 2027-01-01 07:53:29    [sync] RFC PROGRESS column map unresolved - skipping the RFC sheet entirely (file left untouched)
 2027-01-01 07:53:29 >> local->DPR
+2027-01-01 08:03:57      [wait] "PS-5 COMPLETIONS DPR SUMMARY -31-Dec-2026.xlsx" is open in another program - close it (11/15)
+2027-01-01 08:03:57      [wait] "PS-5 COMPLETIONS DPR SUMMARY -31-Dec-2026.xlsx" is open in another program - close it (12/15)
+2027-01-01 08:03:57      [wait] "PS-5 COMPLETIONS DPR SUMMARY -31-Dec-2026.xlsx" is open in another program - close it (13/15)
+2027-01-01 08:03:57      [wait] "PS-5 COMPLETIONS DPR SUMMARY -31-Dec-2026.xlsx" is open in another program - close it (14/15)
+2027-01-01 08:03:57      [skip] "PS-5 COMPLETIONS DPR SUMMARY -31-Dec-2026.xlsx" is open in Excel - left untouched, will retry next cycle
+2027-01-01 08:03:57      [summery-sync] deferred - workbook is open in Excel, edits kept for the next cycle
+2027-01-01 08:03:57    [defer] workbook is open in Excel - retry next cycle
+2027-01-01 08:03:57 [done] build in 2066s (deferred)
+2027-01-01 08:09:16 [trigger] retrying postponed build
+2027-01-01 08:09:16 [defer] "PS-5 COMPLETIONS DPR SUMMARY -31-Dec-2026.xlsx" is open in Excel - build postponed (retry next cycle)
+2027-01-01 08:09:16 [done] build in 0s (deferred)
+2027-01-01 08:13:16 [trigger] retrying postponed build
+2027-01-01 08:13:16 [defer] "PS-5 COMPLETIONS DPR SUMMARY -31-Dec-2026.xlsx" is open in Excel - build postponed (retry next cycle)
+2027-01-01 08:13:16 [done] build in 0s (deferred)
+2027-01-01 08:17:17 [trigger] retrying postponed build
+2027-01-01 08:17:17 [defer] "PS-5 COMPLETIONS DPR SUMMARY -31-Dec-2026.xlsx" is open in Excel - build postponed (retry next cycle)
+2027-01-01 08:17:17 [done] build in 0s (deferred)
