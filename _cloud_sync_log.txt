@@ -22365,3 +22365,41 @@
 2027-01-01 17:18:40 [trigger] retrying postponed build
 2027-01-01 17:18:40 [defer] "PS-5 COMPLETIONS DPR SUMMARY -31-Dec-2026.xlsx" is open in Excel - build postponed (retry next cycle)
 2027-01-01 17:18:40 [done] build in 0s (deferred)
+2027-01-01 17:22:40 [trigger] retrying postponed build
+2027-01-01 17:22:40 [defer] "PS-5 COMPLETIONS DPR SUMMARY -31-Dec-2026.xlsx" is open in Excel - build postponed (retry next cycle)
+2027-01-01 17:22:40 [done] build in 0s (deferred)
+2027-01-01 17:26:41 [trigger] retrying postponed build
+2027-01-01 17:26:41 [defer] "PS-5 COMPLETIONS DPR SUMMARY -31-Dec-2026.xlsx" is open in Excel - build postponed (retry next cycle)
+2027-01-01 17:26:41 [done] build in 0s (deferred)
+2027-01-01 17:30:41 [trigger] retrying postponed build
+2027-01-01 17:30:41 >> cloud->DPR
+2027-01-01 17:37:22    [map]   col 9 expected 'WD STATUS' but found ['RECOVERY/ REVISED']
+2027-01-01 17:37:22    [map]   col 10 expected 'EIT' but found ['CPP 1', 'WD STATUS']
+2027-01-01 17:37:22    [map]   col 11 expected 'RFC' but found ['EIT']
+2027-01-01 17:37:22    [map]   col 13 expected 'WD STATUS' but found ['RFC SIGNED DATE']
+2027-01-01 17:37:22    [map] NOT writing RFC values - check the column map first
+2027-01-01 17:37:22    [sync] RFC PROGRESS column map unresolved - skipping the RFC sheet entirely (file left untouched)
+2027-01-01 17:37:22 >> local->DPR
+2027-01-01 17:40:14    !! C:\Python315\Lib\site-packages\openpyxl\worksheet\_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+2027-01-01 17:40:15    !!   warn(msg)
+2027-01-01 17:40:15    !! C:\Python315\Lib\site-packages\openpyxl\worksheet\_reader.py:329: UserWarning: Conditional Formatting extension is not supported and will be removed
+2027-01-01 17:40:15    !!   warn(msg)
+2027-01-01 17:40:15 !! local->DPR FAILED (rc=1073807364)
+2027-01-01 17:40:15 >> explorer rebuild
+2027-01-01 17:40:21    !! C:\Users\mylap\OneDrive\Desktop\dashboard\punch_itr_explorer.py:1201: SyntaxWarning: "\s" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\s"? A raw string is also an option.
+2027-01-01 17:40:21    !!   const doneI=s=>{s=String(s||'').trim();if(/to\s*be/i.test(s))return false;return /^comp/i.test(s)||/^closed$/i.test(s);};
+2027-01-01 17:40:21 !! explorer rebuild FAILED (rc=3221226091)
+2027-01-01 17:40:21 >> dashboard xlsm
+2027-01-01 17:40:22 !! dashboard xlsm FAILED (rc=3221226091)
+2027-01-01 17:40:22 >> platform full sync
+2027-01-02 07:26:23 ==================================================
+2027-01-02 07:26:23 cloud_auto_update started (interval 300s)
+2027-01-02 07:26:24 [trigger] state changed -> rebuilding downloads+pages
+2027-01-02 07:26:24 >> cloud->DPR
+2027-01-02 07:35:46    [map]   col 9 expected 'WD STATUS' but found ['RECOVERY/ REVISED']
+2027-01-02 07:35:46    [map]   col 10 expected 'EIT' but found ['CPP 1', 'WD STATUS']
+2027-01-02 07:35:46    [map]   col 11 expected 'RFC' but found ['EIT']
+2027-01-02 07:35:46    [map]   col 13 expected 'WD STATUS' but found ['RFC SIGNED DATE']
+2027-01-02 07:35:46    [map] NOT writing RFC values - check the column map first
+2027-01-02 07:35:46    [sync] RFC PROGRESS column map unresolved - skipping the RFC sheet entirely (file left untouched)
+2027-01-02 07:35:46 >> local->DPR
