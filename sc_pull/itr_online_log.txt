@@ -161559,3 +161559,55 @@ Call log:
 [2027-01-02 16:19:55]  >> platform publish OK (1 file(s) updated, closed=9015)
 [2027-01-02 16:19:55] PAGES PUSH rc=0
 [2027-01-02 16:19:55] cycle OK closed=9015 open=1366 updated=2027-01-02 16:19:35
+[2027-01-02 16:21:55] reused the sync's always-open browser (port 9222)
+[2027-01-02 16:21:55] LOGGED IN
+[2027-01-02 16:22:05] pulled off=0 n=4000 accum=4000
+[2027-01-02 16:22:14] pulled off=4000 n=4000 accum=8000
+[2027-01-02 16:22:26] pulled off=8000 n=4000 accum=12000
+[2027-01-02 16:22:33] pulled off=12000 n=2103 accum=14103
+[2027-01-02 16:22:33] task index refreshed (6361 asset tags)
+[2027-01-02 16:22:34] updated dashboard_data.json itr_summary.live
+[2027-01-02 16:22:37]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2027-01-02 16:22:37]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2027-01-02 16:22 (closed=9015) rc=0 [main 8c11fd8f] ITR live update 2027-01-02 16:22 (closed=9015)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2027-01-02 16:22:43]  >> git push OK
+[2027-01-02 16:22:52]  >> published itr_live_state.json (462348 bytes)
+[2027-01-02 16:22:56]  >> platform publish OK (1 file(s) updated, closed=9015)
+[2027-01-02 16:22:56] PAGES PUSH rc=0
+[2027-01-02 16:22:56] cycle OK closed=9015 open=1366 updated=2027-01-02 16:22:33
+[2027-01-02 16:24:57] reused the sync's always-open browser (port 9222)
+[2027-01-02 16:24:58] LOGGED IN
+[2027-01-02 16:25:11] pulled off=0 n=4000 accum=4000
+[2027-01-02 16:25:24] pulled off=4000 n=4000 accum=8000
+[2027-01-02 16:25:35] pulled off=8000 n=4000 accum=12000
+[2027-01-02 16:33:54] call err off=12000: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+[2027-01-02 16:33:54] pull retry 2/3 - reloading Switchboard
+[2027-01-02 16:34:02] LOGGED IN
+[2027-01-02 16:34:27] pulled off=0 n=4000 accum=4000
+[2027-01-02 16:34:42] pulled off=4000 n=4000 accum=8000
+[2027-01-02 16:35:19] pulled off=8000 n=4000 accum=12000
+[2027-01-02 16:35:39] pulled off=12000 n=2103 accum=14103
+[2027-01-02 16:35:39] task index refreshed (6361 asset tags)
+[2027-01-02 16:35:40] updated dashboard_data.json itr_summary.live
+[2027-01-02 16:35:41]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2027-01-02 16:35:41]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2027-01-02 16:35 (closed=9015) rc=0 [main d0fe00ed] ITR live update 2027-01-02 16:35 (closed=9015)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2027-01-02 16:35:48]  >> git push OK
+[2027-01-02 16:36:09]  .. itr_live_state.json publish hiccup (IncompleteRead(633243 bytes read, 4744 more expected)) - retrying
+[2027-01-02 16:36:22]  >> published itr_live_state.json (462348 bytes)
+[2027-01-02 16:36:26]  >> platform publish OK (1 file(s) updated, closed=9015)
+[2027-01-02 16:36:26] PAGES PUSH rc=0
+[2027-01-02 16:36:26] cycle OK closed=9015 open=1366 updated=2027-01-02 16:35:40
+[2027-01-02 16:38:26] reused the sync's always-open browser (port 9222)
+[2027-01-02 16:38:26] LOGGED IN
+[2027-01-02 16:38:44] pulled off=0 n=4000 accum=4000
+[2027-01-02 16:39:00] pulled off=4000 n=4000 accum=8000
+[2027-01-02 16:39:10] pulled off=8000 n=4000 accum=12000
+[2027-01-02 16:39:25] pulled off=12000 n=2103 accum=14103
+[2027-01-02 16:39:25] task index refreshed (6361 asset tags)
+[2027-01-02 16:39:26] updated dashboard_data.json itr_summary.live
+[2027-01-02 16:39:32]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard add -- itr_live_state.json live_itr.js itr_live.html index.html rc=0
+[2027-01-02 16:39:32]  >> git -C C:\Users\mylap\OneDrive\Desktop\dashboard commit -m ITR live update 2027-01-02 16:39 (closed=9015) rc=0 [main 46b23a6c] ITR live update 2027-01-02 16:39 (closed=9015)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+[2027-01-02 16:39:38]  >> git push OK
+[2027-01-02 16:40:04]  .. itr_live_state.json publish hiccup (<urlopen error [WinError 10054] An existing connection was forcibly closed by th) - retrying
